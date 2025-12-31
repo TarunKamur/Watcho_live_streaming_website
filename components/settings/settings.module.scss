@@ -1,0 +1,605 @@
+@import "variables.scss";
+
+.settings {
+  padding: 50px 0;
+  margin-top: 35px;
+  background-color: #F7F6F6;
+  @include breakpoint(mobile) {
+    padding: 0;
+    margin: 0;
+  }
+  .container {
+    @include breakpoint(mobile) {
+      padding: 0;
+    }
+  }
+  .mobileBack {
+    top: 0;
+    font-size: 16px;
+    color: $text-color;
+    z-index: 11;
+    background: $settings-mobileback-bg;
+    width: 100%;
+    padding: 16px 20px 16px 0;
+    position: fixed;
+    display: none !important;
+    border-bottom: 1px solid $mobileBack-border;
+    @include breakpoint(tablet-portrait) {
+      display: flex !important;
+      align-items: center;
+    }
+    img {
+      display: inline-block;
+      width: 20px;
+      margin-left: 15px;
+      margin-right: 10px;
+    }
+  }
+  .settings_inner {
+    width: 892px;
+    max-width: 100%;
+    margin: 20px auto 0px;
+    @media only screen and (min-width:768px) and (max-width:900px){ margin:0px !important;}
+    @include breakpoint(tablet) {
+      margin-top: 50px;
+      // margin-bottom: 60px;
+      padding: 15px;
+    }
+    .closed_caption {
+      display: flex;
+      justify-content: space-between;
+      @include breakpoint(mobile) {
+        display: none;
+      }
+    }
+    .account_info {
+      background-color: $settings-mobileback-bg;
+      min-height: 56px;
+      color: $white-color;
+      position: relative;
+      cursor: pointer;
+      height: 60px;
+      line-height: 60px;
+      padding: 0 25px;
+      // margin-top: 20px;
+     // @include breakpoint(tablet-portrait) { background-color: $settings-accountinfo_mobile_bg; }
+      :first-child {
+        margin: 0;
+      }
+      @include breakpoint(mobile) {
+        padding: 0 15px;
+
+        &.profile_main {
+          padding: 0 10px;
+        }
+
+        &.active {
+          height: 80px;
+          :first-child {
+            height: 100%;
+          }
+        }
+      }
+      @include breakpoint(mac) {
+        height: 56px !important;
+        line-height: 56px;
+      }
+      //  div{margin: 0;}
+      .info_heading {
+        font-size: 16px;
+        font-weight: 500;
+        font-family: RobotoMedium;
+        margin: 0;
+        color: $white-color;
+        opacity: 1;
+        @include breakpoint(mobile) {
+          font-weight: 400;
+          font-size: 16px;
+        }
+        &.active {
+          height: 100%;
+        }
+      }
+      .activate_btn {
+        position: absolute;
+        right: 55px;
+        top: 15px;
+        border: 1px solid $primary-color;
+        padding: 7px 12px;
+        border-radius: 3px;
+        background: none;
+        font-size: 14px;
+        color: $white-color;
+        background-color: $primary-color;
+        transition: background-color 0.4s ease;
+        &:hover {
+            background-color:#cfb400;
+        }
+        a {
+          color: $primary-button-text-color;
+          
+          &:hover {
+            color: $primary-button-text-color;
+          }
+        }
+        @include breakpoint(mobile) {
+          right: unset;
+          left: 15px;
+          top: 43px;
+          border: none;
+        }
+      }
+      .arrow {
+        fill: $white-color;
+      }
+      .subs_btn {
+        position: absolute;
+        right: 55px;
+        top: 13px;
+        border: 1px solid $setting-btn-border;
+        padding: 6px 20px;
+        border-radius: 3px;
+        background: none;
+        font-size: 14px;
+        color: $grey-text-color;
+        @include breakpoint(mobile-common-land) {
+          right: 20px;
+          top: 20px;
+          padding: 0 10px;
+        }
+      }
+    }
+    .subscriptionInfo {
+      background-color: $settings-mobileback-bg;
+      min-height: 56px;
+      color: $grey-text-color;
+      position: relative;
+      cursor: pointer;
+      height: 60px;
+      line-height: 60px;
+      padding: 0 25px;
+      // margin-top: 20px;
+      //@include breakpoint(tablet-portrait) { background-color: $settings-accountinfo_mobile_bg; }
+      :first-child {
+        margin: 0;
+      }
+      @include breakpoint(mobile) {
+        padding: 0 15px;
+
+        &.profile_main {
+          padding: 0 10px;
+        }
+
+        &.active {
+          height: 80px;
+          :first-child {
+            height: 100%;
+          }
+        }
+      }
+      @include breakpoint(mac) {
+        height: 56px;
+        line-height: 56px;
+      }
+      .info_heading {
+        font-size: 18px;
+        font-weight: 500;
+        font-family: RobotoMedium;
+        margin: 0;
+        color: $white-color;
+        opacity: 1;
+        @include breakpoint(mobile) {
+          font-weight: 400;
+          font-size: 16px;
+        }
+        &.active {
+          height: 100%;
+        }
+      }
+      .activate_btn {
+        position: absolute;
+        right: 55px;
+        top: 12px;
+        border: 1px solid $primary-color;
+        padding: 7px 12px;
+        border-radius: 3px;
+        background: none;
+        font-size: 14px;
+        background: $primary-color;
+        transition: background-color 0.4s ease;
+        &:hover {
+            background-color:#cfb400;
+        }
+        span {
+          color: $primary-button-text-color;
+          display: block;
+          &:hover {
+            color: $primary-button-text-color;
+          }
+        }
+      }
+      .arrow {
+        fill: $white-color;
+      }
+      .subs_btn {
+        position: absolute;
+        right: 55px;
+        top: 13px;
+        border: 1px solid $setting-btn-border;
+        padding: 6px 20px;
+        border-radius: 3px;
+        background: none;
+        font-size: 14px;
+        color: $grey-text-color;
+        @include breakpoint(mobile-common-land) {
+          right: 20px;
+          top: 20px;
+          padding: 0 10px;
+        }
+      }
+    }
+
+    .profile {
+      padding: 0;
+    }
+    .user_details {
+      padding: 20px 25px;
+      background-color: #FFFFFF;
+      // border-top: 1px solid #CCCCCC;
+      // color: $grey-text-color;
+      @include breakpoint(mobile) {
+        padding: 20px;
+      }
+      @include breakpoint(mobile-common) {
+        padding: 15px 10px 20px;
+      }
+      &.packages_info {
+        padding: 0px;
+      }
+
+      .user_values {
+        display: flex;
+        flex-direction: row;
+        margin-bottom: 15px;
+        align-items: center;
+        @include breakpoint(mobile) {
+          border-bottom: 1px solid hsla(0, 0%, 100%, 0.1);
+          padding: 10px;
+          margin: 0;
+          position: relative;
+        }
+        .left {
+          display: flex;
+          align-items: center;
+          @include breakpoint(mobile) {
+            display: block;
+          }
+          img {    height: 27px;  width: 27px;  margin-right: 15px;
+          @include breakpoint(mobile) {
+            position: absolute;
+            top: 15px;
+          }
+          }
+        }
+        .link {
+          display: flex;
+          color: $settings-link-color;
+          top: 15px;
+          font-size: 14px;
+          margin-left: auto;
+          align-items: center;
+          cursor: pointer;
+          padding: 10px 0;
+          @include breakpoint(mobile) {
+            font-size: 12px;
+            right: 10px;
+            position: absolute;
+            top: 18px;
+          }
+          img { height: 21px;}
+        }
+        &:last-child {
+          padding-bottom: 0;
+          padding-top: 10px;
+          border: none;
+        }
+      }
+      .details_heading{color: #323232;
+      .sub_hd{color: #888A8A;
+       @include breakpoint (mobile) {font-size: 14px;} 
+      }
+      }
+      .details_hd {
+        display: inline-block;
+        vertical-align: top;
+        // min-width: 180px;
+        font-size: 18px;
+        // opacity: 0.8;
+        color: #888A8A;
+        padding-right: 10px;
+        font-weight: 400;
+        margin-bottom: 0;
+            min-width: 100px !important;
+        // width: 150px;
+
+        @include breakpoint(mac) {
+          font-size: 16px;
+        }
+        @include breakpoint(mobile) {
+          font-size: 14px;
+          font-weight: 400;
+          margin-left: 35px;
+        }
+        .sub_hd {
+          font-size: 14px;
+          color: #888A8A;
+          width: 100%;
+          opacity: 0.6;
+          @include breakpoint(mobile) {
+            font-size: 12px;
+            width: calc(100% - 40px);
+          }
+        }
+      }
+      .text {
+        font-size: 16px;
+        color: #323232;
+        // opacity: 0.6;
+        line-height: 25px;
+        @include breakpoint(mobile) {
+          font-size: 14px;
+          font-weight: 400;
+           margin-left: 35px;
+        }
+      }
+      .video_quality {
+        width: 240px;
+        height: 32px;
+        padding: 5px 10px 4px 4px;
+        font-size: 14px;
+        color: $grey-text-color;
+        border-radius: 3px;
+        margin-right: 10px;
+        border: 1px solid hsla(0, 0%, 44%, 0.64);
+        position: relative;
+        fieldset {
+          border: none;
+        }
+        @include breakpoint(mobile) {
+          width: 160px;
+        }
+      }
+      // ul {
+      //   position: absolute;
+      //   background: #282828;
+      // }
+    }
+    .activate_tv_btn {
+    display: flex;
+    width: 100%;
+    background: none;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: center;
+      .activate_tv_txt_btn {
+        display: flex;
+        color: black;
+        top: 15px;
+        font-size: 14px;
+        align-items: center;
+        cursor: pointer;
+        border: 1px solid #F6D917;
+        padding: 7px 12px;
+        background: #F6D917;
+        border-radius: 4px !important;
+        justify-content: center;
+        &:hover {
+            background-color:#cfb400;
+        }
+        @include breakpoint (mobile) {
+        width: auto;
+        height: auto;
+        padding: 7px 21px;
+        }
+      }
+    }
+    .videoquality_web {
+      display: flex;
+      padding-top: 20px;
+      padding-bottom: 0px;
+      .video_quality_text {
+        padding-top: 15px;
+        padding-right: 30px;
+        @include breakpoint(mobile) {
+          padding-right: 5px;
+          padding-left: 10px;
+        }
+      }
+    }
+  }
+  .settings_inner_device_list {
+    width: 892px;
+    max-width: 100%;
+    margin: 0 auto;
+    @include breakpoint(mobile) {
+      margin-top: 10px;
+      margin-bottom: 60px;
+    }
+    .user_details {
+      padding: 20px 25px;
+      background-color: #FFFFFF;
+      border-top: 1px solid #FFFFFF;
+      color: $grey-text-color;
+      @include breakpoint(tablet-portrait) {
+        background-color:#FFFFFF;
+      }
+      @include breakpoint(mobile) {
+        padding: 20px;
+      }
+      @include breakpoint(mobile-common) {
+        padding: 15px 10px 20px;
+        background-color: #FFFFFF;
+      }
+      .user_values {
+        display: flex;
+        flex-direction: row;
+        margin-bottom: 25px;
+        align-items: center;
+        @include breakpoint(mobile) {
+          border-bottom: 1px solid hsla(0, 0%, 100%, 0.1);
+          padding: 10px;
+          margin: 0;
+          position: relative;
+        }
+        .left {
+          display: flex;
+          align-items: center;
+          @include breakpoint(mobile) {
+            display: block;
+          }
+        }
+        .link {
+          display: flex;
+          color: $settings-link-color;
+          top: 15px;
+          font-size: 14px;
+          margin-left: auto;
+          align-items: center;
+          cursor: pointer;
+          padding: 10px 0;
+          @include breakpoint(mobile) {
+            font-size: 12px;
+            right: 10px;
+            position: absolute;
+            top: 18px;
+          }
+        }
+        &:last-child {
+          padding-bottom: 0;
+          padding-top: 10px;
+          border: none;
+        }
+      }
+
+      
+    }
+  }
+  .sign_out_btn  {
+    cursor: pointer;
+    background: $primary-color;
+    display: flex;
+    color: black;
+    border-radius: 4px;
+    align-items: center;
+    margin-left: 0px;
+    width: 200px;
+    height: 45px;
+    justify-content: center;
+    margin-top: 20px;
+    &:hover {
+       background-color:#cfb400;
+    }
+     @include breakpoint (mobile) {width: auto; height: auto; padding: 7px 21px;}
+  }
+  .del_user_values {
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+    @include breakpoint (mobile) {padding-inline: 15px;}
+    .sub_hd {color: #888A8A;
+    @include breakpoint (mobile) {font-size: 14px;}
+    } 
+    .link {
+        display: contents;
+      img{
+        cursor: pointer;
+      }
+    }
+  }
+  .deleteContainer {
+    background-color: #FFFFFF;
+    margin-top: 20px;
+    padding: 20px;
+    box-shadow: 0px 3px 6px #00000029;
+    border-radius: 16px;
+    .user_values {
+      display: flex;
+      flex-direction: row;
+      margin-bottom: 25px;
+      align-items: center;
+      @include breakpoint(mobile) {
+        border-bottom: 1px solid hsla(0, 0%, 100%, 0.1);
+        padding: 10px;
+        margin: 0;
+        position: relative;
+      }
+      .left {
+        display: flex;
+        align-items: center;
+        @include breakpoint(mobile) {
+          display: block;
+        }
+      }
+      .link {
+        display: flex;
+        color: black;
+        top: 15px;
+        font-size: 14px;
+        margin-left: auto;
+        align-items: center;
+        cursor: pointer;
+        color: black;
+        border: 1px solid $primary-color;
+        padding: 7px 12px;
+        background: $primary-color;
+        border-radius: 4px !important;
+        @include breakpoint(mobile) {
+          font-size: 12px;
+          right: 10px;
+          position: absolute;
+          top: 18px;
+        }
+        &:hover {
+            background-color:#cfb400;
+        }
+      }
+      &:last-child {
+        padding-bottom: 0;
+        padding-top: 10px;
+        border: none;
+      }
+    }
+
+    .details_hd {
+      display: inline-block;
+      vertical-align: top;
+      // min-width: 180px;
+      font-size: 18px;
+      opacity: 0.8;
+      color: #323232;
+      padding-right: 10px;
+      font-weight: 400;
+      margin-bottom: 0;
+      // width: 150px;
+
+      @include breakpoint(mac) {
+        font-size: 16px;
+      }
+      @include breakpoint(mobile) {
+        font-size: 14px;
+        font-weight: 400;
+      }
+      .sub_hd {
+        font-size: 14px;
+        color: #888A8A;
+        width: 100%;
+        // opacity: 0.6;
+        @include breakpoint(mobile) {
+          font-size: 12px;
+          width: calc(100% - 40px);
+        }
+      }
+    }
+  }
+}

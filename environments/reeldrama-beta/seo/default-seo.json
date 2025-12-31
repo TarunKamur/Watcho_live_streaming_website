@@ -1,0 +1,122 @@
+{
+    "default" : {
+        "status": true,
+        "response": {
+            "title": "ReelDrama – Watch best Assamese Movies, Web series and shows",
+            "description": "Reeldrama - Watch Favourite Original Web series, Shows, Movies Online. Available on Mobiles,AndroidTV,AppleTV,FireTV & Roku. Subscribe now for Rs.299.",
+            "keywords": "Watch Your Favourite Assamese Webseries And Movies Only On Reeldrama. Subscribe Now And Watch blockbuster movies, Original shows and Masterclass Exclusively On Reeldrama. No Ads. Shows: Tomar Opekhyat, Fisaa, Paakghar.",
+            "metaTags": [
+              {
+                  "tagType": "og:title",
+                  "tagName": "property",
+                  "content": "ReelDrama – Watch best Assamese Movies, Web series and shows"
+              },
+              {
+                  "tagType": "og:description",
+                  "tagName": "property",
+                  "content": "Reeldrama - Watch Favourite Original Web series, Shows, Movies Online. Available on Mobiles,AndroidTV,AppleTV,FireTV & Roku. Subscribe now for Rs.299."
+              },
+              {
+                  "tagType": "og:url",
+                  "tagName": "property",
+                  "content": "ReelDrama – Watch best Assamese Movies, Web series and shows"
+              },
+               {
+                  "tagType": "og:site_name",
+                  "tagName": "property",
+                  "content": "Reeldrama"
+              },
+              {
+                  "tagType": "og:image",
+                  "tagName": "property",
+                  "content": "https://d2ivesio5kogrp.cloudfront.net/static/reeldrama/images/RD_Footer_image.png"
+              },
+              {
+                  "tagType": "robots",
+                  "tagName": "name",
+                  "content": "index,follow"
+              }
+          ]
+        }
+      },
+    "support" : {
+        "status": true,
+        "response": {
+            "title": "ReelDrama – Watch best Assamese Movies, Web series and shows",
+            "description": "Reeldrama - Watch Favourite Original Web series, Shows, Movies Online. Available on Mobiles,AndroidTV,AppleTV,FireTV & Roku. Subscribe now for Rs.299.",
+            "keywords": "Watch Your Favourite Assamese Webseries And Movies Only On Reeldrama. Subscribe Now And Watch blockbuster movies, Original shows and Masterclass Exclusively On Reeldrama. No Ads. Shows: Tomar Opekhyat, Fisaa, Paakghar.",
+            "metaTags": [
+              {
+                  "tagType": "og:title",
+                  "tagName": "property",
+                  "content": "ReelDrama – Watch best Assamese Movies, Web series and shows"
+              },
+              {
+                  "tagType": "og:description",
+                  "tagName": "property",
+                  "content": "Reeldrama - Watch Favourite Original Web series, Shows, Movies Online. Available on Mobiles,AndroidTV,AppleTV,FireTV & Roku. Subscribe now for Rs.299."
+              },
+              {
+                  "tagType": "og:url",
+                  "tagName": "property",
+                  "content": "ReelDrama – Watch best Assamese Movies, Web series and shows"
+              },
+               {
+                  "tagType": "og:site_name",
+                  "tagName": "property",
+                  "content": "Reeldrama"
+              },
+              {
+                  "tagType": "og:image",
+                  "tagName": "property",
+                  "content": "https://d2ivesio5kogrp.cloudfront.net/static/reeldrama/images/RD_Footer_image.png"
+              },
+              {
+                  "tagType": "robots",
+                  "tagName": "name",
+                  "content": "index,follow"
+              }
+          ]
+        }
+      },
+    "packages" : {
+        "status": true,
+        "response": {
+            "title": "ReelDrama – Watch best Assamese Movies, Web series and shows",
+            "description": "Reeldrama - Watch Favourite Original Web series, Shows, Movies Online. Available on Mobiles,AndroidTV,AppleTV,FireTV & Roku. Subscribe now for Rs.299.",
+            "keywords": "Watch Your Favourite Assamese Webseries And Movies Only On Reeldrama. Subscribe Now And Watch blockbuster movies, Original shows and Masterclass Exclusively On Reeldrama. No Ads. Shows: Tomar Opekhyat, Fisaa, Paakghar.",
+            "metaTags": [
+              {
+                  "tagType": "og:title",
+                  "tagName": "property",
+                  "content": "ReelDrama – Watch best Assamese Movies, Web series and shows"
+              },
+              {
+                  "tagType": "og:description",
+                  "tagName": "property",
+                  "content": "Reeldrama - Watch Favourite Original Web series, Shows, Movies Online. Available on Mobiles,AndroidTV,AppleTV,FireTV & Roku. Subscribe now for Rs.299."
+              },
+              {
+                  "tagType": "og:url",
+                  "tagName": "property",
+                  "content": "ReelDrama – Watch best Assamese Movies, Web series and shows"
+              },
+               {
+                  "tagType": "og:site_name",
+                  "tagName": "property",
+                  "content": "Reeldrama"
+              },
+              {
+                  "tagType": "og:image",
+                  "tagName": "property",
+                  "content": "https://d2ivesio5kogrp.cloudfront.net/static/reeldrama/images/RD_Footer_image.png"
+              },
+              {
+                  "tagType": "robots",
+                  "tagName": "name",
+                  "content": "index,follow"
+              }
+          ]
+        }
+      }
+}

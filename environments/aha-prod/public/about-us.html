@@ -1,0 +1,109 @@
+<html>
+<head>
+<title>About</title>
+<meta charset="utf-8">
+<meta content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0' name='viewport' />
+<link rel="icon" type="image/x-icon" href="https://d3tlqkphzi6emv.cloudfront.net/images/aha-favicon.png" />
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+    body{ font-family: 'Poppins', sans-serif;}
+ body.white .html-about {background:white;}
+ body.white .html-about.template {color: black;}
+
+
+        /* width */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    /* Track */
+    ::-webkit-scrollbar-track {
+      background: #1a1a1a;
+      border-radius: 6px;
+    }
+
+    /* Handle */
+    ::-webkit-scrollbar-thumb {
+      background: #444;
+      border-radius: 6px;
+    }
+
+    /* Handle on hover */
+    ::-webkit-scrollbar-thumb:hover {
+      background: #555;
+    }
+     body{background: #141414;}
+     .template-fluid{  height: 99%;  overflow: auto; }
+      @media screen and (max-width: 1024px){
+      .template-fluid {height: 100%;}   
+      } 
+     .html-about.template{ font-size:16px; color:#fff;  padding-right: 20px;}
+     .html-about.template .title{font-size: 26px; font-weight: 400;  margin-bottom: 10px; line-height: 1.2;}
+     .template-fluid .html-about.template{padding: 0 20px 0 0 ;background:#222222}  
+     @media screen and (max-width : 767px) {.template-fluid .html-about.template {padding-right: 10px;}}
+     @media screen and (max-width: 1024px){
+     .template-fluid .html-about.template{background:white}
+     .html-about .temp_inner h1{ font-size:20px;}
+     .html-about.template{padding: 20px;}
+      .html-about.template .title{font-size: 20px;}
+     } 
+     
+     .html-about{padding: 0;}
+     .html-about .temp_inner h1{color:#141414; padding:0; margin:0;}
+     .html-about .temp_inner p{font-size:14px; color:#858585; margin-bottom:15px; word-break: break-word;}
+     .html-about .temp_inner .list_item{ margin:25px 0 6px; display: block;}
+     .html-about .temp_inner .lists{ margin-bottom:30px;}
+     .html-about .temp_inner .lists p{ padding-left:20px; margin-bottom:5px;}
+     .html-about .italic_underline{ font-style: italic; text-decoration: underline;}
+     .html-about .sm_heading{ color:#141414;}
+     .html-about .iub{ font-style: italic; font-weight: bold; color:#fff;}
+     .html-about .list_inside1{ color:#858585; margin-bottom:15px;}
+     .html-about .mt10{ margin-top:10px;}
+     .html-about .list_inside1 .lists{ padding-left:40px;}
+     .html-about .ml15{ margin-left:15px;}
+     .html-about .html-about{ color:#0056b3; cursor: pointer;}
+    @media screen and (max-width: 480px){
+      .html-about.template h1{ font-size:22px;}
+      .html-about.template h5{ font-size:18px; margin-bottom:30px;}
+      .html-about.template ul li ol{ padding-left:15px;}
+
+
+      .html-about h1{margin-top: 0px;}
+      .html-about .temp_inner p{margin-bottom:8px;}
+      .html-about .temp_inner .list_item{ margin:14px 0 4px; }
+    }
+</style>
+</head>
+<body id="about" class="default_theme">
+  <div class="html-about container-fluid template">
+    <h1 class="title">About Us</h1>
+    <div class="temp_inner">
+            <p>Welcome to Aha! Here, every day is a festive celebration of the colorful and vibrant tapestry of India’s diverse states. Aha brings the essence of India’s
+               various cultures to you with a rich array of stories, shows, music, and conversations about the art, history, literature, folklore, and cinema of the land. With its thoughtfully curated content
+               and innovative programs, Aha is the ideal platform for global audiences seeking high-quality Indian regional content. Enjoy Movies, Short Films, Theatres, Web Series, Music, Comedy, Poetry, Cookery Shows, Kid’s Entertainment,
+               and Masterclasses – all on Aha’s upcoming digital platform.</p>
+               <br>
+               
+              <p>Aha embodies the emotion of India, celebrating the pride of being Indian. It’s this very pride that Aha aims to share and celebrate with you every moment of the day. </p>
+
+              <p>Aha is the vision of two passionate explorers, Mr. Sumit Dasgupta and Mrs. Kuheli Dasgupta, who are dedicated to discovering
+                 the rich spectrum of human emotion and captivating audiences through extraordinary tales in both fiction and reality that bring joy to viewers. Aha is the ideal platform for the regional entertainment industry. For those in the movie industry, Aha provides an alternative medium for distributing regional cinema and enhances the industry with high returns. Producers, in particular,
+                  benefit from accessing movie viewership among the Indian diaspora across the globe. The profit-sharing model offered by Aha helps producers realize a significant portion of their investment. One of Aha’s goals is to uncover and support the rich talent from various states that often lacks the means to showcase itself. Aha provides the ideal platform and financial support to create content that reaches global audiences. Finally, 
+                  regional viewers looking for quality cinema, otherwise limited by the number of local theatres, can now enjoy the best local movies from the comfort of their homes on Aha.</p>
+        </div>  
+  </div>
+  <script>
+var params = {};
+         themes = ['white']
+         for (const [key, value] of (new URLSearchParams(location.search))) {
+             params[`${key}`] = `${value}`
+             
+         }
+         if(!!params.theme && themes.includes(params.theme)){
+           document.getElementById("about").classList.add(params.theme);
+         }
+  </script>
+</body>
+</html>

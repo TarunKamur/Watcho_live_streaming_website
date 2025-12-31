@@ -1,0 +1,254 @@
+<html>
+<head>
+<title>Help Center</title>
+<meta charset="utf-8">
+<meta content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0' name='viewport' />
+<link rel="icon" type="image/x-icon" href="https://d2ivesio5kogrp.cloudfront.net/static/suppose/images/supposetv-favicon.png" />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap" rel="stylesheet">
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<style>
+        /* width */
+    ::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    /* Track */
+    ::-webkit-scrollbar-track {
+      background: #1a1a1a;
+      border-radius: 6px;
+    }
+
+    /* Handle */
+    ::-webkit-scrollbar-thumb {
+      background: #3d3a49;
+      border-radius: 6px;
+    }
+
+    /* Handle on hover */
+    ::-webkit-scrollbar-thumb:hover {
+      background: #555;
+    }
+     body{background: #18182f; font-family: "Poppins",sans-serif; line-height: 20px;}
+     .template-fluid{  height: 99%;  overflow: auto; }
+      @media screen and (max-width: 1024px){
+      .template-fluid {height: 100%;}   
+      } 
+     .html-help.template{ background: #18182f; font-size:16px; color:#fff; padding: 20px;}
+      h1{ font-size:22px;margin-top: 10px; margin-bottom: 10px; font-weight: 400;}
+     .template-fluid .html-help.template{padding: 0 20px 0 0 ;background:#18182f;}  
+     @media screen and (max-width : 767px) {.template-fluid .html-help.template {padding-right: 10px;}}
+     @media screen and (max-device-width: 1024px){
+      body{background: #0f0f1c;}
+     .html-help.template{background: #0f0f1c; padding: 10px;}
+     .template-fluid .html-help.template{background:#0f0f1c;}
+     .html-help .temp_inner h1{ font-size:20px;}
+     ::-webkit-scrollbar {
+      display: none;
+     }
+     } 
+     .html-help{padding: 0;}
+     .html-help .temp_inner h1{color:#fff; padding:0; margin:0;}
+     .form-group{padding-top: 20px}
+     .form-group input{color: #fff !important;}
+     .form-group input,.form-group textarea {background: none !important;border: solid 1px #52525c; 
+        border-radius: 4px; height: auto; padding: 10px; color:#fff; font-family: "Poppins",sans-serif;}
+     .form-group input,.form-group textarea {width: 100%;}
+    .form-group input{height: 50px;color:#ffff; padding: 10px;}  
+    .form-group label {font-size: 0.875em;color: rgba(255, 255, 255, 0.7);
+    display: inline-block;padding-bottom: 5px;margin: 0;}
+    .btn:focus,.btn:hover,.btn-theme{background-color:#d99200;color: #fff;border: 1px solid #d99200; min-width: 130px; padding:0; height:40px; line-height: 40px; font-size: 18px; border-radius: 2px;}
+    .btn:disabled{ opacity: 0.5;}
+    .text-danger{display: none;}   
+    .text-danger{display: none;color: #f93822}   
+    *:focus, button, button:focus, .form-control:focus { outline: none !important; box-shadow: none; border: solid 1px #52525c}
+    textarea:focus, input:focus, .form-control:focus{
+        outline: none; border: solid 1px #52525c
+    }
+    /* Change the white to any color */
+    input:-webkit-autofill,
+    input:-webkit-autofill:focus {
+        transition: background-color 600000s 0s, color 600000s 0s;
+    }
+    input[data-autocompleted] {
+        background-color: transparent !important;
+    }
+    
+    .html-help a{ color:#007bff; cursor: pointer;}
+     .html-help a:hover{color: #0056b3;}
+    @media screen and (max-width: 480px){
+      .html-help.template h1{ font-size:22px;}
+      .html-help.template h5{ font-size:18px; margin-bottom:30px;}
+      .html-help.template ul li ol{ padding-left:15px;}
+      .html-help h1{margin-top: 0px;}
+      .form-group input,.form-group textarea{width: 100%;}
+      .btn:focus,.btn:hover,.btn-theme{ width:100%;}
+    }
+
+    .footer{ position: relative;}
+    #successMsg{ position: absolute; bottom:0px; right:20px; padding:10px 30px; background: #21212c; 
+    border:solid 1px #2e2e40; color:#ccc; display: none;}
+</style>
+</head>
+<body>
+    <div class="html-help container-fluid template">
+        <h1 class="title">FirstShows Help Center</h1>
+        <div class="temp_inner">
+            <form>
+                <div class="form-group">
+                  <label for="Name">Name</label>
+                  <input type="text" class="form-control" id="name" placeholder="">
+                </div>
+                <div class="form-group">
+                  <label for="Email">Email Address</label>
+                  <input type="text" class="form-control" id="email" placeholder="">
+                  <span class="text-danger errorEmail">Please Enter valid EmailId</span>
+                </div>
+                <div class="form-group">
+                    <label for="Email">Mobile Number</label>
+                    <input type="text" class="form-control" id="mobile" placeholder="">
+                    <span class="text-danger errorMobile">Please Enter valid Mobile Number</span>
+                </div>
+                <div class="form-group">
+                    <label for="title">What Can We Help You With :</label>
+                    <textarea  type="text" id="title" class="form-control" rows="2"></textarea>
+                    <span class="text-danger errorTitle">Title is required</span>
+                </div>
+                <div class="form-group">
+                    <label for="title">Description :</label>
+                    <textarea  type="text" id="body" class="form-control" rows="3"></textarea>
+                    <span class="text-danger errorBody">
+                        Description is required
+                    </span>
+                </div>
+                <p>Please Enter The Details Of Your Request. A Member Of Our Support Staff Will Respond As Soon As Possible. <a target="_blank" href="mailto:contact@firstshows.com">(contact@firstshows.com)</a></p>
+                 <br/>
+                <p> Subscriptions - You can purchase package(s) on Mobile Apps or Website. It's very convenient to make a purchase from the Firstshows website. After buying package(s) on the website, it will be easier to login to Mobile Apps or TV Apps to enjoy Firstshows content. </p>
+                <br/>
+
+
+                <div class="footer">
+                    <button class="btn btn-theme" id="validation" disabled type="submit">Submit</button> 
+                    <div class="text-success" style="text-align: center;margin-top: 10px;" id="successMsg">
+                    </div>
+                    <div class="text-danger" style="text-align: center;margin-top: 10px;" id="errorMsg"></div>
+                </div>
+    
+            </form>
+        </div> 
+        <script>
+            $("#validation").click(function(){
+                event.preventDefault();
+                validateForm();
+            });
+    
+            $(".form-control").keyup(function(){
+                clearErrormessages();
+            });
+    
+            function validateForm() {
+            if(checkValidation()){
+            var data = {
+            "title" : $('#title').val(),
+            "body" : $('#body').val(),
+            "name" : $('#name').val(),
+            "mobile" : $('#mobile').val(),
+            "email"  : $('#email').val(),
+            };
+            $.ajax({
+            url: "https://firstshows-testapi.revlet.net/service/api/v1/help/request", // "https://firstshows-api.revlet.net/service/api/v1/help/request",  // "http://52.66.173.216:8080/service/api/v1/help/request"
+            type: "POST",
+            headers: {
+                "tenant-code": "firstshows",			
+            },
+            data: JSON.stringify(data),
+            contentType: "application/json; charset=utf-8",
+            success: function (data) {
+                result = JSON.parse(data);
+                if (result.status == true) {
+                    $("#successMsg").text(result['response'].message);
+                    $("#successMsg").css("display", "block");
+                    $('#title').val('');
+                    $('#body').val('');	
+                    $('#email').val('');
+                    $('#mobile').val('');
+                    $('#name').val('');
+                    setTimeout(function(){ $("#successMsg").css("display", "none")}, 3000);
+                } else if (result.status == false) {
+                    $("#errorMsg").text(result["error"].message);
+                    $("#errorMsg").css("display", "block");
+                }
+            },
+            error: function (e) {	
+            },
+            timeout: 60000
+            });
+            }
+            else{
+                if(!$('#title').val()){$(".errorTitle").css("display", "block");}
+                if(!$('#body').val()){$(".errorBody").css("display", "block");}
+                if(!($('#email').val()) && (!$('#mobile').val())){
+                    $("#errorMsg").text("please Enter Email or Mobile Number");
+                    $("#errorMsg").css("display", "block");
+                }
+            } 
+            }
+    
+            function checkValidation() {
+                if(($('#title').val()) && ($('#body').val()) && (($('#email').val()) || ($('#mobile').val()))){
+                    return true;
+                }else{
+                    return false; 
+                }
+            }
+    
+            function clearErrormessages() {
+                $(".text-danger").css("display", "none");
+                if((!!$('#title').val()) && (!!$('#body').val()) && (!!checkEmail() || !!checkMobille())){
+                    $("#validation").attr("disabled", false);
+                }else{
+                    $("#validation").attr("disabled", true);
+                }
+            }
+    
+            function getItem(key) {
+            key='v2-'+key;
+            try {               
+                return JSON.parse(window.localStorage.getItem(key));                
+            }
+            catch (e) {
+                return ''; 
+            }
+            }
+    
+            function getTenantDetails(keyName){
+                var result=getItem('StaticInitData');
+                return result[keyName];
+            }
+    
+            function checkEmail() {
+            if($('#email').val()){
+            var regex ;
+            regex =  new RegExp('^[a-zA-Z0-9._-]+@[a-zA-Z0-9-]+[.][a-zA-Z]{2,4}$');
+            if(!regex.test($('#email').val())){
+            $(".errorEmail").css("display", "block");
+            }
+            return regex.test($('#email').val())
+            }
+            return false;
+            }
+            
+            function checkMobille() {
+            if($('#mobile').val()){
+            var regex ;
+            regex =  new RegExp(/^(\d{1,3}[- ]{1})?\d{10}$/);
+            if(!regex.test($('#mobile').val())){
+            $(".errorMobile").css("display", "block");
+            }
+            return regex.test($('#mobile').val())
+            }
+            return false;
+            }
+        </script>
+      </div>
+</body>
+</html>

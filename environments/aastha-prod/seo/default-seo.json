@@ -1,0 +1,122 @@
+{
+    "default" : {
+        "status": true,
+        "response": {
+            "title": "Aastha",
+            "description": "Watch Aastha anywhere anytime",
+            "keywords": "Aastha",
+            "metaTags": [
+              {
+                  "tagType": "og:title",
+                  "tagName": "property",
+                  "content": "Aastha"
+              },
+              {
+                  "tagType": "og:description",
+                  "tagName": "property",
+                  "content": "Watch Aastha Play anywhere anytime"
+              },
+              {
+                  "tagType": "og:url",
+                  "tagName": "property",
+                  "content": "http://aasthatv.tv/"
+              },
+               {
+                  "tagType": "og:site_name",
+                  "tagName": "property",
+                  "content": "Times Play"
+              },
+              {
+                  "tagType": "og:image",
+                  "tagName": "property",
+                  "content": "https://d2ivesio5kogrp.cloudfront.net/static/aastha/images/aastha_multiple_devices.png"
+              },
+              {
+                  "tagType": "robots",
+                  "tagName": "name",
+                  "content": "index,follow"
+              }
+          ]
+        }
+      },
+    "support" : {
+        "status": true,
+        "response": {
+            "title": "Aastha",
+            "description": "Watch Aastha anywhere anytime",
+            "keywords": "Aastha",
+            "metaTags": [
+              {
+                  "tagType": "og:title",
+                  "tagName": "property",
+                  "content": "Aastha"
+              },
+              {
+                  "tagType": "og:description",
+                  "tagName": "property",
+                  "content": "Watch Aastha Play anywhere anytime"
+              },
+              {
+                  "tagType": "og:url",
+                  "tagName": "property",
+                  "content": "http://aasthatv.tv/"
+              },
+               {
+                  "tagType": "og:site_name",
+                  "tagName": "property",
+                  "content": "Aastha"
+              },
+              {
+                  "tagType": "og:image",
+                  "tagName": "property",
+                  "content": "https://d2ivesio5kogrp.cloudfront.net/static/aastha/images/aastha_multiple_devices.png"
+              },
+              {
+                  "tagType": "robots",
+                  "tagName": "name",
+                  "content": "index,follow"
+              }
+          ]
+        }
+      },
+    "packages" : {
+        "status": true,
+        "response": {
+            "title": "Aastha",
+            "description": "Watch Aastha anywhere anytime",
+            "keywords": "Aastha",
+            "metaTags": [
+              {
+                  "tagType": "og:title",
+                  "tagName": "property",
+                  "content": "Aastha"
+              },
+              {
+                  "tagType": "og:description",
+                  "tagName": "property",
+                  "content": "Watch Aastha Play anywhere anytime"
+              },
+              {
+                  "tagType": "og:url",
+                  "tagName": "property",
+                  "content": "http://aasthatv.tv/"
+              },
+               {
+                  "tagType": "og:site_name",
+                  "tagName": "property",
+                  "content": "Aastha"
+              },
+              {
+                  "tagType": "og:image",
+                  "tagName": "property",
+                  "content": "https://d2ivesio5kogrp.cloudfront.net/static/aastha/images/aastha_multiple_devices.png"
+              },
+              {
+                  "tagType": "robots",
+                  "tagName": "name",
+                  "content": "index,follow"
+              }
+          ]
+        }
+      }
+}

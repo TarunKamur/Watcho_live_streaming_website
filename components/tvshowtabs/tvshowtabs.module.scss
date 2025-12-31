@@ -1,0 +1,71 @@
+@import "variables.scss";
+
+.tabsHome {
+    margin-top: 20px;
+    position: relative;
+    z-index: 2;
+    min-height:300px;
+    @include breakpoint(tablet) {  margin-top: 0; margin-bottom: 60px; }
+        .tabsInner{
+            &.active{display: block;}
+            &.inactive{display: none;}
+        }
+   
+}
+.seasontitles{
+    padding: 8px 20px 8px 8px;
+    border-radius: 2px;
+    border: 1px solid #ccc;
+    font-size: 0.700rem;
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-position: right 8px top 13px;
+    appearance: none;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='black'><polygon points='0,0 12,0 6,6'/></svg>");
+    text-transform: uppercase;
+    background-size: 8px 10px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    outline: none;
+    color: #262525;
+    font-style:normal;
+    
+}
+.contentTabs{    
+    margin-bottom: 15px; 
+    padding: 0 55px; 
+    @include breakpoint(laptop) {
+        padding: 0 58px;
+      }
+      @include breakpoint(desktop-small) {
+        padding: 0 30px;
+      }
+      @include breakpoint(tablet) {
+        padding: 0 20px;
+      }
+    @include breakpoint(mobile){
+        padding: 0px 10px;
+    }
+    .contenttab_button{
+        color: #ffffff !important; 
+        padding: 0px;
+        margin-right: 40px;
+        font-size: 20px;
+        font-weight: 600;
+        text-transform: none;
+        @include breakpoint(mobile){
+            font-size: 16px;
+        }
+    }
+}
+
+.tabsInner1{ padding:0 55px; margin-bottom:10px;
+    @include breakpoint(mac) { }
+    @media (max-width: 1299px) { padding:0 55px; }
+    @include breakpoint(tablet) {  padding:0 15px; }
+}
+
+.activeTab{
+    color: $primary-button-text-color;
+    @include breakpoint(tablet) { color: $primary-color; }
+}

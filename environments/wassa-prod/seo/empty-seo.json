@@ -1,0 +1,13 @@
+{
+  "status": true,
+  "response": {
+      "title": "Wassa",
+      "metaTags": [ 
+        {
+            "tagType": "robots",
+            "tagName": "name",
+            "content": "noindex, nofollow"
+        }
+      ]
+  }
+}

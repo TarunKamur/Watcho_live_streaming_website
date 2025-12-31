@@ -1,0 +1,33 @@
+@import "variables.scss";
+
+.listHome {
+  .listTitle {
+    color: $white-color;
+    font-size: 22px;
+    font-weight: 400;
+    display: none;  
+    margin: 100px 0 0px 0;
+    @include breakpoint(mac){font-size: 20px;}
+    @include breakpoint(mobile){margin: 12px 0 0px 0;}
+  }
+
+  .listItems {
+    padding: 0px 35px !important;
+    @include breakpoint(mobile){
+      padding: 0px 10px !important;
+    }
+    .cardItem {
+      display: inline-block;
+      margin: none !important;
+    }
+  }
+}
+
+.listSearch
+{
+  .listTitle {
+    display: block;  
+    margin: 40px 0 0px 0;
+    font-weight: 500;
+  }
+}

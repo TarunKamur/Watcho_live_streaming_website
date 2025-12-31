@@ -1,0 +1,156 @@
+@import 'variables.scss';
+.sharecontent_modal {
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 999999;
+  display: block;
+  overflow-x: hidden;
+  overflow-y: auto;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  .cross_icon {
+    cursor: pointer;
+    position: absolute;
+    right: 10px;
+    top: 15px;
+    &:hover {
+      text-decoration: none !important;
+    }
+  }
+  .main_modal {
+    // margin: 100px auto;
+    transform: translate(0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    @include breakpoint (mobile) {transform: none;
+      position: static;  margin: 100px auto;}
+    &:focus-visible {
+      outline: none !important;
+    }
+    .modal_wrapper {
+      width: 520px;
+      height: 510px;
+      @include breakpoint(mobile) {
+        width: 320px;
+        height: 220px;
+      }
+      .modal_content {
+        background: $profile-popup-bg;
+        border-radius: 5px;
+        color: $grey-text-color;
+        padding: 50px 70px;
+        display: block;
+        position: relative;
+        .modal_content_inner {
+          text-align: center;
+          .profile_img {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            img {
+              width: 120px;
+              height: 120px;
+              border-radius: 100%;
+            }
+          }
+          .otp_Txt {
+            font-size: 22px;
+            margin-top: 52px;
+            color: $text-color;
+            &.View_Txt {
+              margin-top: 15px;
+              word-wrap: break-word;
+            }
+          }
+          .otp_subTxt {
+            margin-top: 20px;
+            font-size: 14px;
+            color: $text-color;
+            opacity: 0.65;
+            max-width: 410px;
+            word-break: break-word;
+            &.View_subTxt {
+              margin-top: 5px;
+            }
+          }
+          .otp_block {
+            margin-top: 50px;
+            display: flex; justify-content: center;     align-items: center;     flex-direction: column;
+            .text_danger1{ color:$danger; font-size:14px; position: relative; width: 100%;
+              margin-top: 10px;  display: flex; justify-content: center;
+              span{ text-align: center;
+                width: 100%;
+    float: left;
+    word-wrap: break-word;
+                // position: absolute;
+              }
+            } 
+            .forget_pin
+            {
+              // opacity: 0.6;
+              text-align: center;
+              cursor:pointer;
+              color: $primary-color;
+              margin-block: 5px;
+            }
+            input {
+              width: 50px !important;
+              height: 50px;
+              padding: 0;
+              margin-right: 5px;
+              text-align: center;
+              border: 1px solid #FFFFFF14;
+              border-radius: 5px;
+              // background: none !important;
+              background: #CCCCCC  !important;
+              color: $black-color;
+              font-size: 16px;
+              outline: none;
+            }          
+          }
+          .footer_actions {
+            padding-top: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            button {
+              padding: 12px 0px;
+              border: none;
+              background: rgba(255, 255, 255, 0.1);
+              font-size: 16px;
+              width: 160px;
+              text-align: center;
+              border-radius: 2px;
+              -moz-border-radius: 2px;
+              -webkit-border-radius: 2px;
+              color: $text-color;
+              border-radius: 2px;
+              -moz-border-radius: 2px;
+              -webkit-border-radius: 2px;
+               @include breakpoint(mobile){ font-size:14px; width:110px;}
+              &:first-child {
+                margin-right: 16px;
+              }
+              &:last-child {
+                background: $primary-color;
+                color: $primary-button-text-color;
+                transition: background-color 0.4s ease;
+                &:hover {
+                    background-color:#cfb400 !important;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

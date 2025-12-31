@@ -1,0 +1,305 @@
+@import 'variables.scss';
+
+#banner_cont{ background: $banners-bg;}
+
+.banners_wrap{
+  position: relative;
+  padding-bottom: 35%;
+  @include breakpoint(tablet) {padding-bottom: 0; top: -51px;}
+  .banner_cont{
+    margin-top: 0px;
+    width: 100%;
+    position: relative;
+    margin-top: 60px;
+      @include breakpoint(tablet) {margin-top: 5px; margin-bottom: 25px;}
+      @include breakpoint(mobile) {top: 8px; }
+  }
+}
+.swiper{ margin-top:20px;}
+.img_responsive{position: relative;   transition: 2ms; width: 100%;
+  border-radius: 12px;
+  // aspect-ratio: 3/1.8;
+   aspect-ratio: 16/9;
+  @include breakpoint(tablet){display: block !important;}
+  @include breakpoint(mobile){aspect-ratio: 2/3;}
+  &.img_aplyZIndex{     //position: absolute;
+  z-index: 0; 
+  @include breakpoint(tablet){position: relative;}
+}}
+.banner_about {
+  position: absolute;
+  bottom: 10px;
+  left: 20px;
+  color:white;
+  @include breakpoint (mobile){ width: 100%; left: 0; display: flex; flex-direction: column-reverse;}
+   span {
+    img {
+      width: 200px;
+      height: auto;
+      display: block;
+      @include breakpoint (mobile) {display: none;}
+      @include breakpoint (desktop-big) { width: 300px;}
+      // width: auto;
+    }
+  }
+  .banner_description {
+    color:#ccc;
+    margin-block: 15px;
+    font-size: 12px;
+    text-align: left;
+    .movie_agelimit{ border: 1px solid #ccc; padding: 1px 5px; border-radius: 2px;}
+    @include breakpoint (mobile) {
+        display: flex;
+        justify-content: center;  
+        // align-items: center;     
+        //position: absolute;          
+        margin-block: 10px;
+        gap: 2px;   
+        
+    }
+    @include breakpoint (desktop-big) { font-size: 16px; }
+   
+  }
+  .banner_buttons {
+    margin-top: 20px;
+    display: flex;
+    column-gap: 20px;
+    @include breakpoint (mobile){justify-content: center;}
+    .watchnow_btntxt {
+      // width: 140px;
+      height: 35px;
+      padding: 10px 30px;
+      background-color: $white-color;
+      display: block;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 3px !important;
+      transition: background-color 0.4s ease;
+      @include breakpoint (desktop-big) { height: 50px; }
+      &:hover{ background-color: $primary-color; }
+      @include breakpoint (mobile) {   }  
+      .crownicon{ padding-right: 0px; margin-right: 4px; margin-top: 0px; }
+      img {
+        width: 20px;
+        height: 20px;
+        padding-right:5px;
+        margin-top: 2px;
+        @include breakpoint (mobile) {
+          width: 20px;
+          height: 20px;
+        }
+        @include breakpoint (desktop-big) { width: 30px; height: 30px; }  
+      }
+      span {
+        font-family: "RobotoBold";
+        color:#212121;
+        font-size: 14px;
+        @include breakpoint (desktop-big) {  font-size: 16px; }
+      }
+      
+    }
+    .mybingelist_btn {
+      position: relative;
+      width: 35px;
+      height: 35px;
+      background-color: #ffffff24;
+      border-radius: 50% !important;
+      // border: 1px solid #99999980;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 3px;
+      display: block;
+      @include breakpoint (mobile) {display: none;}
+      @include breakpoint (desktop-big) { width: 50px; height: 50px; }
+     img{ width: 25px; height: 25px; margin: 0px auto; 
+      position: relative;
+      z-index: 2;
+      @include breakpoint (desktop-big) { width: 30px; height: 30px; }  
+      &:hover + .fancy_tool_tip {
+        opacity: 1;
+        top: -35px; 
+      }
+     }
+     .fancy_tool_tip {
+      position: absolute;
+      height: 34px;
+      line-height: 34px;
+      left: 50%;
+      top: -35px;
+      padding: 0px 10px;
+      background: $fancy-tool-tip-bg;
+      color: $black-color;
+      font-size: 11px;
+      white-space: nowrap;
+      transform: translate(-50%, -50%);
+      transition: opacity 0.15s ease-in, top 0.15s ease-in,
+      width 0.15s ease-in;
+      opacity: 0;
+      border-radius: 6px;
+      pointer-events: none; 
+      z-index: 1;
+      @include breakpoint(mobile) {
+        display: none;
+      }
+    }
+    &:hover {
+      .fancy_tool_tip {
+        opacity: 1;
+        &::after {
+          content: "";
+          width: 15px;
+          height: 15px;
+          background: $fancy-tool-tip-bg;
+          border-radius: 0px;
+          position: absolute;
+          left: 0;
+          right: 0;
+          margin: auto;
+          bottom: -4px;
+          transform: rotate(45deg);
+          z-index: 0;
+        }
+      }
+    }
+    &:hover{
+      border:1px solid #fff;
+    }
+    }
+  }
+}
+.JWPlayers_parent{display: block; 
+  overflow:hidden ;
+  @include breakpoint(tablet){display: none ;}
+  &::before{ content:""; position: absolute; bottom:0px; left:0; width:100%; height:40%; 
+    background-image: $banners-gradient;
+    z-index: 1;
+    // @include breakpoint(mobile){ bottom:5px;}
+  }
+}
+.imgContainer {
+  //height: auto;
+  //width:100vw;
+  position: relative;
+  img.img_responsive {
+    position: relative  !important;
+    cursor: pointer;
+    // background-image: url('https://d3pzsvccentnu6.cloudfront.net/images/banners_overlay.svg');
+    // background-color: #212121;
+    // background-size: cover;
+    // background-repeat: no-repeat;
+    opacity: 0.5; 
+   @include breakpoint (mobile) {
+    background: linear-gradient(146deg, #ECC440, #FFFA8A, #DDAC17, #FFFF95);
+    border-radius: 8px;
+    padding: 2px;}
+  }
+  &::before{ content:""; position: absolute; bottom:0px; left:0; width:100%; height:36%; 
+    background-image: $banners-gradient !important;
+    z-index: 1;
+    background-image: none;
+    opacity: 0.7;
+    // @include breakpoint(mobile){ bottom:5px;}
+  }
+  img.img_responsive:active::before {
+    background-image: url('https://d3pzsvccentnu6.cloudfront.net/images/banners_overlay.svg'); 
+  }
+}
+
+.prev,
+.next {
+  top: 50%;
+  position: absolute;
+  transform: translateY(-50%);
+  padding: 3px;
+  width: 60px;
+  height: 60px;
+  z-index: 1;
+  cursor: pointer;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  background: $banners-btns;
+  border-radius: 50%;
+
+  &:before {
+    content: "";
+    border: solid #fff;
+    border-width: 0 3px 3px 0;
+    display: inline-block;
+    padding: 0px;
+    margin-left: 5px;
+    position: absolute;
+    left: 3px;
+    right: 0;
+    margin: auto;
+    top: 0;
+    bottom: 0;
+    transform: rotate(135deg);
+    width: 12px;
+    height: 12px;
+  }
+}
+.prev {
+  left: 30px;
+}
+.next {
+  right: 30px;
+  &:before {
+    transform: rotate(-45deg); left:0; right:3px;
+  }
+}
+
+
+  .customPaginationClass{ 
+    bottom: calc(15% + 50px) !important;
+    @include breakpoint(mobile) {bottom: 8px !important;}
+  }
+
+.videoCustomPaginationClass{ bottom: calc(33% + 50px) !important;
+  @include breakpoint(mobile) {bottom: 8px !important;}}
+.Player_Container{
+  aspect-ratio: 3/1.5;
+  overflow: hidden;
+  position: relative;
+  border-radius: 20px;
+}
+.ShakaVideoPlayer{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.player_mute{
+  position: absolute !important;
+  right: 4%;
+  bottom:0px !important;
+  width: 35px !important;
+  margin: 6px;
+  height: 35px !important;
+  z-index: 9999;
+  background: $banners-btns;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+ 
+.tvShowTrailerimage {
+  position: absolute;
+  right: 0;
+  top: 0px;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  @include breakpoint(mac) {
+    top: 0px;
+  }
+  @include breakpoint(mobile) {
+    display: none;
+  }
+}

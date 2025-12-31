@@ -1,0 +1,112 @@
+<html>
+
+<head>
+    <base href="/">
+    <title>Wassa</title>
+    <meta charset="utf-8">
+   <link rel="icon" type="image/x-icon" href="https://d2ivesio5kogrp.cloudfront.net/static/wassa/images/lync1.png" />
+    <meta content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0' name='viewport' />
+    <script type="text/javascript" src="http://dd5fjho32kkoi.cloudfront.net/staticstorage/yuppflix_files/jQuery.min.js?v=0.31"></script>
+   
+
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u"
+    crossorigin="anonymous">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+   
+    body {
+        background-color: #eaeaea;
+        color: #9ea2ac;
+        font-size: 14px;
+        font-family: 'Lato', sans-serif;
+        background: url(https://yuppstatic.akamaized.net/yupptv/yupptv_new/Web/Content/images/layer-1-5-4.png);
+    }
+
+    .bgimg {
+
+        background-attachment: fixed;
+        margin-left: 0;
+        margin-right: 0;
+        margin-top: 30px;
+        padding: 30px 0;
+    }
+    a {
+        color: #ffffff;
+    }
+    .wasa{ display: block;overflow: hidden;}
+    ul{overflow: hidden;display: flex;align-items: center;justify-content: center;padding: 0;}
+    li{float:left; list-style: none;
+        }
+    img{width: 90%;}
+    
+</style>
+
+</head>
+
+<body> 
+
+    <div class="container" >
+        
+        <section>
+
+            <div class="row bgimg" id="container-in">
+                <div class="col-md-12 text-center">
+                    <img src="https://d2ivesio5kogrp.cloudfront.net/static/images/wassa_logo.png" style="padding: 15px 0; width: 90px;">
+                </div>
+                <div class="text-center col-md-12">
+                    <h4 style="color:#9ea2ac; font-size: 20px; font-weight: bold;">Watch Wassa on the Go!</h4>
+                    <h4 style="color:#9ea2ac; font-size: 16px; font-weight: bold;">Download our Mobile App on your phone.</h4>
+                </div>
+            </div>
+            <div class="wasa">
+                <ul style="text-align: center;">
+                  <li class="">
+                      <a target="_blank" href=" https://itunes.apple.com/app/wassa/id1445555040?mt=8"><img class="img-responsive yupptv-white-app-image-auto" 
+                        src="https://d13v5ue6svgdmz.cloudfront.net/images/float_bar/iOSAppstore-1.png"></a>
+                  </li>
+                  <li class=""><a target="_blank" href="https://play.google.com/store/apps/details?id=com.wassa">
+                    <img class="img-responsive yupptv-white-app-image-auto" src="https://d13v5ue6svgdmz.cloudfront.net/images/float_bar/GooglePlay-1.png"></a>
+                </li>
+                </ul>
+            </div>
+        </section>
+     
+    </div>
+    
+    <script>
+        function getMobileOperatingSystem() {
+            var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+            // Windows Phone must come first because its UA also contains "Android"
+            if (/windows phone/i.test(userAgent)) {
+                return "Windows Phone";
+            }
+
+            if (/android/i.test(userAgent)) {
+                return "Android";
+            }
+
+            // iOS detection from: http://stackoverflow.com/a/9039885/177710
+            if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+                return "iOS";
+            }
+
+            return "unknown";
+        }
+   
+    </script>
+
+    <script>
+        (function DetectAndServe() {
+            let os = getMobileOperatingSystem();
+            if (os == "Android") {
+                window.location.href = "https://play.google.com/store/apps/details?id=com.wassa";
+            } else if (os == "iOS") {
+                window.location.href = "https://apps.apple.com/app/wassa/id1445555040";  
+            }
+           }
+        )();
+    </script>
+</body>
+
+</html>

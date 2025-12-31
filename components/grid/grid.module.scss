@@ -1,0 +1,75 @@
+@import "variables.scss";
+.listHome {
+  .listTitle, h1 {
+    color: #e5e5e5;
+    font-size: 22px;
+    font-weight: 400;
+    display: flex;  
+    align-items: flex-start;
+    gap: 15px;
+    margin: 130px 0 10px 0;
+    @include breakpoint(mac){font-size: 20px; margin-top:130px;}
+    @include breakpoint(mobile){margin: 20px 0 10px 0; font-size: 16px; }
+    img {
+      @include breakpoint (mobile) {width: 20px;}
+    }
+    h1{ font-size: 22px;display: flex; margin-top: 0px;
+      @include breakpoint(mac){font-size: 20px; }
+      @include breakpoint(mobile){font-size: 16px; }
+      
+  .favBtnEdit{ margin-left:auto; background: #262626; padding:0px 18px; font-size:14px; position: relative; z-index: 1; 
+    color:#e5e5e5; height:30px; line-height: 30px; cursor: pointer; width: 73px; text-align: center;  -webkit-user-select: none; /* Safari */
+    -ms-user-select: none; /* IE 10+ and Edge */
+    user-select: none;}
+    }
+  }
+
+  .listItems {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: flex-start;
+    .cardItem {
+      display: inline-block;
+      position: relative;
+    }
+  }
+  // .listTitle+.listItems{
+  //   @include breakpoint(mobile){ 
+  //     margin-top: 60px;
+  //   }
+  // }
+  .listTitleBox{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+    
+    @include breakpoint(tablet){ padding: 16px 20px 16px 10px; top: 0; position: fixed; top: 0; 
+      right: 0; z-index: 11; background: #232323; font-size: 16px; width: 100%;
+    } @include breakpoint(mobile){ padding: 16px 20px 16px 6px; 
+    }
+    .back{ cursor:pointer;}
+  } 
+  .episodeslistItems {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: flex-start;
+    padding: 0 46px;
+    @include breakpoint(laptop) {
+       padding:0 48px;
+    }
+    @include breakpoint(desktop-small) {
+      padding:0 25px;
+    }
+    @include breakpoint(tablet) {
+      padding:0 15px;
+    }
+    @include breakpoint(mobile){padding: 0px;}
+    .episodescardItem {
+      width: 100%;
+      display: inline-block;
+      position: relative;
+    }
+  }
+}

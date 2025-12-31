@@ -1,0 +1,59 @@
+@import 'variables.scss';
+
+.modal_size{ max-width: 500px; background: $popup-bg-gradient; color: $grey-text-color;padding: 40px 0 40px 0px; 
+    @include breakpoint(mobile) { max-width: 100%; }  
+    .popup_topImg{
+        text-align: center;
+        img{width: 50px; height: 50px;}
+    }
+    .title{
+        .cross_icon{ cursor: pointer; position: absolute; top:10px; right: 10px; 
+            &:hover{text-decoration: none !important; }
+        }
+       
+        .popup_title{
+            width: 100%; margin-bottom: 15px; font-size: 10px;
+            letter-spacing: .14px; font-weight: 100; color: $text-color; line-height: normal; text-align: center;
+            h2{ font-size:18px; font-weight: normal; max-width: 80%; margin:0 auto;
+                @include breakpoint(mobile) { font-size:16px;}
+                @include breakpoint(mobile-common) { max-width: 100%;}
+            }
+        }   
+        .popup_title2{width: 100%; padding: 0px 50px 30px; margin-top: -21px; font-size: 12px;
+            letter-spacing: .14px; font-weight: normal; color: $text-color; opacity: 0.8; line-height: normal; text-align: center;}
+            h3{font-weight: normal;}
+    }
+ 
+    .btn{ display: flex; justify-content: center; align-items: center;  flex-wrap: wrap;
+        justify-content: center; align-items: center; flex-wrap: wrap; gap: 10px; padding: 0 20px;
+        button{ min-width: 120px;border-radius: 2px;font-size: 14px; height: 40px; padding: 10px; gap:10px;
+            margin:0;
+        }
+    }
+    .isDisabled{
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+    .description{
+        max-width: 90%; margin:0 auto;
+        font-size: 16px;
+        margin-bottom:30px;
+        .description_points_ul
+        {
+          font-size: 14px;
+        //   list-style: none;
+          padding-left: 10px;
+        //   background-color: red;
+          margin-top:15px;
+          li {
+            position: relative;
+            padding-left: 1em; 
+            // text-indent: -1em;
+            padding-bottom:4px;
+          }
+        }
+
+    }
+}
+
+

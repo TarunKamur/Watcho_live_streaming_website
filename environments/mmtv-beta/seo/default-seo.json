@@ -1,0 +1,122 @@
+{
+    "default" : {
+        "status": true,
+        "response": {
+            "title": "Manorama Max",
+            "description": "Watch Manorama Max anywhere anytime",
+            "keywords": "Manorama Max",
+            "metaTags": [
+              {
+                  "tagType": "og:title",
+                  "tagName": "property",
+                  "content": "Manorama Max"
+              },
+              {
+                  "tagType": "og:description",
+                  "tagName": "property",
+                  "content": "Watch Manorama Max anywhere anytime"
+              },
+              {
+                  "tagType": "og:url",
+                  "tagName": "property",
+                  "content": "https://manoramamax.com/"
+              },
+               {
+                  "tagType": "og:site_name",
+                  "tagName": "property",
+                  "content": "Manorama Max"
+              },
+              {
+                  "tagType": "og:image",
+                  "tagName": "property",
+                  "content": "https://d2ivesio5kogrp.cloudfront.net/static/manoramamax/images/logo.svg"
+              },
+              {
+                  "tagType": "robots",
+                  "tagName": "name",
+                  "content": "index,follow"
+              }
+          ]
+        }
+      },
+    "support" : {
+        "status": true,
+        "response": {
+            "title": "Manorama Max",
+            "description": "Watch Manorama Max anywhere anytime",
+            "keywords": "Manorama Max",
+            "metaTags": [
+              {
+                  "tagType": "og:title",
+                  "tagName": "property",
+                  "content": "Manorama Max"
+              },
+              {
+                  "tagType": "og:description",
+                  "tagName": "property",
+                  "content": "Watch Manorama Max anywhere anytime"
+              },
+              {
+                  "tagType": "og:url",
+                  "tagName": "property",
+                  "content": "https://manoramamax.com/"
+              },
+               {
+                  "tagType": "og:site_name",
+                  "tagName": "property",
+                  "content": "Manorama Max"
+              },
+              {
+                  "tagType": "og:image",
+                  "tagName": "property",
+                  "content": "https://d2ivesio5kogrp.cloudfront.net/static/manoramamax/images/logo.svg"
+              },
+              {
+                  "tagType": "robots",
+                  "tagName": "name",
+                  "content": "index,follow"
+              }
+          ]
+        }
+      },
+    "packages" : {
+        "status": true,
+        "response": {
+            "title": "Manorama Max",
+            "description": "Watch Manorama Max anywhere anytime",
+            "keywords": "Manorama Max",
+            "metaTags": [
+              {
+                  "tagType": "og:title",
+                  "tagName": "property",
+                  "content": "Manorama Max"
+              },
+              {
+                  "tagType": "og:description",
+                  "tagName": "property",
+                  "content": "Watch Manorama Max anywhere anytime"
+              },
+              {
+                  "tagType": "og:url",
+                  "tagName": "property",
+                  "content": "https://manoramamax.com/"
+              },
+               {
+                  "tagType": "og:site_name",
+                  "tagName": "property",
+                  "content": "Manorama Max"
+              },
+              {
+                  "tagType": "og:image",
+                  "tagName": "property",
+                  "content": "https://d2ivesio5kogrp.cloudfront.net/static/manoramamax/images/logo.svg"
+              },
+              {
+                  "tagType": "robots",
+                  "tagName": "name",
+                  "content": "index,follow"
+              }
+          ]
+        }
+      }
+}

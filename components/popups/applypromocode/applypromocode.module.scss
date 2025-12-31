@@ -1,0 +1,131 @@
+@import 'variables.scss';
+.content_modal{
+    width: 400px;
+    border-radius: 2px;
+    margin: 0px !important;
+    @include breakpoint (mobile-common-land ) {width:300px;}
+    .content_header{
+         padding: 15px;
+         background: transparent radial-gradient(circle at 50% -63%, #bbb8b8 -77%, #211e1e 53%) 0% 0% no-repeat padding-box;
+         h3{color: $primary-color; font-size: 18px; text-align: center;
+          @include breakpoint (mobile-common-land) {font-size: 16px;}
+         }
+        .cross_icon{color: #FFFFFFB3; position: absolute; right: 15px;top: 13px; cursor: pointer; }
+    }
+    .content_body{
+        background-color: #FFFFFF; padding: 15px 20px 25px;
+        @include breakpoint (mobile-common-land ) {padding: 15px 15px 20px;}
+        p{color: #999999; font-size: 14px;    margin-block: 5px;
+            @include breakpoint (mobile-common-land) {font-size: 12px;}}
+        .plan_details{
+            display: flex; gap: 15px; width: 100%; margin-top:10px;
+            @include breakpoint (mobile-common-land ) {gap: 10px;}
+            img{ width: 45px;
+            @include breakpoint (mobile-common-land) {width: 40px;}
+            }
+            .package_name{
+                h3{color: #000000; font-size: 16px; margin-bottom: 5px;
+                    @include breakpoint (mobile-common-land ) {margin-bottom: 3px; font-size: 14px;}
+                }
+                span{font-size: 13px; color: #999999; 
+                    @include breakpoint (mobile-common-land) {font-size: 11px;}}
+            }
+            .price{position: absolute; right: 20px; font-size: 18px; color: #000000;
+                @include breakpoint (mobile-common-land ) {right: 11px; font-size: 15px;}
+            }
+        }
+        .apply_code{  margin-block: 20px; width: 100%;
+            p{ color: #999999; font-size: 13px;     margin-bottom: 5px;
+                @include breakpoint (mobile-common-land) {font-size: 12px;}}
+            .entered_code{
+              input{border:2px dashed #0AD117; width: 75%; padding: 12px 15px; color: #323232; background-color: #EDEDED;        
+                border-radius: 4px;outline: none !important;
+              }  
+              .cross_icon{width: 35px; cursor: pointer; position: absolute; right: 60px;
+                @include breakpoint(mobile-common-land){right: 25px;}
+              }
+            }
+            .enter_code_apply{ display: flex; gap: 15px;
+                @include breakpoint (mobile-common-land ) {gap: 10px;}
+                input{ width: 75%; padding: 12px 15px; color: #323232;  background-color: #EDEDED; border: none;
+                 border-radius: 4px;outline: none !important;
+                }
+                button{ background-color: $primary-color; width: 25%; padding: 12px ; text-align: center;  font-size: 15px; transition: background-color 0.4s ease;
+                    &:hover {
+                        background-color:#cfb400 !important;
+                    }
+                    @include breakpoint(mobile-common-land){padding: 10px ;}}
+            }
+            .success_text{color: #0AD117;}
+            .error_text{color: #FF0000;}
+            .copun_valid_msg{color: #0AD117;}
+        }
+        .offer_saved_amount{
+            @include breakpoint (mobile-common-land ) { font-size: 14px;}}
+        .code_details{
+            display: flex;     background-color: #EDEDED;     padding: 10px 15px;     border: 2px dashed #ccc;
+            justify-content: space-between;
+            align-items: center; border-radius: 8px;
+            @include breakpoint (mobile-common-land ) { padding: 6px 12px; }
+            .offer_saved_amount{border:none; color: #000000;}
+            .code_and_offer{
+                h4{font-size: 15px; @include breakpoint(mobile-common-land){font-size: 13px;}}
+                p{color: #444444; font-size: 13px; @include breakpoint(mobile-common-land){font-size: 10px;}}
+            }
+            button{background: none !important; color: #0AD117; width: fit-content; font-size: 15px;    position: relative;
+                bottom: 15px;
+                @include breakpoint (mobile-common-land ) { bottom: 12px; font-size: 12px;  }
+            }
+        }
+        .coupon_notsupport_note{
+            color: #160120;font-size: 10px;
+        }
+        .discount_and_total_price{
+            display: flex; justify-content: space-between; margin-block: 20px; border-top: 1px solid #ccc;
+            border-bottom: 1px solid #ccc; align-items: center; flex-direction: column; padding-block: 10px;
+            @include breakpoint (mobile-common-land ) {margin-block: 15px;
+                padding-block: 0px; }
+            .discount_amount{display: flex; width: 100%;
+                justify-content: space-between;
+                align-items: center;
+            p{color: #160120; font-size: 16px;  font-family: "RobotoMedium";
+                @include breakpoint (mobile-common-land ) {font-weight: 400; font-size: 15px; font-family: "RobotoRegular";}
+            }
+            span{    font-family: "RobotoMedium";
+                @include breakpoint (mobile-common-land ) { font-weight: 400; font-size: 15px; font-family: "RobotoRegular";}
+            }
+           }
+           .total_amount{display: flex;width: 100%;
+            justify-content: space-between;
+            align-items: center;
+            p{color: #160120; font-size: 16px;  font-family: "RobotoMedium";
+                @include breakpoint (mobile-common-land ) {font-weight: 500; font-family: "RobotoMedium";}
+            }
+            span{ font-family: "RobotoMedium";
+                @include breakpoint (mobile-common-land ) { font-family: "RobotoMedium"; }
+            }
+           }
+        }
+        .total_price{
+            font-family: 'RobotoMedium';
+            display: flex; justify-content: space-between; margin-block: 20px; padding-block: 15px; border-top: 1px solid #ccc;
+            border-bottom: 1px solid #ccc; align-items: center;
+            @include breakpoint (mobile-common-land ) {margin-block: 12px; padding-block: 7px; }
+            p{color: #160120; font-size: 16px; 
+                @include breakpoint (mobile-common-land ) {font-weight: 500;font-size: 15px; }
+            }
+            span{ font-weight: 600;
+                @include breakpoint (mobile-common-land ) { font-weight: 500; font-size: 15px;}
+            }
+        }
+        .proceed_btn{
+            background-color: $primary-color; width: 100%; border-radius: 4px;     padding: 13px 10px;     font-weight: 400;
+            font-size: 16px;  font-weight: 600; transition: background-color 0.4s ease; 
+            color: $black-color !important;
+            &:hover {
+                background-color:#cfb400 !important;
+            }
+            @include breakpoint (mobile-common-land ) { font-weight: 500; font-size: 16px;      padding:  10px; }
+        }
+    }
+}

@@ -1,0 +1,252 @@
+[
+    {
+        "id": 1,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-1\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-1\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">What is News9 Plus? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+
+        "answer": "<div class=\"collapse\" id=\"faq-1\" style=\"\"> <div class=\"card card-body border-0 p-0\"> <p class=\"faq-text\">News9 Plus is a premium news OTT platform and current affairs platform offering long-form, high-quality audio-visual content. Designed with cutting-edge storytelling techniques, it brings you insightful narratives and engaging infotainment, combining informative, educational, and entertaining content into a seamless viewing experience. As India’s first dedicated news OTT service, News9 Plus delivers in-depth reporting, expert analyses, and captivating stories, keeping you ahead with the latest developments from around the globe. </p></div> </div>"
+    },
+    {
+        "id": 2,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-2\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-2\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">How to Install News9 Plus? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+
+        "answer": "<div class=\"collapse\" id=\"faq-2\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"><h4>Android:</h4><ol><li>Open the Google Play Store on your Android mobile phone.</li><li>Search for <strong>News9 Plus</strong>.</li><li>Click on <strong>Install</strong> to start downloading.</li></ol><h4>iOS:</h4><ol><li>Open the Apple App Store on your iPhone.</li><li>Search for <strong>News9 Plus</strong>.</li><li>Click on <strong>Get</strong> to start downloading.</li></ol></p></div></div>"
+    },
+    {
+        "id": 3,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-3\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-3\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">How to Sign Up for News9 Plus on Mobile and Website? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-3\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">You can sign up for News9 Plus by entering your mobile number and successfully verifying the OTP (One-Time Password) OR by entering your email address and password. Additionally, you can sign up using your social media accounts, such as Google or Facebook, for a faster and more convenient registration experience. </p></div></div>"
+    },
+    {
+        "id": 4,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-4\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-4\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">How Do I Delete My News9 Plus Account? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        
+        "answer": "<div class=\"collapse\" id=\"faq-4\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"><h4>Android / iOS Mobile App:</h4> <ol><li>Tap the <strong>hamburger menu (☰)</strong> on the top-left corner of the screen.</li><li>Select <strong>Account Settings</strong> from the menu.</li><li>Scroll down and tap <strong>Delete</strong> under the <strong>Delete Account</strong> section.</li></ol><h4>Web Browser / Mobile Browser:</h4> <ol><li>Click on the <strong>profile icon</strong> at the top right.</li><li>Tap on <strong>Account Settings</strong>.</li><li>Click on <strong>Delete</strong>.</li></ol><p><strong>Please note: Deleting your account is irreversible, and all your data will be permanently removed.</strong></p></p></div></div>"
+    },
+    {
+        "id": 5,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-5\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-5\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">How Long Does It Take to Delete My Account? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-5\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">Account deletion on News9 Plus is processed <strong>immediately</strong> upon your request. Please note that this action is <strong>irreversible</strong> - any active subscriptions, along with associated data, will be permanently deleted and cannot be recovered. </p></div></div>"
+    },
+    {
+        "id": 6,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-6\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-6\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">Can I Cancel My Account Deletion Request? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-6\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">If you change your mind after requesting account deletion, contact us immediately at  <a href=\"mailto:support@news9plus.com\">support@news9plus.com</a>. If your account hasn’t been deleted yet, we will cancel the deletion process and restore your account. If the deletion process has already been completed, we cannot recover your account. </p></div></div>"
+    },
+    {
+        "id": 7,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-7\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-7\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">What Happens to My Data After My Account is Deleted? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-7\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">Upon account deletion, all your personal data and content associated with your News9 Plus account will be permanently removed from our servers. This action is irreversible. </p></div></div>"
+    },
+    {
+        "id": 8,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-8\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-8\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">Devices You Can Stream News9 Plus On: </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-8\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">You can stream News9 Plus on iOS and Android phones & tablets, desktop, and mobile web browsers. In addition, News9 Plus is now available on Connected TVs, Android TVs, and Fire TVs. You can also cast content directly to your TV using Chromecast. </p></div></div>"
+    },
+    {
+        "id": 9,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-9\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-9\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">System Requirements for Installing News9 Plus: </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-9\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"> News9 Plus works best with the below minimum system requirement: <br/><strong>- Android 5.0 </strong><br/> <strong>- iOS 12.0 </strong><br/> <strong>- iPadOS 12.0</strong> <br/><strong>- Last 3 major versions of browsers - Chrome, Firefox , safari</strong>  </p></div></div>"
+    },
+    {
+        "id": 10,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-10\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-10\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\"> Number of Devices a User Can Login to Simultaneously: </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-10\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">A user can log in to<strong> up to 8 devices simultaneously</strong> on News9 Plus. This allows flexibility across multiple devices for seamless content access. </p></div></div>"
+    },
+    {
+        "id": 11,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-11\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-11\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\"> What Happens If I Exhaust the Device Limit? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-11\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"> Once you reach your device limit, you’ll see a pop-up on the newest device when you try to log in, stating:  'To continue signing in, please remove your account from any other device.' Sign out from one of your currently logged-in devices to log in on a new one. </p></div></div>"
+    },
+    {
+        "id": 12,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-12\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-12\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">How Do I Delete a Device? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-12\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"> <h4>Android / iOS Mobile App:</h4><p>To sign out of a specific device on News9 Plus, follow these steps:</p><ol><li>Click on the <strong>hamburger menu</strong>.</li><li>Click on <strong>Account Settings</strong>.</li><li>Go to <strong>Active Screens and Devices</strong>.</li><li>Select the device and click on <strong>Sign Out Device</strong>.</li></ol><h4>Web Browser / Mobile Browser:</h4><ol><li>Click on the <strong>profile dropdown menu</strong> at the top right corner.</li><li>Select <strong>Settings</strong>.</li><li>Scroll down to <strong>Active Screens and Devices</strong>.</li><li>Choose the device and click on <strong>Sign Out Device</strong>.</li></ol></p></div></div>"
+    },
+    {
+        "id": 13,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-13\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-13\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">How Do I Edit My Profile, Email ID, or Phone Number? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-13\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"> <h4>Android / iOS:</h4><ol><li>Click on the <strong>hamburger icon</strong>.</li><li>Tap on <strong>Account Settings</strong>.</li><li>In the <strong>Settings</strong> section, select the specific information you want to edit and make the necessary changes.</li></ol><h4>Web Browser / Mobile Browser:</h4><ol><li>Click on the <strong>profile icon </strong> at the top right.</li><li>Tap on <strong>Settings</strong>.</li><li>Make the necessary changes as required.</li></ol> </p></div></div>"
+    },
+    {
+        "id": 14,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-14\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-14\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">How Do I Change My Existing Password? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-14\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"><h4>Android / iOS Mobile App:</h4><ol><li>Click on the <strong>hamburger icon</strong>.</li><li>Select <strong>Account Settings</strong>.</li><li>Under the <strong>Password</strong> section, click on <strong>Change</strong>.</li><li>Enter your <strong>current password</strong> and your <strong>new password</strong>.</li><li>Click on <strong>Save</strong> to confirm the changes.</li></ol><h4>Web Browser / Mobile Browser:</h4><ol><li>Click on the <strong>profile icon</strong> at the top right.</li><li>Select <strong>Settings</strong> from the dropdown menu.</li><li>Under the <strong>Password</strong> section, click on <strong>Change</strong>.</li><li>Enter your <strong>current password</strong> and your <strong>new password</strong>.</li><li>Click on <strong>Save</strong> to update your password.</li></ol></p></div></div>"
+    },
+    {
+        "id": 15,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-15\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-15\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\"> How Do I Reset / Recover My Password If I Have Forgotten It? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-15\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">Use the <strong>Forgot Password</strong> option available on the app and website while logging in. Contact <a href=\"mailto:support@news9plus.com\">support@news9plus.com</a> for assistance. </p></div></div>"
+    },
+    {
+        "id": 16,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-16\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-16\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\"> How Do I Sign Out of My Account? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-16\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"> <h4>Android / iOS Mobile App:</h4><ol><li>Tap the <strong>hamburger menu (☰)</strong> on the top-left corner of the screen.</li><li>Select the <strong>Sign Out</strong> button.</li></ol><h4>Web Browser / Mobile Browser:</h4><ol><li>Click on the <strong>profile icon</strong> located in the top-right corner of the screen.</li><li>Select the <strong>Sign Out</strong> option from the dropdown menu.</li></ol> </p></div></div>"
+    },
+    {
+        "id": 17,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-17\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-17\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\"> How Can I Get the Invoice of My Subscription? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-17\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"> <h4>For Mobile Android / iOS:</h4><ol><li>Click on the <strong>hamburger icon</strong>.</li><li>Select <strong>Account Settings</strong>.</li><li>Under the <strong>Subscription</strong> section, click on <strong>Transaction History</strong>.</li><li>In the <strong>Payment History</strong> section, you'll find an option to <strong>Download Invoices</strong>.</li></ol><h4>Web Browser / Mobile Browser:</h4><ol><li>Click on the <strong>profile icon</strong> at the top right.</li><li>Select <strong>Settings</strong> from the dropdown menu.</li><li>Under <strong>Subscription</strong>, click on <strong>Transaction History</strong>.</li><li>In the <strong>Payment History</strong> section, you’ll find an option to <strong>Download the invoices.</strong></li></ol></p></div></div>"
+    },
+    {
+        "id": 17,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-18\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-18\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\"> What Should I Do If I Am Not Able to Access My Account? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-18\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"> Ensure you are using your registered email address or mobile number to log in. Double-check that you’re entering the correct password. If you still can’t log in, try changing your password or contact <a href=\"mailto:support@news9plus.com\">support@news9plus.com</a> for assistance. </p></div></div>"
+    },
+    {
+        "id": 19,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-19\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-19\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">What Content Can I Watch on News9 Plus? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-19\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"> On News9 Plus, you can access the latest news stories, in-depth analyses, and premium infotainment content from India and around the globe. Dive into engaging video content, including exclusive reports, interviews, feature stories, explainers, and documentaries, all designed to keep you informed and entertained. </p></div></div>"
+    },
+    {
+        "id": 20,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-20\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-20\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">How Do I Search for a Show on News9 Plus? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-20\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"> <h4>Android / iOS App:</h4><ol> <li>Open the News9 Plus app.</li> <li>Click the <strong>Search</strong> icon at the bottom of the screen. </li><li>Enter the content title and select the preferred content from the search results.</li></ol><h4> Web Browser / Mobile Browser:</h4><ol><li> Go to <a href=\"https://www.news9plus.com\" target=\"_blank\">www.news9plus.com</a>.</li> <li>Click the <strong>Search</strong> icon in the top right.</li><li> Enter the content title and select the preferred content from the search results.</li></ol><h4> TV:</h4><ol><li> Open the News9 Plus app.</li><li>Click the <strong>Search</strong> icon at the left of the screen.</li><li> Enter the content title and select the preferred content from the search results.</li></ol>  </p></div></div>"
+    },
+    {
+        "id": 21,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-21\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-21\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">Are All the Videos on News9 Plus in HD? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-21\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">All videos on News9 Plus are available in High Definition, ensuring a crisp and clear viewing experience</p></div></div>"
+    },
+    {
+        "id": 22,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-22\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-22\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">Are Subtitles Available on All News9 Plus Content? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-22\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\\\"faq-text\\\">Subtitles are currently available for select content on News9 Plus. They will be introduced more widely in upcoming releases. </p></div></div>"
+    },
+    {
+        "id": 23,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-23\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-23\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">Can I Watch the Content on News9 Plus Offline? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-23\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"> Yes, you can download content directly from the mobile app and enjoy it offline at your convenience. </p></div></div>"
+    },
+    {
+        "id": 24,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-24\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-24\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">How Do I Download Content on the News9 Plus App? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-24\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">To download content on the News9 Plus app, follow these steps: <ol><li>  Open the content you want to download. </li><li> Click on the Download icon while watching the video. </li><li> Choose your preferred download quality. You can also set a default quality for future downloads.</li></ol> </p></div></div>"
+    },
+    {
+        "id": 25,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-25\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-25\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">How Do I Watch the Downloaded Content? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-25\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"><h4>Android / iOS App:</h4><ol><li>Open the News9 Plus app.</li><li>Click the Bookmarks icon at the bottom.</li><li>Click the <strong>Play</strong> icon next to the downloaded content to start watching.</li></ol></p></div></div>"
+    },
+    {
+        "id": 26,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-26\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-26\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">How Do I Change the Download Quality? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-26\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"><h4>Android / iOS App:</h4> <ol><li> Click on the <strong>hamburger icon</strong> (menu) in the app. </li><li> Select <strong>Account Settings</strong> from the menu options. </li><li> Click on <strong>Video Quality</strong>.</li><li>  From there, you can <strong>select your preferred video quality</strong>.</li></ol><h4> Web Browser / Mobile Browser: </h4><ol><li>  Click on <strong> Profile</strong> at the top right corner of the webpage.</li><li> Select <strong>Settings</strong> from the dropdown menu.</li><li> Look for <strong>Video Quality</strong> in the settings.</li><li> From the dropdown, you can <strong>set your preferred video quality</strong>.</li></0l> </p></div></div>"
+    },
+    {
+        "id": 27,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-27\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-27\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">For How Long Will the Content Downloaded from News9 Plus Be Available on My Device? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-27\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">Downloaded content will be automatically deleted <strong>90 days</strong> from the date of download. </p></div></div>"
+    },
+    {
+        "id": 28,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-28\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-28\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">Is the Downloaded Content from News9 Plus Available for Transfer to Other Devices? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-28\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">No, News9 Plus does not provide the facility to transfer downloaded content to external devices. It can only be viewed within the app.</p></div></div>"
+    },
+    {
+        "id": 29,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-29\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-29\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">Can I Stop/Pause Content Being Downloaded? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-29\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">Yes, you can stop/pause a download by accessing the <strong>Downloads</strong> section.</p></div></div>"
+    },
+    {
+        "id": 30,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-30\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-30\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">How Can I Remove Downloaded Content? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-30\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"> <h4>Android / iOS App:</h4><ol><li>Click the <strong>Downloads</strong> icon at the bottom.</li><li>Hold the content for a few seconds to select it, then at the top, click the <strong>dustbin</strong> icon to delete it.</li><li>Finally, confirm by clicking the <strong>Delete</strong> icon.</li></ol></p></div></div>"
+    },
+    {
+        "id": 31,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-31\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-31\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">How Can I Add Content to My Bookmarks? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-31\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"><h4>Android / iOS App:</h4><ol><li>Open the News9 Plus app.</li><li>Log in to your account.</li><li>Click on any content.</li><li>Click on the <strong>Bookmark (⛉)</strong> icon to add the content to the bookmarks.</li></ol> <h4>Web Browser / Mobile Browser:</h4><ol><li>Go to <a href=\"https://www.news9plus.com\" target=\"_blank\">www.news9plus.com</a>.</li><li>Log in to your account.</li><li>Click on any content.</li><li>Click on the <strong>Bookmark (⛉)</strong> icon to add the content to the bookmarks.</li></ol></p></div></div>"
+    },
+    {
+        "id": 32,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-32\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-32\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">How Can I Find My Bookmarks? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-32\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"><h4>Android / iOS App:</h4><ol><li>Open the News9 Plus app.</li><li>Log in to your account.</li><li>Click the <strong>Bookmark (⛉)</strong> at the bottom to view the Bookmarked content.</li></ol><h4>Web Browser / Mobile Browser:</h4><ol><li> Go to <a href=\"https://www.news9plus.com\" target=\"_blank\">www.news9plus.com</a>.</li><li> Log in to your account. </li><li>Click the Profile icon in the top-right corner.</li><li> Click <strong>Bookmark (⛉)</strong> to view the Bookmarked content.</li></ol> </p></div></div>"
+    },
+    {
+        "id": 33,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-33\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-33\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">How Can I Remove Content from My Bookmarks? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-33\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"><h4>Android / iOS App:</h4><ol><li> Open the News9 Plus app.</li><li> Log in to your account.</li><li> Click on any content.</li><li> Click the <strong>three dots</strong> on the top right corner on the card to remove the content from the Bookmark.</li></ol><h4> Web Browser/ Mobile Browser:</h4><ol><li> Go to <a href=\"https://www.news9plus.com\" target=\"_blank\">www.news9plus.com</a>.</li><li> Log in to your account.</li><li> Click on any content. </li><li>Click the <strong>three dots</strong> on the top right corner on the card to remove the content from the Bookmark.</li></ol>  </p></div></div>"
+    },
+    {
+        "id": 34,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-34\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-34\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">What is DRM? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-34\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">DRM stands for Digital Rights Management. It is a security technology that protects content from being copied, transferred, or modified. To ensure secure streaming, DRM-protected content cannot be accessed in incognito or private mode. </p></div></div>"
+    },
+    {
+        "id": 35,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-35\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-35\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">What is the Video Streaming Quality for Available Plans? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-35\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">Yes, video quality during streaming will be in HD for all users, provided a stable internet connection is available. </p></div></div>"
+    },
+    {
+        "id": 36,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-36\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-36\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">What is the Audio Quality Available on News9 Plus? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-36\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">The audio quality during streaming is Stereo (2.1), delivering a balanced and immersive sound experience. </p></div></div>"
+    },
+    {
+        "id": 37,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-37\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-37\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">What is Parental Control? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-37\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">The Parental Control feature on News9 Plus enables you to restrict access to specific content based on age ratings. You can manage this feature by setting up a PIN or enabling parental supervision for enhanced control. </p></div></div>"
+    },
+    {
+        "id": 38,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-38\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-38\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">How Can I Access Parental Control Settings? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-38\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\"><h4>Android / iOS App:</h4><ol><li>Click on the hamburger icon.</li><li>Then click on <strong>Account Settings</strong>.</li><li>Scroll down to find the <strong>Profile and Parental Control</strong> options.</li><li>Here, you can review and adjust the settings according to your preferences.</li></ol><h4> Web Browser / Mobile Browser:</h4><ol><li> Click on the profile icon at the top right.</li><li>  Select <strong>Settings</strong>.</li><li> Scroll down to the <strong>Profile & Parental Control</strong> option.</li><li> From there, you can review and adjust the settings for parental control according to your preferences.</li></ol> </p></div></div>"
+    },
+    {
+        "id": 39,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-39\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-39\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">How Can I Manage Subtitles While Watching Content? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-39\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">Subtitles are available on select content on News9 Plus. If subtitles are provided, you can enable or disable them using the subtitle icon in the video player.  </p></div></div>"
+    },
+    {
+        "id": 40,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-40\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-40\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">What Ad Types Are Available on News9 Plus? </h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-40\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">We offer Ads during the playback of free LIVE content. Users can expect periodic ads, similar to TV commercials, interspersed throughout the LIVE content. </p></div></div>"
+    },
+    {
+        "id": 41,
+        "section": "",
+        "question":"<a class=\"py-3 d-block h-100 w-100 position-relative z-index-1 pr-1 text-secondary\" aria-controls=\"faq-41\" aria-expanded=\"false\" data-toggle=\"collapse\" href=\"#faq-41\" role=\"button\"> <div class=\"position-relative d-flex justify-content-between\"> <h4 class=\"h4 m-0 mr-2\">What Is the Ad Duration on News9 Plus?</h4> <div class=\" top-0 right-0 h-100 d-flex align-items-center\"><i class=\"fa fa-angle-down\" aria-hidden=\"true\"></i> </div> </div> </a>",
+        "answer": "<div class=\"collapse\" id=\"faq-41\" style=\"\"> <div class=\"card card-body border-0 p-0\"><p class=\"faq-text\">Ad breaks are generally between 15 to 30 seconds. </p></div></div>"
+    }
+    
+]

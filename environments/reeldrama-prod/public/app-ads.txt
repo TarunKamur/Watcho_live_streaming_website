@@ -1,0 +1,5 @@
+#JioAds
+jio.com, 6127, DIRECT
+telaria.com,glfg0-ps0si,RESELLER,1a4e959a1b50034a
+tremorhub.com,glfg0-ps0si,RESELLER,1a4e959a1b50034a
+google.com, pub-4649743457766789, DIRECT, f08c47fec0942fa0

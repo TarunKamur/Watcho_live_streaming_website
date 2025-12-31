@@ -1,0 +1,224 @@
+// @import '../ott-theme-variables';
+@import 'variables.scss';
+
+.banners_main{padding:0 48px; display: block; overflow: hidden; margin-top:25px;
+  @include breakpoint(desktop-small) {padding:0 0 0 20px;}
+  @include breakpoint(tablet) {padding:0px; margin-top:10px}
+  .section{margin-bottom: 40px; display: block; overflow: hidden;
+    @include breakpoint(desktop-small) { white-space: nowrap;}
+    &.banners{ padding: 0;  margin: 0px -48px 0px; display: block; overflow: hidden;
+      @include breakpoint(tablet){margin: 0px ;}
+      .card{ width: 100%; display: none; padding: 0;
+        &:first-child{ display: block;}
+      .card_inner{ aspect-ratio: 16/6; width:100%; border-radius: 4px; -moz-border-radius: 4px; -webkit-border-radius: 4px; position: relative;
+        display: block; overflow: hidden; background: $skeleton-banners-gradient;
+        border-radius: 5px; background-size: 200% 100%; animation: 1.5s shine linear infinite;
+        @include breakpoint(tablet){ margin: 0px auto; height: 350px ; }
+        @include breakpoint(mobile){ height: inherit; aspect-ratio: 1/1;}
+        @include breakpoint(mobile-common-land){ }
+        .banner_Details{ margin: 50px; width: 60%;
+          @include breakpoint(mobile-common-land){ width: 70%;}
+        }
+      }
+    }
+    }
+  }
+}
+
+.section_main{padding:0 48px; display: block; overflow: hidden; margin-top:60px;
+  @include breakpoint(desktop-small) {padding:0 0 0 20px;}
+  @include breakpoint(tablet) {padding:0 0 0 16px;}
+  @include breakpoint(mobile) {margin:20px 0px 0 0px;}
+  .section{margin-bottom: 40px; display: block; overflow: hidden;
+    @include breakpoint(desktop-small) { white-space: nowrap;};
+    h1{width:130px; background:$skeleton-banners-gradient; height:25px; margin-bottom: 12px; margin-left: 10px; background-size: 200% 100%; animation: 1.5s shine linear infinite;
+      @include breakpoint(mobile) { width:110px;}
+      @include breakpoint(mobile-common-land ) { width:100px; height: 22px;}
+      @include breakpoint(mobile-common ) { width:90px; margin-left: 8px;}
+    }
+    .card{ width:16.66%; float:left; padding:0 10px; border-radius: 4px; background: none; display: block; overflow: hidden; border: none;
+      @include breakpoint(laptop) { width:20%;}
+      @include breakpoint(desktop-small) { width:22.5%; float:none; display:inline-block; padding:0 10px;}
+      @include breakpoint(tablet-portrait) { width:23.5%;}
+      @media (max-width: 950px){ width:28.5%; float:none; display:inline-block; padding:0 4px;}
+      @include breakpoint(mobile) { width:43%;}
+      @include breakpoint(mobile-common-land ) { width:47.5%;}
+      @include breakpoint(mobile-common ) { width:51%;}
+      &:nth-child(6){
+        @include breakpoint(laptop) {display: none;}
+      }
+      &:nth-child(5){
+        @media (max-width: 950px){display: none;}
+      }
+      &:nth-child(4){
+        @media (max-width: 950px){}
+      }
+      .card_inner{ width:100%; aspect-ratio: 16/9; border-radius: 4px; -moz-border-radius: 4px; -webkit-border-radius: 4px; position: relative;
+        display: block; overflow: hidden; background: $skeleton-banners-gradient;
+        border-radius: 5px; background-size: 200% 100%; animation: 1.5s shine linear infinite;
+      }
+    }
+  }
+}
+.tvshow_details{ display: block; overflow: hidden; margin-top: 60px; 
+  @include breakpoint(desktop-small) {padding:0;}
+  @include breakpoint(tablet) {padding:0;}
+  @include breakpoint(mobile) {padding:0;}
+  .section{ margin-bottom: 40px; display: block; overflow: hidden;
+    @include breakpoint(desktop-small) { white-space: nowrap;}
+    &.banners{ padding: 0;  margin: 0px; display: block; overflow: hidden;
+      @include breakpoint(mobile) { margin:0; }
+      .card{ width: 100%; display: none; padding: 0;
+        &:first-child{ display: block;}
+      .card_inner{ aspect-ratio: 16/5; padding:60px; width:100%; margin-top:50px;
+        display: flex; align-items: center;
+        @include breakpoint(desktop-small) { padding:30px; }
+        @include breakpoint(mobile) { margin-top:0px; padding:20px 16px; }
+        .banner_Details{ width: 60%;
+          @include breakpoint(mobile){ width: 100%; margin: 0 auto; padding:0px; box-sizing: border-box;}
+          h1{width:40%; background: $card-text-bg; height:28px; margin-bottom:25px; background-size: 200% 100%; animation: 1.5s shine linear infinite;
+            margin-left: 0;
+            @include breakpoint(tablet){ height: 26px ; margin-bottom: 15px;}
+            @include breakpoint(mobile-common-land){ width: 50%;}
+          }
+          h6{ width:60%; background: $card-text-bg; height:25px; margin-bottom: 40px; background-size: 200% 100%; animation: 1.5s shine linear infinite;
+            @include breakpoint(tablet){ height: 22px ; margin-bottom: 20px;}
+            @include breakpoint(mobile-common-land){ width: 80%;}
+          }
+          p{ width: 100%; height: 100px; background: $card-text-bg; background-size: 200% 100%; animation: 1.5s shine linear infinite; margin-bottom: 15px;
+            @include breakpoint(tablet){ height: 75px ;}
+            @include breakpoint(mobile-common-land){ width: 100%;}
+            @include breakpoint(mobile-common){height: 60px;}
+          }
+          .buttons{ display: block; overflow: hidden; margin: 40px 0;
+            @include breakpoint(tablet){ display: none; }
+            span{ float: left; width: 150px; height: 40px; margin-right: 20px; background: $card-text-bg; background-size: 200% 100%; animation: 1.5s shine linear infinite;
+              @include breakpoint(mobile-common-land){width:  calc(50% - 20px); margin-right: 10px;}
+             }
+          }
+
+        }
+      }
+    }
+    }
+  }
+}
+
+.list{
+  margin-top: 150px
+}
+
+@keyframes shine {
+  to {
+    background-position-x: -200%;
+  }
+}
+
+
+.skeleton_tvguide{
+  .tvguide{display: flex; height:65px;margin-bottom: 5px;
+    @include breakpoint(mac){ height: 50px;}
+    .channel_img{margin-right: 6px;width: 140px;background: $card-gradient;background-size: 200% 100%; animation: 1.5s shine linear infinite;border: 1px solid $card-img-border;
+       @include breakpoint(mac) {width:110px;}  
+      }   
+    .channels{display: flex;width:100%;
+      .channel_names{margin-right: 5px;width: 33.3%;background: $card-gradient;background-size: 200% 100%; animation: 1.5s shine linear infinite;border: 1px solid $card-img-border;
+        @include breakpoint(mobile-common-land){width: 50%;}
+      }
+    }
+  }
+}
+
+.skeleton_player{ width: calc(100% - 58px); margin-left: 58px; display:block; overflow: hidden;  margin-top: 106px;
+  @include breakpoint(mac){ margin-top: 96px;}
+  @include breakpoint(laptop){ margin-top: 94px; width: calc(100% - 55px); margin-left:55px;}
+  @include breakpoint(tablet){ width: calc(100% - 30px); margin : 15px;}
+  @include breakpoint(mobile-common-land){width: calc(100% - 20px); margin : 10px;}
+  .player_left{ width: calc(100% - 518px); float: left; margin-top:27px;
+    @include breakpoint(mac){  width: calc(100% - 478px); margin-top:20px;}
+    @include breakpoint(laptop){  width: calc(100% - 440px);}
+    @include breakpoint(tablet-portrait){ width: 60%;}
+    @include breakpoint(tablet){ padding-right: 0; width: 100%; float: none; }
+    .player{ width:100%; aspect-ratio: 16/8; background:$skeleton-banners-gradient; background-size: 200% 100%; animation: 1.5s shine linear infinite;
+      @include breakpoint(tablet-portrait){ height: 340px;}
+      @include breakpoint(tablet){ height: 300px;}  
+      @include breakpoint(mobile-common-land){ height: 250px; }
+    }
+    .player_info{ margin-top: 20px; display: block; overflow: hidden; margin-bottom: 20px;
+      .player_thumb{ background:$card-inner-bg; width:64px; height: 64px; float:left; background-size: 200% 100%; animation: 1.5s shine linear infinite;
+        @include breakpoint(mobile-common-land){ width: 45px; height: 45px; }
+      }
+      .player_right_info{ width:calc(100% - 120px); float:left; padding-left:20px;
+        @include breakpoint(mobile-common-land){ width: calc(100% - 90px);}
+        h1{ width:50%; background: $card-text-bg; height:27px; margin-bottom:15px; background-size: 200% 100%; animation: 1.5s shine linear infinite;
+          @include breakpoint(tablet-portrait){ height: 22px; margin-bottom: 10px;}
+          @include breakpoint(tablet) { height: 18px; margin-bottom: 8px; 
+          @include breakpoint(mobile-common-land){ width: 65%;}
+          }
+        }
+        h6{ width:40%; background: $card-text-bg; height:20px;
+          background-size: 200% 100%; animation: 1.5s shine linear infinite; margin-top:10px;
+          @include breakpoint(tablet-portrait){ height: 18px;}
+          @include breakpoint(tablet) { height: 14px;}
+          @include breakpoint(mobile-common-land){ width: 55%;}
+        }
+        p{ width: 100%; height: 80px; background: $card-text-bg;
+          background-size: 200% 100%; animation: 1.5s shine linear infinite; margin-top:15px;
+          @include breakpoint(tablet-portrait){ height: 60px;}
+          @include breakpoint(tablet){ height: 32px; }
+
+        }
+      }
+    }
+  }
+  .player_right{ width: 488px; background: $suggetions-bg; float: right;
+    @include breakpoint(mac){ width: 448px;}
+    @include breakpoint(laptop){ width: 420px;}
+    @include breakpoint(tablet-portrait){ width: 40%;}
+    @include breakpoint(tablet){ width: 100%; float: none;}
+    .suggestions{ display: block; overflow: auto; max-height:100%;
+      .section{ margin-bottom: 40px; display: block; overflow: hidden;
+        @include breakpoint(desktop-small) { white-space: nowrap;}
+        .card_data{ display: flex; overflow: hidden; width: 100%;flex-direction: column;align-items: stretch;
+          .tabs{ border-bottom:solid 1px $card-img-border;
+            .tab{ width:120px; height:35px; margin:10px 10px 5px; display: inline-block;
+              background: $card-inner-bg; background-size: 200% 100%; animation: 1.5s shine linear infinite;
+            }
+          }
+          .card{ padding:0 10px; border-radius: 4px; background: none; display: flex; overflow: hidden; 
+            margin:7px 0px; float: left;gap: 10px; width: 100%;
+          @include breakpoint(desktop-small) { display:flex; padding:0 10px;}
+          @include breakpoint(tablet-portrait) { }
+          @include breakpoint(tablet){ float: left; }
+          @include breakpoint(mobile) { }
+          @include breakpoint(mobile-common-land ) { }
+          @include breakpoint(mobile-common ) { }
+          .card_inner{ width:100%; aspect-ratio: 16/9; background: $card-inner-bg;  border-radius: 4px; -moz-border-radius: 4px; -webkit-border-radius: 4px; position: relative; flex: .9;
+            display: block; overflow: hidden;
+            border-radius: 5px; background-size: 200% 100%; animation: 1.5s shine linear infinite;
+
+          }
+        }
+        }
+        .card_info{ float: left; width: 60%; margin-top: 8px;
+          @include breakpoint(mobile-big-land){  margin-top: 11px; }
+          @include breakpoint(tablet){ width: calc(100% - 180px); margin-left: 20px; }
+          @include breakpoint(mobile){ width: calc(100% - 150px); margin:0; }
+          h1{width:80%; background: $card-text-bg; height:24px; margin-bottom:15px; background-size: 200% 100%; animation: 1.5s shine linear infinite;
+            @include breakpoint(mobile-big-land){ height: 22px; }
+            @include breakpoint(mobile-common-land){ width: 90%; height: 20px;}
+          }
+          h6{width:50%; background: $card-text-bg; height:24px; margin-bottom:15px; background-size: 200% 100%; animation: 1.5s shine linear infinite;
+            @include breakpoint(mobile-big-land){ height: 20px; }
+            @include breakpoint(mobile-common-land){ width: 70%; height: 18px;}
+          }
+        }
+        
+      }
+    }
+  }
+}
+
+
+
+

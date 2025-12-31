@@ -1,0 +1,268 @@
+@import 'variables.scss';
+
+.error_page{ padding: 160px 0 120px; text-align: center; background-color: #000000;
+      @include breakpoint(mac) {  padding: 90px 0 100px; }
+      @include breakpoint(tablet) { padding: 50px 0;}
+      @include breakpoint(mobile) {  padding: 30px 0;}
+ .container_fluid{ padding-inline: 520px; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 70vh;
+  @include breakpoint(below-big){padding-inline: 450px;}
+  @include breakpoint(mac){padding-inline: 400px;}
+  @include breakpoint(laptop){padding-inline: 320px;}
+   @include breakpoint(tablet-portrait){padding-inline: 200px;}
+   @include breakpoint(mobile){padding-inline: 60px; margin-top: 30px;}
+   @include breakpoint( mobile-small){padding-inline: 50px; }
+  .noPurchasesCap{
+    font-size: 18px;
+    margin: 50px;
+  }
+  .noCart{
+    @include breakpoint(mac) {  max-width: 280px;}
+    @include breakpoint(tablet) { max-width: 260px;}
+    @include breakpoint(mobile) { max-width: 230px;}
+    @include breakpoint(mobile-common-land) { max-width: 200px;}
+  }
+  .preLoginBtnDiv{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items:center;
+    gap: 10px;
+  }
+}
+  h2{font-size: 25px; margin-bottom: 30px; z-index: 1; font-weight: 400;
+     @include breakpoint (mobile) {font-size: 24px;}
+  }
+  h3{ font-size:24px; line-height: normal; margin:0 auto !important;  font-weight: 500; color:#FFFFFFB3; padding-bottom: 20px;
+      @include breakpoint(mac) { font-size:18px;}
+      // @include breakpoint(laptop) { font-size:16px;}
+      // @include breakpoint(tablet) { font-size:18px;}
+      @include breakpoint( mobile-small){font-size:14px; }
+  }
+  .error_image{ margin: 30px 0;      box-shadow: 0px 7px 700px 250px #2d2a1f; background-color: #2d2a1f;
+    @include breakpoint (mac){box-shadow: 0px 7px 200px 100px #2d2a1f !important;}
+    img{
+      @include breakpoint(mac) {  max-width: 300px;}
+      @include breakpoint(tablet) { max-width: 400px;  }
+      @include breakpoint(mobile) { max-width: 300px;}
+      @include breakpoint(mobile-common-land) { max-width: 220px;}
+    }
+          
+  }
+  p{ font-size: 32px; color:$grey-text-color;
+      @include breakpoint(mac) { font-size:22px;}
+      @include breakpoint(laptop) { font-size: 22px;}
+      @include breakpoint(tablet) { font-size: 22px;padding: 0 70px; }
+      @include breakpoint(mobile) { font-size: 20px;padding: 0 20px; ;}
+      @include breakpoint(mobile-common-land) {font-size: 1.125em;padding: 0 ;}
+  }
+  .btn_wrap{ margin-top: 50px;   
+    @include breakpoint (mobile) {margin-top: 30px;}
+  }
+
+
+
+  .no_favourites{
+    img{ margin-bottom: 40px; width: 200px;
+      @include breakpoint(mac) { width:200px;}
+      @include breakpoint(laptop) { width:180px;}
+      @include breakpoint(tablet) { width:150px;}
+      @include breakpoint(mobile) { width:120px;}
+    }
+    h2{ font-size:28px; 
+      // color:$grey-text-color;
+       margin-bottom:20px; display: block; font-weight: normal;
+      @include breakpoint(mac) { font-size:28px;}
+      @include breakpoint(laptop) { font-size:24px;}
+      @include breakpoint(tablet) { font-size:20px;}
+      @include breakpoint(mobile) { font-size:18px;}
+    }
+    span{opacity: 0.4;}
+    h3{ font-size:32px; color:$grey-text-color; display: block; font-weight: normal;
+      @include breakpoint(mac) { font-size:24px;}
+      @include breakpoint(laptop) { font-size:24px;}
+      @include breakpoint(tablet) { font-size:22px;}
+      @include breakpoint(mobile) { font-size:18px;}
+    }
+  }         
+  .btn.btn_lg{ 
+    font-size: 18px; height: 50px;  width: 350px; line-height: 50px; border-radius: 4px; background-color: $primary-color; 
+    // &:hover {background-color: $primary-color; }
+    // color: $text-color;
+    transition: background-color 0.4s ease;
+    @include breakpoint(mac){  font-size: 20px; height: 40px;  line-height: 40px;}
+    @include breakpoint (mobile) {width: 300px;}
+    @include breakpoint(mobile-common-land) { font-size:14px; min-width: 160px; height: 40px; line-height: 40px;  }
+    &:hover{ background: #cfb400}
+    &.nobg{
+      background-color: transparent;
+      border: solid 2px #999;
+      color: #999;
+    }
+  }
+  .noPurchseImage{
+    width: 240px;  
+  }
+}
+.purchasePage{
+  padding: 120px 0 120px !important;
+ }
+
+.coming_soon{ background: url("https://d2ivesio5kogrp.cloudfront.net/static/yvs/images/coming-soon.svg") no-repeat top;
+  min-height:330px; display: flex; align-items: center; justify-content: center; flex-direction: column;
+  @include breakpoint(laptop) { background-size: 500px;}
+  @include breakpoint(desktop-small) { background-size: 450px;}
+  @include breakpoint(mobile) { background-size: 300px; background-position: center;}
+  h3{font-size:80px; font-weight: bold; color:$text-color; text-transform: uppercase; margin-top:100px;max-width: 420px;
+    @include breakpoint(mac) { font-size:70px;}
+    @include breakpoint(laptop) { font-size:60px;}
+    @include breakpoint(desktop-small) { font-size:50px; margin-top:60px;}
+    @include breakpoint(tablet) { font-size:50px;}
+    @include breakpoint(mobile) { font-size:30px; margin-top: 135px;}
+  }
+  h5{ font-size:32px; font-weight: 500; color:$grey-text-color; text-transform: uppercase;
+    @include breakpoint(mac) { font-size:30px;}
+    @include breakpoint(laptop) { font-size:26px;}
+    @include breakpoint(tablet) { font-size:24px;}
+    @include breakpoint(mobile) { font-size:20px;}
+  }
+}
+
+.btn{ position: relative; border-radius: 4px;     text-transform: uppercase; 
+  .main_title{ position: relative; z-index: 1; font-family: "RobotoMedium"; font-size:18px;}
+}
+
+  .mobileBack {
+    top: 0;
+    font-size: 16px;
+    color: $text-color;
+    z-index: 11;
+    background: $body-color;
+    width: 100%;
+    padding: 16px 20px 16px 0;
+    position: fixed;
+    display: none;
+    // border-bottom: 1px solid $mobileBack-border;
+    @include breakpoint(mobile) {
+      display: flex;
+    }
+    img {
+      display: inline-block;
+      width: 20px;
+      margin-left: 15px;
+      margin-right: 10px;
+    }
+  }
+
+.backBtn{
+  background-color:$primary-color;
+  color:$black-color;
+  padding: 15px;
+  min-width: 350px;
+  border-radius:4px;
+  margin-top: 30px;
+  font-size: 16px;
+  @include breakpoint(mobile) {
+    min-width: 250px;
+  }
+}
+.more_cont {
+  width: 100%;
+  max-width: 1000px;
+  margin: 10px auto 30px;
+  padding: 20px;
+  display: block;
+  overflow: hidden;
+
+  h2 {
+    text-align: center;
+    font-size: 26px;
+    margin: 0 auto 30px;
+    line-height: normal;
+    @include breakpoint(tablet){ font-size: 20px;}
+    @include breakpoint(mobile-common-land){ font-size: 16px;}
+  }
+
+  .more_cont_inner {
+    padding: 30px;
+    background: #232323;
+    border-radius: 8px;
+    text-align: center;
+    display: block;
+    overflow: hidden;
+
+    ul,
+    li {
+      display: inline-block;
+
+      a {
+        color: $grey-text-color;
+        font-size: 18px;
+        margin: 0 10px;
+        text-decoration: none;
+        transition: all .3s;
+        word-break: break-all;
+
+        @include breakpoint(tablet){ font-size: 15px; }
+
+        &::before {
+          content: "";
+          width: 8px;
+          height: 8px;
+          display: inline-block;
+          border-radius: 50%;
+          background: #ccc;
+          margin-right: 6px;
+        }
+      }
+    }
+    li{ margin-bottom: 15px; }
+  }
+}
+.purchasePage {
+  padding: 120px 0 120px !important;
+  @include breakpoint(mobile) {
+    padding: 50px 0 !important;
+  }
+  .noPurchases {
+    margin-bottom: 20px;
+  }
+  .noPurchasesCap {
+    font-size: 18px;
+    margin: 50px;
+    @include breakpoint(mobile) {
+      margin: 10px !important;
+    }
+  }
+  .noPurchseImage {
+    width: 240px !important;
+    margin: 0;
+  }
+    .btn.btn_lg {
+      font-size: 18px;
+      height: 50px;
+      width: 185px;
+      line-height: 50px;
+      border-radius: 4px;
+      background-color: $primary-color;
+      @include breakpoint(laptop) {
+        font-size: 20px;
+      }
+      @include breakpoint(mobile-common-land) {
+        font-size: 14px;
+        width: 160px;
+      }
+      &:hover {
+        background: $primary-color
+      }
+    }
+}
+
+// @media screen and (max-width:400px){
+//   .error_page{    
+//     padding: 30px 0;
+//     .error_image{
+//       img{ max-width: 300px; }     
+//     }
+//     p{ font-size: 1.125em;padding: 0 ; }
+//   }
+// }

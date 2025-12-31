@@ -1,0 +1,299 @@
+@import "variables.scss";
+.checkoutpage_ordersummary {
+    padding: 0;
+    text-align: left;
+    // width: 376px;
+    width:100%;
+    max-width:500px;
+    border-radius: 6px;
+    margin-left: 16px;
+    @include breakpoint(desktop-small) {
+      width: calc(100% - 70%);
+      margin: 0;
+      padding-left: 16px;
+    }
+
+    @include breakpoint(tablet){
+      width: 100%;
+      margin-left: 0px;
+      padding-left: 0px;
+    }
+
+    .checkoutpage_ordersummary_header {
+      height: 55px;
+      padding: 0 20px 0 30px;
+      background: #2c2c2c;
+      font-size: 20px;
+      color: #fff;
+      line-height: 55px;
+
+      @include breakpoint(mac) {
+        font-size: 18px;
+        padding: 0 25px;
+      }
+
+      @include breakpoint(laptop) {
+        font-size: 16px;
+        height: 50px;
+        line-height: 50px;
+        padding: 0 20px;
+      }
+    }
+
+    .checkoutpage_ordersummary_info {
+      padding: 24px 28px;
+      background: #222;
+      border: 1px solid #333;
+      border-radius: 0 4px 4px 0;
+
+      @include breakpoint(mac) {
+        padding: 30px 24px 24px;
+      }
+
+      .checkoutpage_ordersummary_label {
+        font-size: 12px;
+        color: hsla(0, 0%, 100%, 0.6);
+      }
+
+      .checkoutpage_ordersummary_packagerow {
+        display: flex;
+        font-size: 16px;
+        color: #fff;
+        padding-bottom: 22px;
+        line-height: 22px;
+        justify-content: space-between;
+
+        @include breakpoint(mac) {
+          padding-bottom: 20px;
+        }
+
+        .checkoutpage_ordersummary_packageleft {
+          font-size: 16px;
+          color: #fff;
+          line-height: 22px;
+          font-weight: 500;
+
+          .features {
+            font-size: 12px;
+            opacity: 0.6;
+            display: block;
+          }
+          .device_stream{
+            display: flex;
+            .features {
+              margin-left: 3px;
+            }
+          }
+        }
+
+        .checkoutpage_ordersummary_packageright {
+          font-size: 16px;
+          color: #fff;
+          line-height: 22px;
+          text-align: right;
+
+          .taxlabel {
+            font-size: 12px;
+            display: block;
+            line-height: 20px;
+            opacity: 0.9;
+          }
+
+          .recurringlabel {
+            font-size: 10px;
+            color: $primary-color;
+            display: block;
+            text-align: right;
+          }
+        }
+      }
+
+      .checkoutpage_ordersummary_transactionrow {
+        display: flex;
+        color: #fff;
+        line-height: 22px;
+        font-weight: 500;
+        font-size: 16px;
+        padding: 11px 25px;
+        width: calc(100% + 50px);
+        margin-left: -25px;
+        border-top: 1px solid #333;
+        justify-content: space-between;
+
+        @include breakpoint(mac) {
+          padding-bottom: 20px;
+        }
+        @include breakpoint(laptop) {
+          padding-bottom: 15px;
+        }
+        @include breakpoint(desktop-small) {
+          font-size: 15px;
+        }
+
+          p{
+            color: #1AAA69;
+          }
+
+        .checkoutpage_ordersummary_transactionleft {
+          font-size: 16px;
+          color: #fff;
+          font-weight: bold;
+          @include breakpoint(desktop-small){
+              font-size: 15px;
+          }
+
+          .transaction_desc{
+              font-size: 12px;
+              color: #1aaa69;
+              max-width: 188px;
+              display: block;
+              line-height: 14px;
+              margin-top: 5px
+          }
+        }
+
+        .checkoutpage_ordersummary_transactionright {
+          font-size: 16px;
+          color: #fff;
+          line-height: 22px;
+          text-align: right;
+
+          @include breakpoint(desktop-small){
+              font-size: 15px;
+          }
+
+        }
+
+      }
+      .checkoutpage_ordersummary_freetrial_message{
+        background-color: #1C1C1C;
+      }
+    }
+    .checkoutpage_ordersummary_freetrial{
+      p{
+       color: #1AAA69;
+       font-size: 14px;
+     }
+     }
+    .checkoutpage_ordersummary_buttons{
+      display: none;
+      @include breakpoint(tablet){
+          display: flex;
+          width: 100%;
+          margin-top: 75px;
+          text-align: center;
+          margin-bottom: 20px;
+          justify-content: center;
+      }
+
+          .checkoutpage_pay_btn {
+            width: 160px;
+            height: 46px;
+            line-height: 46px;
+            background: #444;
+            margin-right: 20px;
+            font-size: 16px;
+            color: #fff;
+            border-radius: 3px;
+            -moz-border-radius: 3px;
+            -webkit-border-radius: 3px;
+            text-align: center;
+            display: inline-block;
+
+            @include breakpoint(mac) {
+              width: 140px;
+              height: 40px;
+              line-height: 40px;
+              font-size: 14px;
+            }
+
+            &.primary {
+              margin-right: 0;
+              background: $primary-color;
+            }
+          }
+    }
+    .copun_input_container {
+      position: relative;
+      .label {
+        font-size: 12px;
+        color: $grey-text-color;
+        display: block;
+        margin-bottom: 5px;
+      }
+      .input_container {
+        display: flex;
+        .input_div {
+          width: calc(100% - 106px);
+          padding-bottom: 24px;
+          position: relative;
+          border-radius: 3px;
+          input {
+            padding: 0 10px;
+            font-size: 14px;
+            color: $text-color;
+            display: block;
+            width: 100%;
+            border: 1px solid $Order-summary-border;
+            height: 40px;
+            background: $Order-summary-header-bg;
+            outline: none;
+            border-radius:3px;
+          }
+        }
+        .apply_btn {
+          width: 96px;
+          height: 40px;
+          border-radius: 3px;
+          border: none;
+          font-size: 12px;
+          cursor: pointer;
+          margin-left: 10px;
+        }
+      }
+      .copun_msg{
+          font-size: 10px;
+          position: absolute;
+          left: 0;
+          bottom: 2px;
+          &.copun_err_msg {
+              color: $danger;
+            }
+          &.copun_valid_msg {
+            color: #21c603;
+          }
+      }
+      
+      
+    }
+    .label {
+      font-size: 12px;
+      color: $grey-text-color;
+    }
+    .plan_info { display: flex; justify-content: space-between; font-size: 16px;
+      color: $text-color; padding-bottom: 24px; line-height: 22px;
+      @include breakpoint(tablet) { font-size:15px; }
+      @include breakpoint(mobile) { font-size:14px; }
+      .price{
+        min-width: 50px;
+        text-align: end;
+      }
+    }
+    .copun {
+      cursor: pointer;
+      color: $primary-color;
+      text-decoration: underline;
+      margin-bottom: 20px;
+      display: inline-block;
+    }
+  }
+.proceed_pay {
+  width: 100%;
+  font-size: 16px;
+  height: 44px;
+  line-height: 44px;
+  border-radius: 2px;
+  cursor: pointer;
+  border: none;
+  margin-top: 8px;
+}

@@ -1,0 +1,268 @@
+
+@font-face {
+  font-family: "PoppinsRegular";
+  src: local("PoppinsRegular"),
+  url("../public/assets/fonts/Poppins-Regular.ttf") format("truetype");
+}
+
+
+// variable decleration
+$primary-color: #FF2E63;
+$primary-hover-color: #FF2E63;
+$white-color: #fff;
+$black-color: #000;
+$body-color: #141414;
+$grey-color:#404040;
+$grey-hover-color:#494949;
+$font-family-primary: "PoppinsRegular" !important; 
+$danger:#c00;
+$secondary-color: #222; /* $profile-icon-bg-border-color,  */
+
+
+$primary-button-text-color: #fff;
+$card-background: #111111;
+$watch-btn-icon-color: #000;
+
+
+
+
+$navbg: $secondary-color;
+ 
+// variable export
+:export {
+  primaryColor: $primary-color;
+  whiteColor: $white-color;
+  bodyColor:$body-color;
+  bodyColor:$body-color;
+}
+
+
+/* break points */
+@mixin breakpoint($point) {
+  @if $point == below-big {
+    @media (max-width: 1900px) { @content ; }
+  }
+  @else if $point == desktop-big {
+    @media (min-width: 1441px) { @content ; }
+  }
+  @else if $point == mac {
+    @media (max-width: 1440px) { @content ; }
+  }
+  @else if $point == laptop {
+    @media (max-width: 1366px) { @content ; }
+  }
+  @else if $point == desktop-small {
+    @media (max-width: 1199px) { @content ; }
+  }
+  @else if $point == tablet-portrait {
+    @media (max-width: 1024px) { @content ; }
+  }
+  @else if $point == tablet {
+    @media (max-width: 991px) { @content ; }
+  }
+  @else if $point == mobile {
+    @media (max-width: 767px)  { @content ; }
+  }
+  @else if $point == mobile-big-land {
+    @media (max-width: 640px)  { @content ; }
+  }
+  @else if $point == mobile-small {
+    @media (max-width: 576px)  { @content ; }
+  }
+  @else if $point == mobile-common-land {
+    @media (max-width: 480px)  { @content ; }
+  }
+  @else if $point == mobile-common {
+    @media (max-width: 360px)  { @content ; }
+  }
+  @else if $point == mobile-x-small {
+    @media (max-width: 320px)  { @content ; }
+  }
+}
+
+/* card */
+$card-Radius: 6px;
+$card-hover-Radius: 6px 6px 0 0;
+$card-footer-Radius: 0 0 6px 6px;
+// $card-Radius: 0px; 
+// $card-hover-Radius:0px;
+// $card-footer-Radius:0px;
+
+/*header*/
+ $header-gradient: linear-gradient(180deg, #141414, hsla(0, 0%, 8%, .35) 59%, hsla(0, 0%, 8%, 0));
+$header-border-color:$white-color;
+$mobile-header-bg:#141414;
+$mobile-header-gradient:linear-gradient(180deg,#141414 0,hsla(0,0%,8%,0));
+$more-menus-hover-bg:#141414;
+
+/* Navigation */
+$nav-bg: #111;
+$nav-padding: 0 58px;
+$logo-width: 60px;
+$header-menu-font-color: rgba(255, 255, 255, 0.4);
+$profile-icon-bg-border-color:#222;
+$bottom-menu-bg:#232323;
+$top-nav: #141414;
+
+/* Seach Page */
+$search-input-border-bg: #333;
+$search-input-border-mb: #52525b;
+$search-tabs-border-radius: 4px;
+$tabs-bg: $secondary-color;
+$tab-active-bg: #e7195a;
+$tab-hover-bg: #303030;
+$profile-icon-bg:#712e17;
+$profile-menu-bg:#1c1c24;
+$profile-menu-li-hover-bg:#444;
+$search-list-bg:#222;
+$search-list-hover-bg:#262626;
+
+//popup
+$popup-bg:#232323;
+$popup-mobile-bg:#262626;
+$profile-popup-bg:#262626;
+
+// support pages
+$static-page-bg:#222;
+$sidebar-list-active:#333;
+$sidebar-header-bg:#191919;
+$static-mobile-header-bg:#262626;
+$static-page-mobile-bg:$body-color;
+$static-sidebar-bg:#111;
+
+// language 
+$lang-tab-bg:#454545;
+$lang-tab-bg-mb:#333;
+$radio-btn-bg:$primary-color;
+$lang-tab-bg-border:#444;
+
+// footer
+$footer-bg:#1c1c1c;
+$footer-bottom-links-bg:#141414;
+$footer-bg-img:url(https://d2ivesio5kogrp.cloudfront.net/static/vesta/images/footer-bg.png);
+$copy-right-color:#25a7a7;
+
+
+
+/*signin, signup, forgotpassword */
+$signin-bg: #191919;
+$sigin-mobile-bg:$body-color;
+$signin-border-radius: 30px;
+$signin-pg-image: none;
+$signin-btn-border:#52525c;
+$sigin-mobileback-bg:#222;
+$gender-radio-border:$white-color;
+$gender-radio-bg:$white-color;
+
+
+
+// banners
+$banners-bg:#222;
+$banners-gradient: linear-gradient(180deg,hsla(0,0%,8%,0) 5%,hsla(0,0%,8%,.4) 35%,hsla(0,0%,8%,.73) 58%,#141414);
+$skeleton-banners-gradient:linear-gradient(180deg, hsla(0, 0%, 8%, 0), hsla(0, 0%, 8%, .45) 47%, #141414);
+$skeleton-banner-details:#141414;
+$banners-btns:rgba(0, 0, 0, 0.4);
+$card-banners-gradient:  linear-gradient(180deg, rgba(20, 20, 20, 0), rgba(20, 20, 20, .45) 47%, #141414);
+
+// bottom-layout
+$bottom-layout-bg:#292929;
+$layout-img-bg:#3c3c3c;
+$bottom-layout-gradient:rgba(0, 0, 0, 0.16);
+
+// text-color
+$text-color:#fff;
+$grey-text-color:rgba(255, 255, 255, 0.6);
+$sm-title-text-color:#ccc;
+
+// cards
+$cards-footer-bg:#000;
+$cards-textscroll-bg: $cards-footer-bg;
+$expand-card-gradient: linear-gradient(180deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, .15) 24.61%, rgba(0, 0, 0, .3) 38.57%, rgba(0, 0, 0, .75) 64.27%, rgba(0, 0, 0, .92) 90.94%, #000);
+$cards-btns-bg: $white-color;
+$cards-btn-border:#FFFFFFB3;
+$card-overlay-gradient:linear-gradient(180deg, hsla(0, 0%, 8%, 0), hsla(0, 0%, 8%, .45) 47%, #141414);
+$card-live-bg:#06b20c;
+$cards-seek-bg:#333;
+$card-inner-bg:$banners-bg;
+$card-text-bg:$banners-bg;
+$card-gradient: linear-gradient(110deg, #222  8%, #292929 18%, #222 33%);
+$card-img-border:#2a2a2a;
+$details-banner-bg:$skeleton-banners-gradient;
+$suggetions-bg:#222;
+
+// settings
+$settings-mobileback-bg:#232323;
+$settings-accountinfo_bg:#282828;
+$settings-Udetails-bg:$secondary-color;
+$setting-btn-border:$white-color;
+$mobileBack-border:#34343c;
+$settings-link-color:#08d9d6;
+
+// profile
+$profile-setting-bg:$banners-bg;
+$profile-setting-border:#383838;
+$arrow-fill-color:$white-color;
+
+// socila logins
+$facebook-bg:#3b5998;
+$google-bg:#4184f3;
+$apple-bg:#fff;
+$apple-text-color:$black-color;
+$changenumber-img-bg:$signin-pg-image;
+$userdeatils-bg:$profile-popup-bg;
+$radio-btn-broder:#ffffff59;
+
+// tvshow details
+$tvshow-details-bg:#141414;
+$tvshow-gradient-mask: linear-gradient(
+  to left,
+  rgba(0, 00, 0, 0),
+  rgba(0, 0, 0, 0.75) 80%,
+  #141414
+);
+$tvshow-gradient-mask2:linear-gradient(180deg, transparent, transparent 80%, #141414);
+$fancy-tool-tip-bg:#fff;
+$mobile-gradient-mask:linear-gradient(180deg, #141414, hsla(0, 0%, 8%, 0) 71%);
+$rental-text-color:#8bc5ff;
+$fancy-tool-text-color: $danger;
+
+// player
+$playerright-bg:#1d1d1d;
+$player-section-bg:#000;
+$playerright-list-hover-bg:#262626;
+
+
+$transactions-list-header-bg:#454545;
+$transactions-list-bg:#333;
+
+$normalMobile-header-bg: rgb(34, 34, 34);
+$parental-control-bg:$playerright-bg;
+
+// packages-page
+$packages-page-bg:$body-color;
+$duration-container-bg:#222;
+$Order-summary-header-bg:#222;
+$duration-container-border:#3c3c3c;
+$Order-summary-border:#444;
+$payment-success-bg:#222;
+$payment-header-bg:#282828;
+
+//countrydrop down
+$country-dropdown-bg:#383838;
+$country-dropdown-hover:#444;
+
+// /*share popup */
+// $share-pop-border-radius: 30px;
+
+// /*support popup */
+// $support-page-border-radius: 30px;
+
+//$border-radius: 30px;
+//coupon code
+$input-border: #3d2a4d;
+$input-border-focus: #523a66;
+$coupon-button: #523967;
+$coupon-button-hover: #5f4277;
+$coupon-error:#fd3e3e;
+
+$border-radius: 0px;

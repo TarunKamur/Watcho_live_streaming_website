@@ -1,0 +1,134 @@
+
+@font-face {
+  font-family: "PoppinsRegular";
+  src: local("PoppinsRegular"),
+  url("../public/assets/fonts/Poppins-Regular.ttf") format("truetype");
+}
+
+
+// variable decleration
+$primary-color: #df1f5a;
+$primary-hover-color: #f73975;
+$white-color: #fff;
+$black-color: #000;
+$body-color: #141414;
+$grey-color:#404040;
+$grey-hover-color:#494949;
+$font-family-primary: "PoppinsRegular" !important; 
+$danger:#c00;
+
+$secondary-color: #222;
+
+
+
+$primary-button-text-color: #fff;
+$card-background: #2f2f2f;
+$watch-btn-icon-color: #000;
+
+
+
+
+$navbg: $secondary-color;
+ 
+// variable export
+:export {
+  primaryColor: $primary-color;
+  whiteColor: $white-color;
+  bodyColor:$body-color;
+  bodyColor:$body-color;
+}
+
+
+/* break points */
+@mixin breakpoint($point) {
+  @if $point == below-big {
+    @media (max-width: 1900px) { @content ; }
+  }
+  @else if $point == desktop-big {
+    @media (min-width: 1441px) { @content ; }
+  }
+  @else if $point == mac {
+    @media (max-width: 1440px) { @content ; }
+  }
+  @else if $point == laptop {
+    @media (max-width: 1366px) { @content ; }
+  }
+  @else if $point == desktop-small {
+    @media (max-width: 1199px) { @content ; }
+  }
+  @else if $point == tablet-portrait {
+    @media (max-width: 1024px) { @content ; }
+  }
+  @else if $point == tablet {
+    @media (max-width: 991px) { @content ; }
+  }
+  @else if $point == mobile {
+    @media (max-width: 767px)  { @content ; }
+  }
+  @else if $point == mobile-big-land {
+    @media (max-width: 640px)  { @content ; }
+  }
+  @else if $point == mobile-small {
+    @media (max-width: 576px)  { @content ; }
+  }
+  @else if $point == mobile-common-land {
+    @media (max-width: 480px)  { @content ; }
+  }
+  @else if $point == mobile-common {
+    @media (max-width: 360px)  { @content ; }
+  }
+  @else if $point == mobile-x-small {
+    @media (max-width: 320px)  { @content ; }
+  }
+}
+
+/* card */
+// $card-Radius: 6px;
+// $card-hover-Radius: 6px 6px 0 0;
+// $card-footer-Radius: 0 0 6px 6px;
+$card-Radius: 0px; 
+$card-hover-Radius:0px;
+$card-footer-Radius:0px;
+
+/*header*/
+
+
+/* Navigation */
+$nav-bg: $secondary-color;
+$nav-padding: 0 58px;
+$logo-width: 60px;
+$header-menu-font-color: rgba(255, 255, 255, 0.4);
+$profile-icon-bg-border-color:#9f3e1b;
+$bottom-menu-bg: #222222;
+
+
+/* Seach Page */
+$search-input-border-bg: #333;
+$search-tabs-border-radius: 4px;
+$tabs-bg: $secondary-color;
+$tab-active-bg: #e7195a;
+$tab-hover-bg: #303030;
+$profile-icon-bg:#712e17;
+$profile-menu-bg:#222222;
+$profile-menu-li-hover-bg:#444;
+
+/*signin, signup, forgotpassword */
+$signin-bg: #262626;
+$signin-border-radius: 0px;
+$signin-pg-image: url(https://d2ivesio5kogrp.cloudfront.net/static/aastha/images/sign-in-bg.jpg) no-repeat center center fixed; 
+
+/*share popup */
+$share-pop-border-radius: 4px;
+
+// banners
+$banners-bg:#18182f;
+$banners-gradient:linear-gradient(180deg,rgba(15,15,28,0) 5%,rgba(15,15,28,.4) 35%,rgba(15,15,28,.73) 58%,#0f0f1c);
+$skeleton-banners-gradient:linear-gradient(110deg, #18182f  8%, #252543 18%, #18182f 33%);
+$skeleton-banner-details:#3c274c;
+$banners-btns:rgba(0, 0, 0, 0.4);
+
+$card-banners-gradient:  linear-gradient(180deg, rgba(20, 20, 20, 0), rgba(20, 20, 20, .45) 47%, #141414);
+
+
+
+

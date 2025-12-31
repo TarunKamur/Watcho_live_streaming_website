@@ -1,0 +1,118 @@
+@import 'variables.scss';
+.sharecontent_modal {
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 999999;
+  display: block;
+  overflow-x: hidden;
+  overflow-y: auto;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  .cross_icon {
+    cursor: pointer;
+    position: absolute;
+    right: 10px;
+    top: 15px;
+    &:hover {
+      text-decoration: none !important;
+    }
+  }
+  .main_modal {
+    padding: 0px;
+    width: 100%;
+    max-width: 660px;
+    margin: 0 auto;
+    transform: translate(0);
+    display: flex;
+    align-items: center;
+    top: 25%;
+    position: relative;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);    
+    @include breakpoint(laptop){width: 550px;}
+    @include breakpoint(tablet-portrait){ padding: 0 30px;}
+    @include breakpoint (mobile) { transform: none;
+      position: static;  margin: 100px auto;}
+    @include breakpoint(mobile-common-land){
+      padding: 0 20px; width: 100%;}
+    &:focus-visible {
+      outline: none !important;
+    }
+    .modal_wrapper {
+      width: 100%;
+      @include breakpoint(mobile-common-land){argin: 0 auto 30px;
+        display: block;
+        height: 100%;
+    }
+      .modal_content {
+        // background: #212121;
+        background:$popup-bg-gradient;
+        border-radius: 5px;
+        text-align: center;
+        color: $grey-text-color;
+        padding: 25px 40px;
+        display: block;
+        position: relative;
+        max-height: 90%;
+        border-radius: 15px;
+        @include breakpoint(mac){padding: 25px 36px;}
+        @include breakpoint(laptop){padding: 20px 25px; }
+        @include breakpoint(mobile){padding: 25px 25px 32px; border-radius: 4px;}
+        .modal_title {
+          width: 400px;
+          font-size: 17px;
+          color: $primary-color;
+          text-align: start;
+          font-weight: 400;
+          @include breakpoint (desktop-small) {font-size: 16px;}
+          @include breakpoint (mobile-small){font-size: 14px; width: 98%;}
+        }
+      }
+      img{ margin-block: 20px 10px;
+        height: 3px;
+        width: 100%;
+      }
+          /* scrollbar */
+          ::-webkit-scrollbar {
+            width: 5px;
+            height: 5px;
+          }
+          
+          ::-webkit-scrollbar-track {
+            -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+            -webkit-border-radius: 10px;
+            border-radius: 10px;
+          }
+          
+          ::-webkit-scrollbar-thumb {
+            -webkit-border-radius: 10px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.3);
+            -webkit-box-shadow: inset 0 0 6px #ccc;
+          }
+          
+          ::-webkit-scrollbar-thumb:window-inactive {
+            background-color: rgba(255, 255, 255, 0.3);
+          }
+      ul{
+        display: grid; 
+        text-align: start;
+        grid-template-columns: repeat(3, 1fr);
+        height: 220px;
+        overflow-y: auto;
+        // ::-webkit-scrollbar {width: 6px;}
+        // ::-webkit-scrollbar-thumb { background-color: #aaa; border-radius: 8px; }
+        // ::-webkit-scrollbar-thumb:hover {background: #888; }
+        @include breakpoint (mobile) {font-size: 16px; grid-template-columns: repeat(2, 1fr);}
+        @include breakpoint (mobile-small){font-size: 14px;}
+        li{
+          $sm-title-text-color:#ccc; list-style: disc; margin-left: 16px; padding-block: 8px; font-size: 15px;
+        }
+      }
+    }
+  }
+}

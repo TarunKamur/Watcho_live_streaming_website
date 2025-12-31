@@ -1,0 +1,330 @@
+@import "variables.scss";
+.app_footer {
+  @include breakpoint(tablet) {
+    // margin-bottom: 60px;
+    // display: none;
+  }
+  .footer {
+    background: linear-gradient(180deg, rgb(65, 65, 65) 0%, rgb(33, 33, 33) 35%, rgb(33, 33, 33) 100%);
+    padding: 50px 0px 0px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    @include breakpoint(below-big) {
+      padding: 30px 0px 0px;
+    }
+    .container {
+      @include breakpoint(mobile-big-land) {
+        // padding: 0px 15px;
+      }
+      .footer_inner {
+        display: block;
+        align-items: center;
+       
+        // @media screen and (max-width: 1900px) {
+        //   padding: 0 20px;
+        // }
+        @include breakpoint(mobile-common-land) {
+          padding: 0;
+        }
+        .footer_top {
+          display: flex;
+          align-items: center;
+          flex-direction: column;
+          width: 70%;
+          justify-content: center;
+          margin: 0px auto 20px;
+          @include breakpoint(tablet) {
+            flex-direction: column;
+            width: 90%;
+          }
+          .footer_logo {
+            margin-bottom: 20px;
+            img {
+              width: 80px;
+              margin-right: 35px;
+              @include breakpoint(below-big) {
+                width: 80px;
+              }
+              @include breakpoint(mobile-common-land) {
+                width: 80px;
+                margin: 0 0 10px;
+              }
+            }
+          }
+          p {
+            font-size: 16px;
+            color: $footer-text-color;
+            opacity: 0.7;
+            padding-right: 45px;
+            text-align: center;
+            @include breakpoint(below-big) {
+              font-size: 12px;
+            }
+            @include breakpoint(tablet) {
+              padding: 0;
+              text-align: justify;
+              
+            }
+          }
+        }
+        .footer_middle {
+          display: flex;
+          margin: 30px 0px 15px;
+          padding: 25px 0px;
+          border-top: 1px solid $footer-text-color;
+          width: 90%;
+          margin: auto;
+          justify-content: space-between;
+          // border-bottom: 1px solid $primary-color;
+          @include breakpoint(below-big) {
+            padding: 15px 0px;
+            margin: 20px auto 10px;
+          }
+          @include breakpoint(tablet) {
+            display: flex;
+            flex-direction: column;
+            border-bottom: 1px solid $footer-text-color;
+            padding-bottom: 50px !important;
+          }
+          @include breakpoint(mobile-common-land) {
+            padding: 15px 20px;
+          }
+          .sub_social{
+            display: none !important;
+            @include breakpoint(tablet) {
+             display: flex !important;
+            }
+          }
+          .sub {
+            display: flex;
+            // width: 50%;
+            @include breakpoint(tablet) {
+              width: 100%;
+              justify-content: center;
+            
+            }
+            @include breakpoint(mobile-common-land) {
+              flex-direction: column;
+            }
+            .object {
+              width: 50%;
+              @include breakpoint(laptop) { width:40%;}
+              @include breakpoint(tablet) {
+                display: flex;
+                text-align: center;
+                flex-direction: column;
+                margin-bottom: 20px;
+              }
+              @include breakpoint(mobile-common-land) {
+                width: 100%;
+                margin-bottom: 15px;
+              }
+              .text {
+                font-size: 16px;
+                color: $footer-title-color;
+                text-align: center;
+                border-right: 2px solid #9EA2AC;
+                padding: 0px 10px;
+                margin-right: 10px;
+                white-space: nowrap;
+                @include breakpoint(below-big) {
+                  font-size: 12px;
+                  // border-right: transparent;
+                  color: $footer-title-color;
+                  font-weight: bold;
+                }
+                @include breakpoint(tablet-portrait) { 
+                  border-right: none;
+                }
+                
+                
+              }
+              ul {
+                margin-top: 10px;
+                @include breakpoint(mobile-common-land) {
+                  display: flex;
+                  justify-content: space-between;
+                }
+                li {
+                  a {
+                    color: $grey-text-color;
+                    font-size: 16px;
+                    @include breakpoint(below-big) {
+                      font-size: 12px;
+                    }
+                    &:hover{ text-decoration: underline;}
+                  }
+                }
+              }
+              &.tv {
+                text-align: center;
+                display: flex;
+                align-items: center;
+                ul {
+                  // display: grid;
+                  // grid-template-columns: auto auto auto;
+                  display: flex;
+                  gap: 5px;
+                  @include breakpoint (tablet) {
+                  display: flex;
+                 /* grid-template-columns: auto auto auto; */
+                  justify-items: center;
+                  align-items: center;
+                  flex-wrap: wrap;
+                  justify-content: center;
+                  }
+                  @include breakpoint(mobile-common-land) {
+                    gap: 10px;
+                  }
+                  li {
+                    img {
+                      // height: 32px;
+                      height: 28px; width: 88px;
+                      // @include breakpoint(below-big){height: 28px; width: 88px;}
+                    }
+                  }
+                }
+              }
+              &.mobile{
+                text-align: center;
+                display: flex;
+                align-items: center;
+                ul {
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+                  gap: 20px;
+                  // li {
+                  //   img {
+                     
+                  //     @include breakpoint(below-big){height: 48px;}
+                  //   }
+                  // }
+                }
+              }
+              &.social {
+                text-align: center;
+                display: none;
+                ul {
+                  display: flex;
+                  justify-content: center;
+                  flex-wrap: wrap;
+                  gap: 20px;
+                  li {
+                    img {
+                      width: 30px;
+                      height: 30px;
+                    }
+                  }
+                }
+                @include breakpoint(tablet){ display: block;}
+              }
+              &.list{padding-left: 11px;
+               @include breakpoint(tablet){padding: 0;}
+            }
+            }
+          }
+        }
+        .footer_bottom {
+          display: flex;
+          justify-content: space-between;
+          // padding: 0px 25px 0 11px;
+            align-items: center;
+            width: 100%;
+          @include breakpoint(tablet) {
+            flex-direction: column;
+            padding: 0px;
+            align-items: normal;
+            text-align: center;
+            background-color: $primary-color;
+            border-radius: 40px 0px 0px 0px;
+          }
+          @include breakpoint(mobile) { display: none; }
+          .footer_bottom_data {
+            font-family: "RobotoMedium";
+            display: flex;
+            justify-content: space-between;
+            background-color: #580056;
+            padding: 15px 10px 15px 30px;
+            border-radius: 0px 60px 0px 0px;
+            @media screen and (min-width: 1900px) {
+              padding: 17px 10px 12px 30px;
+            }
+            @include breakpoint(tablet) {
+              background-color: transparent;
+              border-radius: 0px;
+              justify-content: space-around;
+              margin-bottom: 0px;
+            }
+            @include breakpoint(mobile-common-land) {
+              display: grid;
+              grid-template-columns: auto auto;
+              text-align: left;
+            }
+            li {
+              margin-right: 30px;
+              white-space: nowrap;
+              @include breakpoint(tablet) {
+                margin: 0;
+              }
+              @include breakpoint(mobile-common-land) {
+                margin-bottom: 10px;
+              }
+              a {
+                color: $white-color;
+                font-size: 16px;
+                @include breakpoint(below-big) {
+                  font-size: 12px;
+                }
+              }
+            }
+          }
+          .social {
+            text-align: center;
+            display: flex;
+            margin-right: 65px;
+            align-items: center;
+            gap: 20px;
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.7019607843);
+            font-weight: bold;
+            .text{ font-size: 13px; border-right: 2px solid #9EA2AC; padding-right: 10px;}
+            ul {
+              display: flex;
+              justify-content: center;
+              flex-wrap: wrap;
+              gap: 20px;
+              background-color: none !important;
+              li {
+                & :hover{transform: scale(1.1);}
+                img {
+                  width: 30px;
+                  height: 30px;
+                  transition: 0.2s;
+                }
+              }
+            }
+            @include breakpoint(tablet){display: none;}
+          }
+          .copy_right {
+            color: $white-color;
+            background-color: $primary-color;
+            border-radius: 60px 0px 0px 0px;
+            padding: 14px;
+            text-align: center;
+            width: 30%;
+            @include breakpoint(below-big) {
+              font-size: 12px;
+            }
+            @include breakpoint(tablet) {
+              width: 100%;
+              background-color: transparent;
+              border-radius: 0px;
+            }
+          }
+        }
+      }
+    }
+  }
+}

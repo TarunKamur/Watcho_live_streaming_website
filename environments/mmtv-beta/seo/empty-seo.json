@@ -1,0 +1,13 @@
+{
+  "status": true,
+  "response": {
+      "title": "Manorama Max",
+      "metaTags": [ 
+        {
+            "tagType": "robots",
+            "tagName": "name",
+            "content": "noindex, nofollow"
+        }
+      ]
+  }
+}

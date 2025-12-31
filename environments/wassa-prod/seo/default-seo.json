@@ -1,0 +1,122 @@
+{
+    "default" : {
+        "status": true,
+        "response": {
+            "title": "Wassa",
+            "description": "Watch Wassa anywhere anytime",
+            "keywords": "Wassa",
+            "metaTags": [
+              {
+                  "tagType": "og:title",
+                  "tagName": "property",
+                  "content": "Wassa"
+              },
+              {
+                  "tagType": "og:description",
+                  "tagName": "property",
+                  "content": "Watch Wassa anywhere anytime"
+              },
+              {
+                  "tagType": "og:url",
+                  "tagName": "property",
+                  "content": "https://www.wassa.tv/"
+              },
+               {
+                  "tagType": "og:site_name",
+                  "tagName": "property",
+                  "content": "Wassa"
+              },
+              {
+                  "tagType": "og:image",
+                  "tagName": "property",
+                  "content": "https://wassaimages.yuppcdn.net/lynktelecom/content/banner/common/page/banners/banners-banner-dc9kvy1wo6o.jpeg"
+              },
+              {
+                  "tagType": "robots",
+                  "tagName": "name",
+                  "content": "index,follow"
+              }
+          ]
+        }
+      },
+    "support" : {
+        "status": true,
+        "response": {
+            "title": "Wassa",
+            "description": "Watch Wassa anywhere anytime",
+            "keywords": "Wassa",
+            "metaTags": [
+              {
+                  "tagType": "og:title",
+                  "tagName": "property",
+                  "content": "Wassa"
+              },
+              {
+                  "tagType": "og:description",
+                  "tagName": "property",
+                  "content": "Watch Wassa anywhere anytime"
+              },
+              {
+                  "tagType": "og:url",
+                  "tagName": "property",
+                  "content": "https://www.wassa.tv/"
+              },
+               {
+                  "tagType": "og:site_name",
+                  "tagName": "property",
+                  "content": "Wassa"
+              },
+              {
+                  "tagType": "og:image",
+                  "tagName": "property",
+                  "content": "https://wassaimages.yuppcdn.net/lynktelecom/content/banner/common/page/banners/banners-banner-dc9kvy1wo6o.jpeg"
+              },
+              {
+                  "tagType": "robots",
+                  "tagName": "name",
+                  "content": "index,follow"
+              }
+          ]
+        }
+      },
+    "packages" : {
+        "status": true,
+        "response": {
+            "title": "Wassa",
+            "description": "Watch Wassa anywhere anytime",
+            "keywords": "Wassa",
+            "metaTags": [
+              {
+                  "tagType": "og:title",
+                  "tagName": "property",
+                  "content": "Wassa"
+              },
+              {
+                  "tagType": "og:description",
+                  "tagName": "property",
+                  "content": "Watch Wassa anywhere anytime"
+              },
+              {
+                  "tagType": "og:url",
+                  "tagName": "property",
+                  "content": "https://www.wassa.tv/"
+              },
+               {
+                  "tagType": "og:site_name",
+                  "tagName": "property",
+                  "content": "Wassa"
+              },
+              {
+                  "tagType": "og:image",
+                  "tagName": "property",
+                  "content": "https://wassaimages.yuppcdn.net/lynktelecom/content/banner/common/page/banners/banners-banner-dc9kvy1wo6o.jpeg"
+              },
+              {
+                  "tagType": "robots",
+                  "tagName": "name",
+                  "content": "index,follow"
+              }
+          ]
+        }
+      }
+}

@@ -1,0 +1,47 @@
+@import "variables.scss";
+.checkoutpage_payment_option {
+    font-size: 14px;
+    padding: 17px 30px;
+    display: block;
+    position: relative;
+    cursor: pointer;
+    color: #757575;
+
+    @include breakpoint(mac) {
+      padding: 15px 25px;
+    }
+
+    @include breakpoint(laptop) {
+      padding: 15px 20px;
+    }
+
+    @include breakpoint(tablet){
+        display: inline-block;
+        min-width: 50%;
+    }
+
+    &.selected {
+      &::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 3px;
+        height: 100%;
+        background: $primary-color;
+
+        @include breakpoint(tablet){
+            top: unset;
+            bottom: 0px;
+            height: 3px;
+            width: 100%;
+        }
+      }
+    }
+
+    &.selected,
+    &:hover {
+      color: #fff;
+      background: #333;
+    }
+  }

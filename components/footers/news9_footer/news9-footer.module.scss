@@ -1,0 +1,208 @@
+@import "variables.scss";
+.app_footer {
+  @include breakpoint(tablet) {
+    margin-bottom: 60px;
+    // display: none;
+  }
+
+  .footer {
+    background: #191919;
+    padding: 50px 0px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    @include breakpoint(below-big) {
+      padding: 20px 0px;
+    }
+
+    @include breakpoint(mobile-big-land) {
+      padding: 0px 15px;
+    }
+ 
+    .footer_inner {
+      display: block;
+      align-items: center;
+ 
+      // @media screen and (max-width: 1900px) {
+      //   padding: 0 20px;
+      // }
+      @include breakpoint(mobile-common-land) {
+        padding: 0;
+      }
+ 
+      .footer_information {
+        display: flex;
+        justify-content: space-between;
+        padding: 0 2rem 24px;
+        border-bottom: 1px solid #8c8e8e;
+        flex-wrap: wrap;
+        flex-direction: row-reverse;
+        @include breakpoint(tablet) {
+          padding: 0px;
+          flex-flow: row wrap;
+          border-bottom: transparent;
+          justify-content: flex-start;
+          align-items: flex-start;
+          width: auto;
+        }
+        .footer_section {
+          display: flex;
+        }
+        .footer_contact {
+          display: flex;
+          flex-direction: column;
+          margin: 73px 12px 0;
+          @include breakpoint(tablet) {
+            width: 49%;
+            margin: 0px 3px 10px 0px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            flex-wrap: wrap;
+          }
+ 
+          .footer_contact_title {
+            font-style: normal;
+            margin: 32px 0 8px;
+            color: #fff;
+            font-size: 14px;
+            // opacity: 0.7;
+ 
+            a {
+              color: $primary-color;
+              @include breakpoint(mobile-common){font-size: 12px;}
+            }
+            .imgContainer {
+              display: flex;
+              gap: 10px;
+              flex-wrap: wrap;
+              margin-top: 10px;
+              img{
+                width: 120px;
+                cursor: pointer;
+              }
+            }
+          }
+ 
+          .social_network {
+            ul {
+              display: flex;
+              flex-wrap: wrap;
+              gap: 15px;
+            }
+          }
+          .social_media_network {
+            ul {
+              display: flex;
+              // flex-wrap: wrap;
+              gap: 15px;
+              @include breakpoint(mobile-common){
+                gap: 10px;
+              }
+            }
+            img {
+              width: 32px;
+            }
+          }
+        }
+ 
+        .footer_container {
+          width: 200px;
+          margin: 73px 12px 0;
+          display: flex;
+          flex-direction: column;
+          @include breakpoint(tablet) {
+            width: 49%;
+            margin: 0px 3px 10px 0px;
+          }
+          @include breakpoint(mobile-common){
+            width: 48%;
+          }
+          .footer_container_title {
+            font-style: normal;
+            color: #fff;
+            font-size: 16px;
+            margin-bottom: 12px;
+            line-height: 16px;
+          }
+          a {
+            font-style: normal;
+            color: #96969d;
+            font-size: 14px;
+            text-decoration: none;
+            line-height: 16px;
+            padding: 8px 0;
+          }
+        }
+      }
+ 
+      .footer_bottom {
+        display: flex;
+        justify-content: space-between;
+        padding: 24px 2rem 0;
+        align-items: center;
+ 
+        @include breakpoint(tablet) {
+          flex-direction: column;
+          padding: 0px 10px;
+          align-items: normal;
+          text-align: center;
+        }
+        .available_text {
+          color: #ffffffb3;
+        }
+ 
+        ul {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+ 
+          @include breakpoint(mobile-common-land) {
+            // display: grid;
+            grid-template-columns: auto auto;
+            text-align: left;
+            margin-top: 20px;
+          }
+ 
+          li {
+            margin-right: 30px;
+ 
+            @include breakpoint(tablet) {
+              margin: 0;
+            }
+ 
+            @include breakpoint(mobile-common-land) {
+              margin-bottom: 10px;
+            }
+ 
+            a {
+              color: $grey-text-color;
+              font-size: 16px;
+ 
+              @include breakpoint(below-big) {
+                font-size: 12px;
+              }
+              img {
+                width: 100%;
+                float: left;
+              }
+            }
+          }
+        }
+ 
+        .copy_right {
+          color: $copy-right-color;
+ 
+          @include breakpoint(below-big) {
+            font-size: 12px;
+          }
+ 
+          @include breakpoint(tablet) {
+            margin-top: 20px;
+          }
+        }
+      }
+    }
+  }
+}

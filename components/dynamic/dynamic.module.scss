@@ -1,0 +1,17 @@
+@import "variables.scss";
+
+.dynamicMain {
+    margin-bottom: 40px;
+    min-height: 95vh;
+    @include breakpoint(tablet) { margin-bottom: 70px; }
+    .playerBottomSections{
+        @include breakpoint(tablet) { display: none; }
+    }
+    .listGrid{ margin-top:0px;
+        @include breakpoint(tablet) { margin-top : 100px}
+        @include breakpoint(mobile) { margin-top : 10px}
+    }
+    .no_banners {
+        // @include breakpoint(tablet) { margin-top : 100px}
+    }
+}

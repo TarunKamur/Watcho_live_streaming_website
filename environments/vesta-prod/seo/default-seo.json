@@ -1,0 +1,122 @@
+{
+    "default" : {
+        "status": true,
+        "response": {
+            "title": "Vesta Stream",
+            "description": "Watch Vesta Stream  anywhere anytime",
+            "keywords": "Vesta Stream",
+            "metaTags": [
+              {
+                  "tagType": "og:title",
+                  "tagName": "property",
+                  "content": "Vesta Stream"
+              },
+              {
+                  "tagType": "og:description",
+                  "tagName": "property",
+                  "content": "Watch Vesta Stream anywhere anytime"
+              },
+              {
+                  "tagType": "og:url",
+                  "tagName": "property",
+                  "content": "https://vestastream.com/"
+              },
+               {
+                  "tagType": "og:site_name",
+                  "tagName": "property",
+                  "content": "Vesta Stream"
+              },
+              {
+                  "tagType": "og:image",
+                  "tagName": "property",
+                  "content": "https://d229kpbsb5jevy.cloudfront.net/vesta/content/banner/common/page/banners/nphdft.jpeg"
+              },
+              {
+                  "tagType": "robots",
+                  "tagName": "name",
+                  "content": "index,follow"
+              }
+          ]
+        }
+      },
+    "support" : {
+        "status": true,
+        "response": {
+            "title": "Vesta Stream",
+            "description": "Watch Vesta Stream anywhere anytime",
+            "keywords": "Vesta Stream",
+            "metaTags": [
+              {
+                  "tagType": "og:title",
+                  "tagName": "property",
+                  "content": "Vesta Stream"
+              },
+              {
+                  "tagType": "og:description",
+                  "tagName": "property",
+                  "content": "Watch Vesta Stream anywhere anytime"
+              },
+              {
+                  "tagType": "og:url",
+                  "tagName": "property",
+                  "content": "https://vestastream.com/"
+              },
+               {
+                  "tagType": "og:site_name",
+                  "tagName": "property",
+                  "content": "Vesta Stream"
+              },
+              {
+                  "tagType": "og:image",
+                  "tagName": "property",
+                  "content": "https://d229kpbsb5jevy.cloudfront.net/vesta/content/banner/common/page/banners/nphdft.jpeg"
+              },
+              {
+                  "tagType": "robots",
+                  "tagName": "name",
+                  "content": "index,follow"
+              }
+          ]
+        }
+      },
+    "packages" : {
+        "status": true,
+        "response": {
+            "title": "Vesta Steam",
+            "description": "Watch Vesta stream anywhere anytime",
+            "keywords": "Vesta Stream",
+            "metaTags": [
+              {
+                  "tagType": "og:title",
+                  "tagName": "property",
+                  "content": "Vesta Stream"
+              },
+              {
+                  "tagType": "og:description",
+                  "tagName": "property",
+                  "content": "Watch Vesta Stream anywhere anytime"
+              },
+              {
+                  "tagType": "og:url",
+                  "tagName": "property",
+                  "content": "https://vestastream.com/"
+              },
+               {
+                  "tagType": "og:site_name",
+                  "tagName": "property",
+                  "content": "Vesta Stream"
+              },
+              {
+                  "tagType": "og:image",
+                  "tagName": "property",
+                  "content": "https://d229kpbsb5jevy.cloudfront.net/vesta/content/banner/common/page/banners/nphdft.jpeg"
+              },
+              {
+                  "tagType": "robots",
+                  "tagName": "name",
+                  "content": "index,follow"
+              }
+          ]
+        }
+      }
+}

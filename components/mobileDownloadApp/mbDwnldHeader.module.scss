@@ -1,0 +1,116 @@
+@import "variables.scss";
+
+.app_header {
+  background: #222;
+  position: relative;
+  // height: 125px;
+  width: 100%;
+  display: none;
+  @include breakpoint(tablet) {
+    display: block;
+  }
+  @include breakpoint(mobile) {
+    height: inherit;
+    display: block;
+  }
+  .close_icon {
+    img {
+      // position: absolute;
+      right: 20px;
+      top: 20px;
+      opacity: 1;
+      z-index: 1;
+      cursor: pointer;
+
+      @include breakpoint(tablet) {
+        top: 10px;
+        right: 10px;
+        width: 13px;
+      }
+    }
+  }
+  .app_inner {
+    width: 100%;
+    margin: 0 auto;
+    position: relative;
+    display: block;
+    overflow: hidden;
+    height: 100%;
+    @include breakpoint(mobile) {
+      width: 100%;
+      height: inherit;
+      text-align: center;
+    }
+    .app_left {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    top: 35px;
+    margin: 15px 25px;
+      @include breakpoint(mobile) {
+         top: 15px;
+      }
+      h3 {
+        color: $text-color;
+        font-size: 18px;
+        font-weight: 700;
+        text-transform: uppercase;
+        // margin: 15px 0 5px;
+        line-height: 1.2;
+        @include breakpoint(mobile) {
+          text-transform: inherit;
+          font-weight: 300;
+        }
+      }
+      p {
+        color: $grey-text-color;
+        font-size: 14px;
+        @include breakpoint(mobile) {
+          display: none;
+        }
+      }
+      .store_icon {display: flex; gap: 15px;  align-items: center;
+      a {
+        img {
+          width: 100px;
+          float: left;
+          margin-right: 10px;
+          @include breakpoint(mobile) {
+            display: none;
+          }
+        }
+        .btn{
+          display: block;
+          border-radius: 20px !important;
+          width: 120px;
+          height: 30px;
+          line-height: 20px;
+          margin: 0 auto;
+          font-size: 12px;
+          color: $black-color !important;
+          line-height: 32px;
+          // border: 1px solid $primary-color !important;
+          background-color: $white-color !important;
+          @include breakpoint(mobile) {
+            display: inline-block;
+            // margin: 10px auto 20px;
+            width: inherit;
+            padding: 0 10px;
+          }
+        }
+      }
+    }
+    }
+    .mobile {
+      float: right;
+      width: 107px;
+      position: absolute;
+      bottom: 40%;
+      right: 0;
+      @include breakpoint(mobile) {
+        display: none;
+      }
+    }
+  }
+ 
+}

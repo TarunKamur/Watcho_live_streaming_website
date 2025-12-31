@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ott.vestastream",
+      "sha256_cert_fingerprints": [
+        "96:8B:09:5D:39:5B:08:60:89:39:6D:1B:D9:E2:4C:45:C1:A6:EA:E6:C5:B7:6A:C5:A5:73:63:7D:C0:3A:72:56"
+      ]
+    }
+  }
+]

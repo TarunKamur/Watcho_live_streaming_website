@@ -1,0 +1,1081 @@
+@import "variables.scss";
+.noplans {
+  width: 100%;
+    height: 100%;
+    // min-height: 100vh;
+    // background-color: $black-color;
+    text-align: center;
+    font-family: "RobotoMedium";
+    padding-top: 100px;
+    @include breakpoint (mac) {padding-top: 5px;}
+    // @include breakpoint (mobile){padding: 30px !important;}
+  h1 {
+    font-size: 22px; color: $white-color; margin-bottom: 25px; font-weight: lighter;
+    @include breakpoint (mac) {font-size: 18px;}
+    @include breakpoint (mobile){font-size: 16px;}
+  }
+  img  {
+    width: 150px;
+    margin-bottom: 10px;
+    @include breakpoint (mobile-small){width: 100px;}
+  }
+  .noplans_desc{color: #CCCCCC; font-size: 18px;
+    @include breakpoint (mac) {font-size: 14px;}
+    @include breakpoint (mobile) {font-size: 16px;}
+  p{margin-block: 20px;}
+  span {color: #FFFFFFB3; font-size: 16px;
+  @include breakpoint (mac) {font-size: 13px;}}
+  }
+  .backhomebtn{font-size: 18px; height: 45px;  width: 250px; line-height: 45px; border-radius: 4px;
+     background-color: $primary-color; margin-top: 40px;
+     &:hover { background-color:#cfb400 !important;  }
+    @include breakpoint(laptop){  font-size: 20px;}
+    @include breakpoint(mobile) { font-size:14px; width: 120px; height: 40px; line-height: 40px;  }
+  }
+}
+
+.plans {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      min-height: 100vh;
+      z-index: 1; 
+      padding-top: 60px;
+      padding-inline: 40px;
+      background-color: $black-color;
+      overflow: hidden;
+      &::before {
+          content: '';
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100vh;
+          background-image: url('https://d3pzsvccentnu6.cloudfront.net/images/signinbgimg.png');
+          background-size: cover;
+          background-position: center;
+          background-repeat: no-repeat;
+          object-fit: contain;
+          z-index: -1;
+          background-attachment: fixed;
+      }
+    @include breakpoint (laptop) {
+      padding: 35px 40px 0px;
+    }
+    @include breakpoint (tablet) {
+        padding-inline: 10px;
+        padding-top: 0px;
+    }
+  .plans_container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    // position: relative;
+    // display: flex;
+    // justify-content: space-between;
+    @include breakpoint(mac) {
+    //   padding-inline: 75px;
+    //   padding-top: 65px;
+      // column-gap: 90px;
+    }
+    @include breakpoint(desktop-small) {
+    //   padding-inline: 40px;
+      column-gap: 20px !important;
+    }
+    @include breakpoint(tablet ) {
+      display: flex;
+      flex-direction: column;
+      padding-inline: 0px;
+      padding-block: 0px;
+      min-height: 100%;
+      margin: 0px;
+      column-gap: 0px;
+    }
+    .banner_section {
+      // box-shadow: 0px 0px 0px 0px #444, 21px 51px 27px rgba(116, 96, 53, 0), inset 0px 42px 120px 120px rgb(0, 0, 0), 15px 16px 43px rgba(0, 0, 0, 0.48);
+      @include breakpoint(tablet) {
+        display: flex;
+        flex-direction: column;
+        padding-inline: 0px;
+        margin: 0px;
+        // background-size: 100% 100% !important;
+        // min-height: 230px;
+        // margin-bottom: 25px;
+        // object-fit: cover;
+        // background-position: center;
+        // background-repeat: no-repeat !important;
+        // background: url(https://d3pzsvccentnu6.cloudfront.net/images/plans_mobile_bnr.png);
+        // display: none;
+        position: absolute;
+        top: 17px;
+        left: 20px;
+        // box-shadow: none;
+        // height: auto;
+      }
+
+      .banner_heading {
+        .leftarrow {
+          width: 32px;
+          height: 32px;
+          cursor: pointer;
+          position: relative;
+          bottom: 3px;
+          // @include breakpoint(tablet-portrait) {
+          //   visibility: hidden;
+          // }
+        }
+        .heading_section {
+          margin-inline: 30px;
+          position: relative;
+          bottom: 40px;
+          left: 23px;
+          display: block;
+          @include breakpoint(tablet) {
+            margin: 0px;
+            display: none;
+          }
+          img {
+            width: 100px;
+            margin-bottom: 10px;
+          }
+          p {
+            font-family: "RobotoMedium";
+            font-size: 20px;
+            @include breakpoint(mac) {
+              font-size: 16px;
+            }
+            @include breakpoint(tablet) {
+              position: relative;
+              top: 185px !important;
+              font-size: 20px;
+              padding-block: 13px;
+              text-align: center;
+              margin-block: 5px;
+              display: none;
+            }
+            @include breakpoint(mobile-common-land) {
+              position: relative;
+              top: 95px !important;
+              right: 20px;
+              font-size: 16px;
+              padding-block: 5px;
+              text-align: center;
+              margin-block: 5px;
+            }
+          }
+        }
+      }
+    }
+    .select_plan {
+        display: none;
+        position: relative;
+        top: 10px;
+        // left: 25px;
+        @include breakpoint (tablet) {display: block !important; 
+          margin-top: 50px; text-align: center;}
+    }
+    .packages_section {
+      @include breakpoint(mac){
+        width: 503px !important;
+      }
+      @media (max-width: 1720px) {
+        width: 553px ;
+      }
+      margin-bottom: 72px;
+      @include breakpoint(tablet) {
+        width: 100% !important;
+        margin-top: 32px;
+        margin-bottom: 90px;
+      }
+      .existing_plan{
+        padding-inline: 10px;
+        margin-bottom: 10px;
+        position: relative;
+        bottom: 20px;
+        .currentplan_icon{
+          img{
+            width: 90px;
+            height: 20px;
+            position: relative;
+            z-index: 1;
+            left: 15px;
+            top: 18px;
+          }
+        }
+        .existing_plan_data{
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 30px 10px 30px 16px;
+          background-color: #191919 !important;
+          border: 1.5px solid #228B22;
+          background: transparent radial-gradient(circle at 50% -63%, rgba(255, 255, 255, 0.101961) 8%, #211e1e 53%) 0% 0% no-repeat padding-box;
+          border-radius: 8px;
+          @include breakpoint (below-big) {padding: 20px 10px 20px 16px;}
+          @include breakpoint(tablet-portrait) {
+            padding: 22px 12px;
+          }
+        h3 {
+          font-family: "RobotoMedium";
+          font-weight: 500;
+          color: $white-color;
+          font-size: 18px !important;
+          @include breakpoint (below-big) {font-size: 16px !important;}
+          @include breakpoint(mobile-common-land) {
+            font-size: 15px !important;
+          }
+          @include breakpoint(tablet-portrait) {
+            font-size: 18px;
+          }
+        }
+        h4{
+          color: #CCCCCC;
+          font-size: 14px;
+          font-weight: 500;
+          margin-right: 5px;
+          @include breakpoint (below-big) {font-size: 13px;}
+          @include breakpoint(mobile-common-land) {
+            font-size: 12px;
+          }
+          @include breakpoint(tablet-portrait) {
+            font-size: 14px;
+          }
+        }
+      }
+      }
+      .packages_block {
+        padding-inline: 10px;
+        margin-bottom: 45px;
+        @include breakpoint(mac){
+          margin-bottom: 30px;
+        }
+        @include breakpoint(mobile){
+          margin-bottom: 5px;
+        }
+      }
+
+      .buttongroup {
+        border: 1.8px solid $plans-tabs-border;
+        background-color: $plans-tabs-bg;
+        width: 100%;
+        border-radius: 5px;
+        position: relative;   
+        margin-bottom: 15px;     
+        @include breakpoint(tablet-portrait) {
+          border-radius: 8px;
+          margin-bottom: 5px;
+        }
+        &::before {
+          content: '';
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 33.33%;
+          height: 100%;
+          background-color: $primary-color;
+          border-radius: 2px;
+          transition: transform 0.3s ease-in-out;
+          z-index: 1;
+        }
+        &:has(.package_active:nth-child(2))::before {
+          transform: translateX(100%);
+        }  
+        &:has(.package_active:nth-child(3))::before {
+          transform: translateX(200%);
+        }      
+        .package_buttons {
+          width: 100%;
+          position: relative;
+          Button {
+            font-family: "RobotoMedium" !important;
+            color: $plans-tabs-text;
+            min-width: 33.4% !important;
+            padding-block: 10px;
+            border: none !important;
+            text-transform: capitalize;
+            background-color: transparent;
+            position: relative;
+            z-index: 2;
+            transition: color 0.3s ease-in-out;
+            @include breakpoint(tablet-portrait) {
+              padding-block: 7px;
+            }
+          }
+        }
+        .package_active {
+          color: #3a1138 !important;
+          background: transparent !important;
+          border-radius: 2px !important;
+        }
+      }
+      .bestseller{ height: 20px;
+      .bestseller_img {
+        width: 90px;
+        height: 20px;
+        position: relative;
+        z-index: 1;
+        left: 15px;
+        top: 14px;
+      }
+    }
+      .package_data {
+        width: 100%;
+        .package_option {
+          cursor: pointer;
+          border-radius: 8px !important;
+          margin-bottom: 0px;
+          margin-top: 0px;
+          // background: transparent radial-gradient(closest-side at 50% 0%, #424242 0%, #323232 48%, #222222 100%) 0% 0% no-repeat padding-box;
+          opacity: 1;
+          &[aria-expanded="false"] {
+            background: $plans-option-bg;
+          }
+          &[aria-expanded="true"] {
+            background: $plans-option-activebg;
+            border: 2px solid #593a10;
+          }
+
+          .expand_icon {
+            color: #ffffff;
+            width: 40px;
+            height: 40px;
+            @include breakpoint (mac) {width: 30px; height: 30px;}
+            @include breakpoint(tablet-portrait) {
+              width: 25px;
+              height: 22px;
+            }
+          }
+          .package_heading {
+            display: flex;
+            padding: 30px 10px 30px 16px;
+            position: relative;
+            // background: transparent radial-gradient(circle at 50% -63%, rgba(255, 255, 255, 0.101961) 8%, #211e1e 53%) 0% 0% no-repeat padding-box;
+            border-radius: 8px;
+            @include breakpoint (below-big) {padding: 15px 10px 15px 16px;}
+            @include breakpoint(tablet-portrait) {
+              padding: 22px 12px;
+            }
+            img {
+              height: 20px;
+              width: 120px;
+              position: relative;
+              bottom: 35px;
+            }
+            h3 {
+              font-family: "RobotoMedium";
+              font-weight: 500;
+              color: $white-color;
+              font-size: 18px !important;
+              @include breakpoint (below-big) {font-size: 16px !important;}
+              @include breakpoint(mobile-common-land) {
+                font-size: 15px !important;
+              }
+              @include breakpoint(tablet-portrait) {
+                font-size: 18px;
+              }
+            }
+            h2 {
+              // margin-right: 40px;
+              color: $primary-color;
+              position: absolute;
+              right: 30px;
+              font-size: 26px;
+              bottom: 25px;
+              @include breakpoint (below-big) {bottom: 10px;}
+              @include breakpoint (mac) {bottom: 14px; font-size: 20px; }
+              @include breakpoint (mobile-big-land) {font-size: 20px;}
+              @include breakpoint (mobile-common) {right: 5px;}
+              .rupee_icon_strike {
+                font-weight: 400;
+                width: 12px;
+                position: relative;
+                top: 0px;
+                left: 2px;
+              }
+              .rupee_icon {
+                font-weight: 400;
+                width: 20px;
+                position: relative;
+                top: 0px;
+                left: 2px;
+              }
+              @include breakpoint(tablet-portrait) {
+                right: 22px;
+                bottom: 15px;
+              }
+              sub {
+                color: #999999;
+                font-size: 11px;
+              }
+
+              .strikethrough {
+                position: relative;
+                sup {
+                  position: relative;
+                  color: #666666;
+                  bottom: 13px;
+                  right: 35px;
+                  @include breakpoint(tablet-portrait) {
+                    bottom: 5px;
+                    right: 30px;
+                  }
+                  &::after {
+                    content: "";
+                    position: absolute;
+                    top: 15px;
+                    left: 0px;
+                    right: 0px;
+                    height: 1px;
+                    width: 50px;
+                    background-color: #666666;
+                    transform: rotate(-10deg);
+                    transform-origin: center;
+                    @include breakpoint (mac) {top: 10px; width: 45px;}
+                    @include breakpoint (mobile-small) {top: 9px; width: 40px;}
+                  }
+                }
+              }
+            }
+          }
+          .package_content {
+            padding-inline: 2px !important;
+            // background:transparent radial-gradient(circle at 50% -63%, #978a33 8%, #2d022c 53%) 0% 0% no-repeat padding-box;
+
+            .package_features {
+              display: flex;
+              width: 100%;
+              justify-content: center;
+              padding-inline: 20px;
+              column-gap: 15px;
+
+              @include breakpoint(desktop-small) {
+                column-gap: 10px;
+                padding-inline: 7px;
+              }
+              @include breakpoint(tablet-portrait) {
+                column-gap: 10px;
+                display: flex;
+                // justify-content: space-evenly;
+              }
+              @include breakpoint(mobile-common) {
+                padding-inline: 4px;
+                column-gap: 10px;
+              }
+              .feature {
+                width: 110px;
+                height: 110px;
+                border-radius: 6px;
+                text-align: center;
+                align-content: center;
+                background: $plans-option-items;
+                padding: 6px;
+
+                @include breakpoint(mac) {
+                  width: 105px;
+                  height: 93px;
+                }
+                @include breakpoint(tablet) {
+                  width: 18% !important;
+                  height: auto;
+                  aspect-ratio: 1 / 1;
+                  padding: 21px;
+                }
+                @include breakpoint(tablet) {
+                  width: 20% !important ;
+                }
+                @include breakpoint(mobile) {
+                  width: 22% !important ;
+                  padding: 6px;
+                }
+                @include breakpoint(mobile-big-land) {
+                  width: 23% !important ;
+                }
+                @include breakpoint(mobile-common) {
+                  height: auto;
+                  aspect-ratio: 1 / 1;
+                  padding: 5px 2px;
+                }
+
+                img {
+                  width: 32px;
+                  height: 32px;
+                  @include breakpoint(mac) {
+                    width: 35px !important;
+                    height: 35px !important;
+                  }
+                  @include breakpoint(tablet-portrait) {
+                    width: 40px !important;
+                    height: 40px !important;
+                  }
+                  @include breakpoint(mobile-big-land) {
+                    width: 35px !important;
+                    height: 35px !important;
+                  }
+
+                  @include breakpoint(mobile-common-land) {
+                    width: 30px !important;
+                    height: 30px !important;
+                  }
+                  @include breakpoint(mobile-common) {
+                    width: 26px !important;
+                    height: 26px !important;
+                  }
+                }
+                h4 {
+                  color: #ffffff;
+                  font-size: 11px;
+                  font-weight: 500;
+                  @include breakpoint(mac) {
+                    font-size: 10px;
+                  }
+                  @include breakpoint(tablet-portrait) {
+                    font-size: 12px;
+                  }
+
+                  @include breakpoint(mobile-big-land) {
+                    font-size: 10px;
+                  }
+                  @include breakpoint(mobile-common-land) {
+                    font-size: 8px;
+                  }
+                }
+              }
+            }
+          }
+          .auto_renewals { width: 90%; }
+          ul {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            column-gap: 2px;
+            margin-block: 20px 10px;
+            @include breakpoint(mac) {
+              column-gap: 1px;
+              text-align: center;
+              padding-inline: 2px;
+            }
+            @include breakpoint(tablet-portrait) {
+              display: flex;
+              flex-wrap: wrap;
+              column-gap: 15px;
+              margin-block: 15px 10px;
+            }
+            @include breakpoint(mobile) {
+              row-gap: 7px;
+            }
+
+            @include breakpoint(mobile-common) {
+              column-gap: 0px !important;
+            }
+            li {
+              margin-inline: 14px;
+              color: #cccccc;
+              font-size: 10px;
+              margin-left: 0px;
+              @include breakpoint(desktop-small) {
+                font-size: 9px;
+                margin-inline: 2px;
+              }
+              @include breakpoint(tablet-portrait) {
+                width: 43%;
+                font-size: 13px;
+                padding: 2px;
+                margin-inline: 7px;
+              }
+              @include breakpoint(mobile) {
+                width: 41%;
+                font-size: 12px;
+                text-align: center;
+                display: flex;
+                align-items: baseline;
+                &:last-child { justify-content: center; }
+              }
+              @include breakpoint(mobile-big-land) {
+                font-size: 10px;
+                text-align: left;
+              }
+              @include breakpoint(mobile-common-land) {
+                width: 43%;
+                font-size: 9px;
+              }
+              @include breakpoint(mobile-common) {
+                font-size: 8px;
+                padding: 0px;
+                margin-inline: 9px;
+              }
+              &::before {
+                content: "";
+                display: inline-block;
+                width: 3px;
+                height: 3px;
+                background-color: white;
+                border-radius: 50%;
+                margin-bottom: 2px;
+                margin-right: 6px;
+                @include breakpoint(mobile) {
+                  position: relative;
+                  bottom: 2px;
+                }
+              }
+              span {
+                color: #f6d917;
+              }
+            }
+          }
+          p {
+            color: #9c9c9c;
+            text-align: center;
+            font-size: 12px;
+            @include breakpoint(mobile-common-land) {
+              font-size: 11px !important;
+            }
+            @include breakpoint(tablet-portrait) {
+              font-size: 13px;
+            }
+          }
+          h5{
+            width: 80%;
+            margin: 10px auto 0px auto;
+            color:#9c9c9c;
+            text-align: center;
+            font-weight: normal;
+            font-size: 11px;
+             @include breakpoint(tablet-portrait) {
+              width: 90%;
+              font-size: 10px;
+            }
+          }
+        }
+        .no_package_found
+        {
+          font-family: "RobotoMedium";
+          text-align: center;
+          padding:20px;
+          color: $white-color;
+          animation: fadeIn 0.5s ease-in 0.5s forwards;
+          opacity: 0;
+          @include breakpoint(mobile)
+          {
+            font-size: 14px;
+          }
+        }
+
+        @keyframes fadeIn {
+          from {
+            opacity: 0;
+          }
+          to {
+            opacity: 1;
+          }
+        }
+      }
+    }
+    .terms {
+      font-size: 10px;
+      color:#999;
+      background: transparent
+        linear-gradient(180deg, #00000000 0%, #000000 100%) 0% 0% no-repeat
+        padding-box !important;
+        display: none;
+        @include breakpoint (tablet) {display: block; padding-inline: 10px; color: #444444;}
+      span {
+        @include breakpoint(tablet-portrait) {
+          color: white;
+        }
+      }
+    }
+    .subscribe_price {
+      width: 100%;
+      float: left;
+      margin-top: 30px;
+    //   padding-inline: 15px;
+    display: none;
+       
+      @include breakpoint(tablet) {
+        // padding-inline: 15px;
+        display: block;
+        padding-block: 6px !important;
+        border-radius: 4px !important;
+        position: fixed;
+        bottom: 0px;
+        z-index: 9;
+        margin: 0px;
+        width: 100%;
+        padding-block: 5px;
+        background-color: black;
+      }
+
+      .subscribe_btn {
+        display: flex;
+        width: 97%;
+        background: $primary-color;
+        justify-content: center;
+        align-items: center;
+        margin-top: 0px;
+        padding-block: 2px;
+        height: 42px;
+        @include breakpoint(tablet-portrait) {
+          padding-block: 8px;
+          margin: 0px;
+        }
+        @include breakpoint (mobile-big-land) {width: 94%;}
+        @include breakpoint(mobile-common-land) {
+          margin: 0px;
+        }
+        .subscribebtn_txt {
+          h4 {
+            color: #212121;
+            font-size: 16px;
+            @include breakpoint(tablet-portrait) {
+              font-size: 14px;
+            }
+          }
+          p {
+            color: #4f4f4f;
+            font-size: 12px;
+            @include breakpoint(tablet-portrait) {
+              font-size: 10px;
+            }
+          }
+        }
+        .rightarrow {
+          width: 28px;
+          height: 28px;
+          position: relative;
+          left: 18px;
+          top: 5px;
+          @include breakpoint(tablet-portrait) {
+            display: none;
+          }
+        }
+      }
+      .prepaid_option {
+        cursor: pointer;
+        font-size: 14px;
+        width: 94%;
+        display: flex;
+        justify-content: space-evenly;
+        margin-top: 5px;
+        p {
+          color: #999999;
+          text-align: center;
+          margin: 20px;
+          @include breakpoint(tablet-portrait) {
+            margin: 10px;
+            font-size: 12px;
+          }
+          span {
+            color: $white-color;
+            margin-left: 9px;
+            // background-color: #3A1138;
+            background-color: transparent;
+            padding: 5px;
+            border-radius: 3px;
+          }
+        }
+        .seperator{
+          border-left:1px solid $plans-bottom-divider;
+        }
+      }
+    }
+    .dropdown_section {
+         display: block;
+         position: absolute;
+         right: 40px;
+        @include breakpoint (tablet) {position: absolute;  right: 20px; top: 10px; }
+        .dropdown {
+          background-color: transparent;
+          position: relative;
+          .dropdown_heading {
+            display: flex;
+            align-items: center;
+            // gap: 13px;
+            //   padding-inline: 15px;
+            font-size: 20px;
+            @include breakpoint(laptop) {
+              // gap: 10px;
+              font-size: 16px;
+            }
+            p {
+              color: #cccccc;
+              margin: 0;
+              pointer-events: none;
+            }
+            .dropdown_hover {
+                 display: flex;   gap: 13px; 
+                align-items: flex-start !important;  cursor: pointer;
+                .language_text
+                { text-decoration: underline; color: $primary-color;margin-left: 5px; padding-top: 7px;
+                  @include breakpoint (laptop) {padding-top: 10px;}
+                }
+                        
+           .languageSelector  {
+              pointer-events: auto;
+              height: 40px;
+              .languages_icon{
+                border-radius: 100% !important;
+                border: 1px solid $white-color;
+                height: 38px;
+                &:hover{border: 1px solid $primary-color; 
+                  background-image: $language_hover;
+                  background-repeat: no-repeat; background-size: 21.3px;
+                  background-position: center; 
+                  img{visibility: hidden;}
+              }
+              }
+              img {
+                height: 35px;
+                width: 35px;
+                padding: 7px;
+                cursor: pointer;
+              }
+            }
+            .dropdownbox {  
+                   display: flex;
+                   background: transparent linear-gradient(36deg, #404040 0%, #212121 100%) 0% 0% no-repeat padding-box;     flex-direction: column; 
+                   border-radius: 6px;  
+                   border: 1px solid #414141 !important;
+                   padding: 2px 10px 10px 10px;
+                   font-size: 16px;
+                   position: absolute; 
+                   top: 45px; 
+                   right: 0;   
+                   width: 180px; 
+                   z-index: 10;
+                   opacity: 0; 
+                   visibility: hidden; 
+                   transform: translateY(-25px);  // Start from above    
+                   transition-delay: 0.5s;
+                   transition: opacity 0.8s ease, transform 1s ease, visibility 0s linear 1s; 
+                   pointer-events: none;
+                   @include breakpoint (tablet) {
+                    &.visible {
+                      opacity: 1;
+                      visibility: visible;
+                      transform: translateY(0);
+                      pointer-events: auto;
+                      transition: opacity 0.8s ease, transform 1s ease;
+                    }
+                  }
+                  }
+                  @media screen and (min-width:992px) {
+                  &:hover {     
+                    .dropdownbox {       
+                      opacity: 1;      
+                      visibility: visible;       
+                      transform: translateY(0);
+                      pointer-events: auto; 
+                      transition: opacity 0.8s ease, transform 1s ease; 
+                    }   
+                  } 
+                }
+                  .language {
+                      font-size: 14px;
+                      display: flex;
+                      justify-content: space-between;
+                      padding: 8px;
+                      align-items: center;
+                      pointer-events: auto;
+                      height: 40px;
+                  }
+                  hr {
+                     border: 1px solid #99999980 !important;
+                  }
+                  .checkbox {
+                      background-color: #212121 !important;
+                      background: transparent linear-gradient(36deg, #404040 0%, #212121 100%) 0% 0% no-repeat padding-box;
+                      border: 1px solid #FFFFFF99;
+                      width: 16px;
+                      height: 16px;
+                      appearance: none;
+                      -webkit-appearance: none;
+                      cursor: pointer;
+                      display: inline-block;
+                      position: relative;
+                      border-radius: 3px;
+                      margin-left: 5px;
+                      transition: background-color 0.3s, border-color 0.2s;
+                      &:hover { border: 1px solid $white-color;}
+                  }
+                  .checkbox:checked {
+                    background-color: #616161;
+                    border: 1px solid #00000099;
+                  }
+                  .checkbox:before {
+                    content: "";
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    width: 16px;
+                    height: 16px;
+                    background-color: #f6d917;
+                    transform: translate(-50%, -50%);
+                    border-radius: 3px;
+                    opacity: 0;
+                    transition: opacity 0.3s ease;
+                  }
+                  .checkbox:checked:before {
+                    opacity: 1;
+                  }
+                  .checkbox:checked::after {
+                    content: "";
+                    position: absolute;
+                    top: 3px;
+                    left: 2px;
+                    width: 8px;
+                    height: 3px;
+                    border: solid 2px black;
+                    border-top: none;
+                    border-right: none;
+                    transform: rotate(320deg);
+                    transition: transform 0.2s ease; 
+                  }
+
+                  button {
+                    color: $primary-button-text-color !important;
+                    padding: 8px;
+                    width: 100%;
+                    margin-top: 10px;
+                    font-weight: 500;
+                    font-size: 14px;
+                    transition: transform 0.2s ease, background-color 0.2s ease;
+                    &:hover{ background-color: $primary-color; }
+                  }
+            
+           }
+        }
+        
+      }
+    }
+  }
+  .plans_bottom {
+        // display: flex;
+        // flex-direction: row;
+        // position: fixed;
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        align-items: center;
+        // justify-content: space-between;
+        // background-color: #060502;
+        background: $plans-bottom-bg;
+        bottom: 0px;
+        position: fixed;
+        left: 0;
+        right: 0;
+        padding: 10px 40px;
+        z-index: 2;
+         @include breakpoint (below-big) {bottom: 0px;}
+         @include breakpoint (tablet) {display: none;}
+    .terms {
+      // width: 50%;
+      font-size: 12px;
+      color: #999999;
+      @include breakpoint (mac) {font-size: 10px;}
+      span {
+        color: white;
+        cursor: pointer;
+        margin-left: 6px;
+      }
+    }
+    .buttons {
+        // width: 40%;
+          width: 60%;
+          margin: 0 auto;
+          display: flex;
+          align-items: center;
+          float: right;
+     
+      .subscribe_btn {
+            display: flex;
+            // width: 90%;
+            width: 100%;
+            height: 42px;
+            background: $primary-color;
+            justify-content: center;
+            align-items: center;
+            margin-top: 0px;
+            padding-block: 8px;
+            transition: background-color 0.4s ease;
+            &:hover {
+                background-color:#cfb400 !important;
+            }
+        // @include breakpoint (below-big) {width: 60%; }
+        // @include breakpoint (mac) {width: 75%; }
+        @include breakpoint (desktop-small) {padding-block: 5px; 
+          // width: 100%;
+        }
+        @include breakpoint(tablet-portrait) {
+          padding-block: 5px;
+          margin: 0px;
+        }
+        @include breakpoint(mobile-common-land) {
+          padding-block: 2px;
+          margin: 0px;
+        }
+        .subscribebtn_txt {
+          h4 {
+            font-family: "RobotoBold" !important;
+            font-weight: 500;
+            color: #212121;
+            font-size: 17px;
+            @include breakpoint (desktop-small) {font-size: 17px;}
+            @include breakpoint(tablet-portrait) {
+              font-size: 14px;
+            }
+          }
+          p { color: #252323;
+            font-size: 13px;
+            @include breakpoint (mac) {font-size: 12px;}
+            @include breakpoint(tablet-portrait) {
+              font-size: 10px;
+            }
+          }
+        }
+        .rightarrow {
+          width: 28px;
+          height: 28px;
+          position: relative;
+          left: 18px;
+          // top: 5px;
+          @include breakpoint (mac) {left: 15px; width: 25px; height: 25px;}
+          @include breakpoint (desktop-small) {left: 9px;}
+          @include breakpoint(tablet-portrait) {
+            display: none;
+          }
+        }
+      }
+    }
+    .coupon_and_cardsection{
+      display: flex;
+      justify-content: space-evenly;
+      p { color: #999999; 
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        span{padding-inline: 8px; font-size: 13px;
+            @include breakpoint (desktop-small) {
+            padding-inline: 8px;font-size: 14px }
+            @include breakpoint (tablet-portrait){font-size: 13px;}
+        }
+        button {
+          // background-color: #3a1138;
+          background-color: transparent;
+          margin-top: 5px !important;
+          border-radius: 4px !important;
+          font-size: 14px;
+          padding: 2px 16px;
+          color: $white-color;
+          @include breakpoint (desktop-small) {
+            font-size: 15px;
+            padding: 2px 12px;
+          }
+          @include breakpoint (tablet-portrait){font-size: 14px;}
+        }
+      }
+      .seperator{
+        border-left:1px solid $plans-bottom-divider;
+      }
+    }
+  }
+}

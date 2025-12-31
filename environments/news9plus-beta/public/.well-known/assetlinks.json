@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.news9plus.app.ott",
+      "sha256_cert_fingerprints":
+        ["9F:A2:E4:9F:CE:25:06:53:9B:9C:8F:7F:2E:91:4A:8C:F2:3A:D5:01:78:64:82:56:66:5C:D0:64:D5:91:01:59",
+		"E9:91:3C:DD:7E:B2:EC:E0:E7:CF:80:63:1C:EF:B0:0F:C1:0E:70:28:1A:F9:B2:F6:9A:25:3D:A1:F3:97:77:C5"]
+    }
+  }
+]

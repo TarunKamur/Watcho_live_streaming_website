@@ -1,0 +1,552 @@
+@import "variables.scss";
+.activate_voucher {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+  position: fixed;
+  height: 100%;
+  overflow: auto;
+  background: $signin-pg-image; 
+  background-size: cover;   
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  .desktop_only {
+    display: block;
+    @include breakpoint(mobile) {
+      display: none;
+    }
+  }
+
+  @include breakpoint(tablet) {
+    height: 100%;
+    overflow: auto;
+    position: relative;
+    text-align: center;
+  }
+  @include breakpoint(mobile) {
+    background: $body-color;
+  }
+
+  .backnav { width: 33px; position: absolute; top: 22px; left: 20px; 
+    @include breakpoint (tablet-portrait) { width: 27px;
+        // visibility: hidden; 
+    }
+  }
+  .help_link{ color: $white-color; font-size: 15px; transition: background-color 0.8s ease; position: absolute; top: 22px; right: 55px; background: #FFFFFF33 0% 0% no-repeat padding-box;border-radius: 5px; padding: 7px 15px; 
+    &:hover {background-color: $primary-color; color: $black-color;  }
+      @include breakpoint(tablet){ display: block; right: 25px; font-size: 12px; background: none;}
+  }
+  .logo{
+    max-width: 180px;
+      max-height: 80px;
+      margin: 0 auto;
+    .tablet_logo {
+      // position: fixed;
+      // width: 125px;
+      max-width: 180px;
+      max-height: 80px;
+      margin: 0px 0px 25px;
+      // display: block;
+      @include breakpoint(mac) {
+        margin: 0px 30px 30px;
+      }
+      @include breakpoint(laptop) {
+        max-width: 125px;
+        max-height: 66px;
+        margin: 30px;
+      }
+      @include breakpoint(tablet) {
+        // display: none;
+        position: relative;
+        max-width: 130px;
+        max-height: 60px;
+        margin: 30px 0px 20px;
+      }
+      @include breakpoint(mobile) {
+        max-width: 120px;
+        max-height: 55px;
+        margin: 20px;
+      }
+    }
+ }
+  .activate_inner {
+    padding: 50px 50px 70px;
+    display: block;
+    overflow: hidden;
+    width: 580px;
+    margin: 120px auto 30px auto;
+    background: $signin-bg;
+    text-align: center;
+    @include breakpoint(laptop) {
+      margin-top: 60px;
+    }
+    @include breakpoint(tablet) {
+      width: 100%;
+      max-width: 450px;
+      margin-top: 0px;
+      padding: 30px;
+    }
+    @include breakpoint(mobile) {
+      background: none;
+      padding: 0px 20px 20px;
+      margin: 47px auto 0 auto;
+    }
+    h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      font-weight: normal;
+      color: #fff;
+      @include breakpoint(mac) {
+        font-size: 26px;
+      }
+      @include breakpoint(laptop) {
+        font-size: 24px;
+      }
+      @include breakpoint(tablet) {
+        font-size: 22px;
+      }
+      @include breakpoint(mobile) {
+        font-size: 20px;
+      }
+    }
+    .msg1 {
+      font-size: 14px;
+      color: #888;
+      margin-bottom: 40px;
+    }
+    .msg2 {
+      font-size: 15px;
+      color: #888;
+      margin-bottom: 20px;
+    }
+    .form_rows {
+      position: relative;
+      height: 88px;
+      width: 90%;
+      margin: 0 auto 15px;
+      @include breakpoint(mobile) {
+        width: 100%;
+      }
+      label {
+        position: relative;
+        border-radius: 4px;
+        margin-bottom: 38px;
+        height: 50px;
+        width: 100%;
+        .title {
+          color: #888;
+          font-size: 12px;
+          position: absolute;
+          top: -20px;
+          left: 10px;
+          background: $signin-bg;
+          padding: 0 5px;
+          z-index: 9;
+          @include breakpoint(mobile) {
+            background: $body-color;
+          }
+        }
+        input {
+          background: none;
+          color: #888;
+          padding: 0px 16px;
+          width: 100%;
+          border-radius: 0.25rem;
+          font-size: 15px !important;
+          height: 48px;
+          line-height: 48px;
+          display: inline-block;
+          border: solid 1px #52525c;
+          outline: none;
+          @include breakpoint(mac) {
+            font-size: 14px;
+          }
+        }
+      }
+      .text_danger1 {
+        position: absolute;
+        color: $danger;
+        left: 0;
+        font-size: 14px;
+        margin: 0 auto;
+      }
+    }
+    .btn {
+      background-color: $primary-color;
+      height: 44px;
+      line-height: 44px;
+      padding: 0;
+      font-size: 18px !important;
+      width: 200px;
+      margin-bottom: 20px;
+      margin-top: 15px;
+      color: #fff;
+      border-radius: 2px;
+      @include breakpoint(mac) {
+        font-size: 16px;
+      }
+      @include breakpoint(laptop) {
+        margin-top: 50px;
+        font-size: 14px;
+      }
+      @include breakpoint(tablet) {
+        margin-top: 50px;
+        width: 250px;
+      }
+      @include breakpoint(mobile) {
+        width: 100%;
+      }
+    }
+    .signin_btn {
+      display: block;
+      margin: 0 auto;
+      margin-bottom: 30px;
+      margin-top: 10px;
+      width: 200px;
+      background-color: $primary-color;
+      height: 44px;
+      line-height: 44px;
+      padding: 0;
+      font-size: 18px !important;
+      color: #fff;
+      border-radius: 2px;
+      @include breakpoint(mac) {
+        font-size: 16px;
+      }
+      @include breakpoint(laptop) {
+        font-size: 14px;
+      }
+      @include breakpoint(mobile) {
+        width: 100%;
+      }
+    }
+    .msg {
+      font-size: 12px;
+      color: #888;
+      .link {
+        color: rgba(255, 255, 255, 0.75);
+        text-decoration: underline;
+        &:hover {
+          color: #fff;
+          opacity: 1;
+        }
+      }
+    }
+  }
+  .voucher_status_data {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    h2 {
+      font-size: 24px;
+      color: #fff;
+      font-weight: 700;
+      @include breakpoint(mac) {
+        font-size: 22px;
+        margin-bottom: 35px;
+      }
+      @include breakpoint(laptop) {
+        font-size: 20px;
+        margin-bottom: 30px;
+      }
+      @include breakpoint(desktop-small) {
+        font-size: 18px;
+        margin-bottom: 25px;
+      }
+      @include breakpoint(mobile-small) {
+        font-size: 16px;
+      }
+    }
+    h3 {
+      font-size: 20px;
+      color: #fff;
+      font-weight: bold;
+      margin-bottom: 10px;
+      @include breakpoint(mobile) {
+        margin: 20px;
+        font-size: 17px;
+      }
+    }
+    p {
+      font-size: 18px;
+      line-height: 22px;
+      color: #ccc;
+      margin-bottom: 25px;
+      @include breakpoint(mobile) {
+        font-size: 16px;
+      }
+    }
+    a {
+      width: 250px;
+      margin-top: 10px;
+      font-size: 18px;
+      height: 50px;
+      line-height: 46px;
+      background: #329735;
+      text-align: center;
+      font-size: 20px;
+      color: #fff;
+      display: inline-block;
+      border-radius: 3px;
+      transition: all 0.2s ease-in;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      @include breakpoint(mac) {
+        height: 45px;
+        line-height: 42px;
+        font-size: 18px;
+      }
+      @include breakpoint(laptop) {
+        height: 40px;
+        font-size: 17px;
+        line-height: 38px;
+      }
+      @include breakpoint(desktop-small) {
+        width: 160px;
+        font-size: 16px;
+        font-weight: normal;
+      }
+      &:hover,
+      &:focus {
+        text-decoration: none;
+        background: #238026;
+      }
+
+      img {
+        margin-left: 8px;
+        width: 8px;
+      }
+    }
+  }
+}
+.redeem_voucher {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0px 16px;
+  width: 40%;
+  margin: 0px auto;
+  text-align: center;
+  .redeem_voucher_inner {
+    height: 350px;
+    background: #373c42;
+    border-radius: 16px;
+    width: 100%;
+    @include breakpoint(mobile) {
+      height: 300px;
+    }
+  }
+  .form {
+    // padding: 20px;
+    // background-color: red;
+    background: $popup-bg-gradient;
+    border-radius: 16px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    // height: 100%;
+    justify-content: center;
+    @include breakpoint(mobile) {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      justify-content: space-between;
+      padding: 10px 0px;
+    }
+  }
+  .redeem_voucher_title_text {
+    text-align: center;
+    letter-spacing: 0px;
+    color: #ffffff;
+    text-shadow: 0px 2px 4px #00000026;
+    // padding-top:30px;
+    font-size: 18px;
+    @include breakpoint (mobile) {font-size: 16px; position: relative;
+      bottom: 10px; }
+  }
+  .form_control_btn {
+    width: 100%;
+    // max-width: 260px;
+    height: 50px;
+    /* UI Properties */
+    border: 1px solid #373c42;
+    border-radius: 4px;
+    // opacity: 1;
+    padding: 13px 16px;
+    margin-top: 30px;
+    margin-bottom: 7px;
+    text-align: left;
+    font-size: 15px;
+    font-family: $font-family-primary;
+    letter-spacing: 0px;
+    // text-shadow: 0px 2px 4px #00000026;
+    background: #ccc;
+    // color: white;
+    color: #323232 !important;
+    @include breakpoint(mobile) {
+      margin-top: 12px;
+    }
+    &:focus {
+      outline: none;
+      box-shadow: none;
+      border: 1px solid #373c42;
+    }
+    ::placeholder {color: #323232 !important;}
+  }
+  .form_rows {
+    padding: 0px 30px;
+    text-align: center;
+    @include breakpoint(mobile-common) {
+      padding: 0px 14px;
+    }
+  }
+  .text_danger1 {
+    min-height: 12px;
+    font-size: 9px;
+    letter-spacing: 0px;
+    color: #f12424;
+    text-shadow: 0px 2px 4px #00000026;
+    margin: 0px 30px;
+    font-size: 13px;
+  }
+
+  // .background_circle_left {
+  //   position: absolute;
+  //   width: 25px;
+  //   height: 25px;
+  //   border-radius: 50%;
+  //   background-color: #141414;
+  //   z-index: 0;
+  //   top: 50%;
+  //   left: 5px;
+  //   transform: translateY(-50%);
+  // }
+
+  // .background_circle_right {
+  //   position: absolute;
+  //   width: 25px;
+  //   height: 25px;
+  //   border-radius: 50%;
+  //   background-color: #141414;
+  //   z-index: 0;
+  //   top: 50%;
+  //   right: 5px;
+  //   transform: translateY(-50%);
+  // }
+  .center_break_line {
+    // position: relative;
+    width: 90%;
+    // top: 56%;
+    border-top: 0.5px dashed #8793a6;
+    margin: auto;
+    display: none;
+    @include breakpoint(mobile) {
+      display: none;
+    }
+  }
+  .btn_block {
+    width: 50%;
+    margin: 0px auto;
+    padding: 0px 30px;
+    @include breakpoint(mobile) {
+      width: 100%;
+    }
+    @include breakpoint(mobile-common) {
+      padding: 0px 14px;
+    }
+  }
+  .btn {
+    background-color: $primary-color;
+    height: 44px;
+    line-height: 44px;
+    padding: 0;
+    font-size: 14px !important;
+    width: 100%;
+    margin-bottom: 20px;
+    margin-top: 15px;
+    color: #fff;
+    border-radius: 2px;
+    font-weight: 600;
+    color: $primary-button-text-color;
+    transition: background-color 0.4s ease;
+    &:hover {background-color:#cfb400 !important;}
+    @include breakpoint(mac) {
+      font-size: 16px !important;
+    }
+    @include breakpoint(laptop) {
+      margin-top: 40px;
+      font-size: 14px;
+    }
+    @include breakpoint(tablet) {
+      margin-top: 30px;
+      width: 100%;
+    }
+    @include breakpoint(mobile) {
+      margin-top: 10px;
+      width: 100%;
+    }
+  }
+
+  @include breakpoint(tablet-portrait) {
+    width: 80%;
+  }
+  @include breakpoint(mobile) {
+    width: 100%;
+  }
+}
+.mobileBack {
+  top: 0;
+  font-size: 16px;
+  color: $text-color;
+  z-index: 11;
+  background: $normalMobile-header-bg;
+  width: 100%;
+  padding: 16px 20px 16px 0;
+  position: fixed;
+  display: none;
+  border-bottom: 1px solid $mobileBack-border;
+  @include breakpoint(mobile) {
+    display: flex;
+  }
+  img {
+    display: inline-block;
+    width: 20px;
+    margin-left: 15px;
+    margin-right: 10px;
+  }
+}
+.success_alert_block {
+  position: relative;
+  top: 35px;
+  display: flex;
+  align-items: center;
+  padding: 10px 10px 8px 12px;
+  // width: 80%;
+  left: 50%;
+  background: #373c42 0% 0% no-repeat padding-box;
+  border-radius: 9px;
+  transform: translate(-50%, -50%);
+}
+.news_nine_plus_logo_block {
+  flex-shrink: 1;
+  display: flex;
+}
+.news_nine_plus_rounded_logo {
+  width: 32px;
+  // height: 32px;
+  // border-radius: 100%;
+}
+.success_alert_text {
+  margin-left: 8px;
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: 0px;
+  color: #ffffff;
+  text-shadow: 0px 2px 4px #00000026;
+}

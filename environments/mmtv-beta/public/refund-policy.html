@@ -1,0 +1,73 @@
+<html>
+
+<head>
+    <title>Refund Policy</title>
+    <meta charset="utf-8">
+    <meta content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0' name='viewport' />
+    <link rel="icon" type="image/x-icon" href="https://d2ivesio5kogrp.cloudfront.net/static/timesplay/images/timesplay-favicon.png" />
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+     body{ font-family: 'Poppins', sans-serif;}
+    body.default_theme {background: #141414;}
+    body.white { background:white;}
+    body.white .refund-policy.template { color: black;}
+
+    /* width */
+    ::-webkit-scrollbar {
+    width: 6px;
+    }
+    /* Track */
+    ::-webkit-scrollbar-track {
+    background: #1a1a1a;
+    border-radius: 6px;
+    }
+    /* Handle */
+    ::-webkit-scrollbar-thumb {
+    background: #444;
+    border-radius: 6px;
+    }
+    /* Handle on hover */
+    ::-webkit-scrollbar-thumb:hover {
+    background: #555;
+    }
+     .template-fluid{  height: 99%;  overflow: auto; }
+     .refund-policy.template{ font-size:16px; color:#fff;  padding-right: 20px;}
+     .refund-policy.template .title{font-size: 26px; font-weight: 400;  margin-bottom: 10px; line-height: 1.2;}
+     @media screen and (max-width : 1024px){
+      .refund-policy.template{padding: 20px;}
+      .refund-policy.template .title{font-size: 20px;}
+     }
+     .template-fluid .refund-policy.template{padding: 0 20px 0 0 ;}
+     .refund-policy{padding: 0;}
+     .refund-policy .temp_inner h1{color:#fff; padding:0; margin:0;}
+     .refund-policy .temp_inner p{font-size:14px; color:#858585; margin-bottom:15px; word-break: break-word;}
+     .refund-policy .temp_inner .list_item{ margin:25px 0 6px; display: block;}
+     .refund-policy a{ color:#0056b3; cursor: pointer;font-size: 14px;}
+    </style>
+</head>
+
+<body id="refund" class="default_theme">
+    <div class="refund-policy template">
+      <h1 class="title">Refund Policy</h1>
+          <div class="temp_inner">
+            <p>Subscription fees for Times Play plans are not subject to refunds and cannot be combined. In the event that you opt for multiple subscriptions, please note that they will be active concurrently during any period of overlap.</p>
+          </div>
+     </div>
+
+     <script>
+        var params = {};
+            themes = ['white']
+            for (const [key, value] of (new URLSearchParams(location.search))) {
+                params[`${key}`] = `${value}`
+                
+            }
+            if(!!params.theme && themes.includes(params.theme)){
+              document.getElementById("refund").classList.add(params.theme);
+            }
+      </script>
+</body>
+
+</html>

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:fb="https://www.facebook.com/2008/fbml" lang="en"
+	prefix="og:http://ogp.me/ns#" itemscope="" itemtype="http://schema.org/WebPage">
+
+<head>
+	<title>FAQ</title>
+	<meta charset="utf-8">
+	<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport" />
+	<link rel="icon" type="image/x-icon" href="favicon.ico" />
+
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600&display=swap"
+		rel="stylesheet">
+
+	<style>
+		* {
+			margin: 30;
+			padding: 0;
+		}
+
+		body {
+			background: #222;
+			font-family: "Poppins", sans-serif;
+		}
+		.temp_lang{display: none;}
+
+		.template-fluid {
+			height: 99%;
+			overflow: auto;
+		}
+
+		::-webkit-scrollbar {
+			width: 6px;
+		}
+
+		/* Track */
+		::-webkit-scrollbar-track {
+			background: #1a1a1a;
+			border-radius: 6px;
+		}
+
+		/* Handle */
+		::-webkit-scrollbar-thumb {
+			background: #444;
+			border-radius: 6px;
+		}
+
+		/* Handle on hover */
+		::-webkit-scrollbar-thumb:hover {
+			background: #555;
+		}
+
+		.template-fluid .faq_container {
+			min-height: 500px;
+		}
+
+		.faq_container .header h1 {
+			font-size: 22px;
+		}
+
+		@media screen and (max-width: 1200px) {
+			.template-fluid .faq_container {
+				width: 100%;
+			}
+
+			.template-fluid .faq_container {
+				min-height: 300px;
+			}
+		}
+
+		/* @media screen and (max-width: 768px){
+				.template-fluid .faq_container ul .tabList{padding: 12px 15px;margin-bottom: 15px;}
+				.template-fluid .faq_container ul li button{font-size: 14px;}
+				.template-fluid .faq_container ul .tabList:after{top: 20px;}
+				.template-fluid .faq_container .accordian-head .accordionTitle{font-size: 14px;padding: 12px 15px;}
+				.template-fluid .faq_container .accordian-head .accordionContent{font-size: 12px;padding: 12px 15px 6px;}
+				.template-fluid .faq_container .accordian-head .accordionTitle::after{top: 15px;}
+				.template-fluid .faq_container .accordian-head.is-open .accordionTitle::after{top: 19px;}
+				.template-fluid .faq_container .accordian-head{margin-bottom: 15px;}
+			} */
+
+		/* mobile html css */
+		.faq_container {
+			max-width: 1200px;
+			width: 100%;
+			margin: 0px auto;
+		}
+
+		.faq_container .tabcontent h1 {
+			color: #f5f5f5;
+			font-size: 24px;
+		}
+
+		.faq_container .header {
+			position: relative;
+			margin-bottom: 25px;
+		}
+
+		.faq_container .header h1 {
+			color: #f5f5f5;
+			font-weight: 500;
+			padding-right: 5px
+		}
+
+		.faq_container ul {
+			padding: 0;
+			margin: 0;
+		}
+
+		.faq_container ul .tabList {
+			padding: 15px 20px;
+			background: #2d2d2d;
+			border-radius: 4px;
+			margin-bottom: 20px;
+			list-style: none;
+			position: relative;
+			transition: all 0.3s;
+			cursor: pointer;
+		}
+
+		.faq_container .header .back {
+			position: absolute;
+			top: 0;
+			cursor: pointer;
+		}
+
+		/* .faq_container ul li:hover{ background:#333;} */
+		.faq_container ul li button {
+			background: #2d2d2d;
+			border: none;
+			color: #fff;
+			font-size: 16px;
+			text-align: left;
+		}
+
+		.faq_container ul .tabList:after {
+			border: solid #ccc;
+			border-width: 0 2px 2px 0;
+			display: inline-block;
+			padding: 4px;
+			transform: rotate(-45deg);
+			-webkit-transform: rotate(-45deg);
+			content: "";
+			position: absolute;
+			right: 25px;
+			top: 22px;
+		}
+
+		.faq_container .accordian-head {
+			margin-bottom: 20px;
+			position: relative;
+			list-style: none;
+		}
+
+		.faq_container .accordian-head .accordionTitle::after {
+			border: solid #ccc;
+			border-width: 0 2px 2px 0;
+			display: inline-block;
+			padding: 4px;
+			transform: rotate(45deg);
+			-webkit-transform: rotate(45deg);
+			content: "";
+			position: absolute;
+			right: 25px;
+			top: 20px;
+			transition: .2s ease-in-out;
+		}
+
+		.faq_container .accordian-head.is-open .accordionTitle::after {
+			transform: rotate(-135deg);
+			-webkit-transform: rotate(-135deg);
+			transition: .2s ease-in-out;
+			top: 24px;
+		}
+
+		.faq_container .accordian-head .accordionTitle {
+			color: #fff;
+			font-size: 14px;
+			text-decoration: none;
+			display: block;
+			padding-right: 50px;
+			background: none;
+			border: none;
+			text-decoration: none;
+			cursor: pointer;
+			padding: 15px 15px;
+			background: #2d2d2d;
+		}
+
+		.faq_container .accordian-head .accordionContent {
+			background: #201e1e;
+			color: #fff;
+			padding: 16px 20px 8px;
+			font-size: 14px;
+			display: none;
+			opacity: 0.85;
+		}
+
+		.faq_container .accordian-head .accordionContent p {
+			margin-bottom: 8px;
+			color: #858585;
+		}
+
+		.faq_container .accordian-head.is-open .accordionContent {
+			display: block;
+		}
+
+		.faq_container .accordian-head .accordionContent ul,
+		.faq_container .accordian-head .accordionContent ol {
+			padding-left: 40px;
+			margin-bottom: 8px;
+		}
+
+		.faq_container .accordian-head .accordionContent ol li {
+			list-style: decimal;
+		}
+
+		.faq_container .accordian-head .accordionContent ul li {
+			list-style: disc;
+		}
+
+		.faq_container .accordian-head .accordionContent .bullet {
+			list-style: disc;
+		}
+
+		.faq_container .accordian-head .accordionContent .link {
+			text-decoration: none;
+			color: #04a5e8;
+		}
+
+		.tabcontent {
+			color: #000;
+			padding: 0px 0px;
+		}
+
+		#defaultOpen {
+			display: block;
+		}
+
+		/* .accordionTitle {cursor: pointer;-moz-user-select: none;-webkit-user-select: none;-ms-user-select: none;user-select: none} */
+		@media screen and (max-width: 1366px) {
+
+			.faq_container .tabcontent h1,
+			.faq_container .header h1 {
+				color: #f5f5f5;
+				font-size: 20px;
+			}
+		}
+
+		@media screen and (max-width: 768px) {
+			.faq_container {
+				width: 100%;
+			}
+
+			.faq_container .header h1,
+			.faq_container .tabcontent h1 {
+				font-size: 20px;
+			}
+
+			.faq_container .header .back {
+				top: 2px
+			}
+
+			.faq_container ul .tabList {
+				padding: 10px 30px 10px 15px;
+				margin-bottom: 15px;
+			}
+
+			.faq_container ul li button {
+				font-size: 14px;
+			}
+
+			.faq_container ul .tabList:after {
+				top: 17px;
+			}
+
+			.faq_container ul .tabList:after {
+				right: 15px;
+			}
+
+			.faq_container .accordian-head .accordionTitle {
+				font-size: 14px;
+				padding: 10px 30px 10px 15px
+			}
+
+			.faq_container .accordian-head .accordionContent {
+				font-size: 12px;
+				padding: 12px 15px 6px;
+			}
+
+			.faq_container .accordian-head .accordionTitle::after {
+				top: 13px;
+				right: 15px;
+			}
+
+			.faq_container .accordian-head.is-open .accordionTitle::after {
+				top: 18px;
+			}
+
+			.faq_container .accordian-head {
+				margin-bottom: 15px;
+			}
+
+			.faq_container .accordian-head .accordionContent ul,
+			.faq_container .accordian-head .accordionContent ol {
+				padding-left: 30px;
+			}
+		}
+
+		@media screen and (max-width : 480px) {
+			.faq_container .tabcontent {
+				padding: 0px 15px;
+			}
+
+			.faq_container .header {
+				margin-bottom: 20px;
+			}
+
+			.faq_container .header h1 {
+				font-size: 18px;
+			}
+
+			.faq_container .header .back {
+				top: 3px;
+				height: 20px;
+			}
+
+			.faq_container .accordian-head .accordionContent ul,
+			.faq_container .accordian-head .accordionContent ol {
+				padding-left: 20px;
+			}
+		}
+	</style>
+	<script src="multiLingual.js"></script>
+	<script>
+		function handleAccordion(id) {
+			if (document.getElementById(id).classList.contains('is-open')) {
+				document.getElementById(id).classList.remove('is-open');
+			}
+			else {
+				document.getElementById(id).classList.add('is-open')
+			}
+		}
+	</script>
+</head>
+
+<body>
+
+	<div class="faq_container template">
+
+		<div id="0" class="tabcontent">
+
+			<div class="header">
+				<h1 class="title"><span style="border-bottom: 3px solid green;">User</span> FAQ</h1>
+
+			</div>
+			<ul>
+				<li onclick="handleAccordion('00')" id='00' class="accordian-head">
+					<a class="accordionTitle">Pourquoi je n’arrive pas à m’inscrire/ me connecter</a>
+					<div class="accordionContent">
+						<p>Premièrement essayez de fermer votre navigateur et de le redémarrer. Si cela ne marche pas,
+							vérifiez dans votre navigateur que les cookies sont bien activés. Vous ne pouvez vous
+							connecter qu’à un ordinateur à la fois. Si quelqu’un d’autre utilise votre adresse mail pour
+							se connecter à partir d’un autre ordinateur, vous ne pourrez pas vous connecter. Bien
+							respecter les majuscules / minuscules de votre adresse mail lorsque vous vous connectez. Si
+							vous n’arrivez toujours pas à vous connecter, essayez avec un autre navigateur comme Firefox
+							ou Chrome.</p>
+					</div>
+				</li>
+				<li onclick="handleAccordion('01')" id='01' class="accordian-head">
+					<a class="accordionTitle">Comment s’inscrire à Wassa :</a>
+					<div class="accordionContent">
+						<p>Pour s’inscrire, cliquez sur le bouton vert « s’inscrire » haut, à droite du site Wassa et
+							remplissez les champs dans la fenêtre qui s’ouvre.</p>
+
+					</div>
+				</li>
+				<li onclick="handleAccordion('02')" id='02' class="accordian-head">
+					<a class="accordionTitle">Comment s’abonner aux offres de Wassa :</a>
+					<div class="accordionContent">
+						<p>Pour s’abonner, cliquez sur le bout vert « nos offres » en haut du site Wassa, sélectionnez
+							l’offre qui vous convient, cliquez sur le bouton « payer » et suivez les instructions qui
+							s’affichent.</p>
+					</div>
+				</li>
+				<li onclick="handleAccordion('03')" id='03' class="accordian-head">
+					<a class="accordionTitle">Comment je sélectionne la chaine / le programme que je souhaite regarder
+						?</a>
+					<div class="accordionContent">
+						<p>Vous avez juste à cliquer sur la chaine ou le programme que vous souhaitez regarderet
+							celui-ci démarrera automatiquement.</p>
+					</div>
+				</li>
+			</ul>
+		</div>
+	</div>
+
+</body>
+
+</html>

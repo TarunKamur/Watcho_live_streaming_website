@@ -1,0 +1,204 @@
+@import 'variables.scss';
+.activate_device{ 
+  width:100%; min-height:100vh; margin:0 auto; position: fixed; height:100%; overflow: auto; 
+  //  background:$body-color;
+  background: $signin-pg-image; 
+  background-size: cover;   
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  @include breakpoint(tablet) { height:100%; overflow: auto;  position: relative;text-align: center;}
+  // @include breakpoint(mobile) { background: $body-color; }
+  .backnav { width: 33px; position: absolute; top: 22px; left: 20px; 
+    @include breakpoint (mobile) { width: 27px; top: 15px;
+      left: 10px;
+        // visibility: hidden; 
+    }
+}
+  .tablet_logo{  /* position: fixed; */ cursor: pointer; max-width: 120px; max-height: 90px; margin: 0px 0px 30px 0px;
+    // @include breakpoint(laptop){ max-width: 90px; max-height: 66px; }
+    @include breakpoint(tablet){  position: relative;  max-width: 130px;  max-height: 60px;
+        margin: 0px 0px 20px 0px; }
+    @include breakpoint(mobile){ max-width: 120px;  max-height: 55px;
+        margin: 0px 0px 20px 0px; }
+}
+    .activate_inner{ padding:50px; display: block; overflow: hidden; width:580px; border-radius: 16px;
+        // margin:120px auto 30px auto; 
+        // background: $signin-bg;
+        background:$popup-bg-gradient !important;
+         text-align: center;
+         position: fixed;
+         top: 50%;
+         left: 50%;
+         transform: translate(-50%, -50%);
+        // @include breakpoint(laptop) { margin-top:60px;}
+        @include breakpoint(tablet) { width:100%; max-width:450px;
+          //  margin-top:0px;
+            padding:30px;}
+        @include breakpoint(mobile) { background: none !important; padding:0px 20px 20px; margin:47px auto 0 auto; transform: none;
+          position: static;}
+        h2{ font-size:28px; margin-bottom:10px; font-weight: normal; color: $text-color;
+            @include breakpoint(mac) { font-size:26px; }
+            @include breakpoint(laptop) { font-size:24px;}
+            @include breakpoint(tablet) { font-size:22px;}
+            @include breakpoint(mobile) { font-size:20px; }
+        }
+        form {
+            input {
+              width: 42px !important;
+              height: 42px !important;
+              color: #323232 !important;
+              padding: 14.5px 14px;
+              background-color: #CCCCCC !important;
+              border-radius: 4px;
+              border: 1px solid #FFFFFF14;
+              margin: 0px 4px !important;
+             @include breakpoint(mobile) {  margin: 0px 2px !important; }
+             
+            }
+            // label {
+            //   color: #323232 !important;
+            //   font-size: 14px;
+            //   position: absolute;
+            //   user-select: none;
+            // }
+        }
+        .msg1{ font-size:14px ; color:$grey-text-color; margin-bottom: 30px;}
+        .msg2{ font-size:15px ; color:$grey-text-color; margin-bottom: 20px; }
+        .form_rows{ position: relative; margin-bottom: 15px;height: 88px;
+            label{  position: relative; border-radius: 4px; margin-bottom:38px; height:50px; width:100%;
+                .title{ color:$grey-text-color; font-size:12px; position: absolute; top:-20px; left:10px;  background:$signin-bg; padding:0 5px; z-index: 9;
+                    @include breakpoint(mobile) { background:$body-color;}
+                    }
+                input{ background: none; color:$grey-text-color;  padding:0px 16px; width:100%;border-radius: 0.25rem; border-radius: $border-radius;
+                            font-size:15px !important; height:48px; line-height: 48px; display: inline-block;border:solid 1px $signin-btn-border;outline: none;
+                    @include breakpoint(mac) {font-size:14px;}
+                }
+                .text_danger{ position: absolute; color:$danger; bottom:-35px; left:0; font-size:12px;}
+            }
+        }
+        .btn{ background-color: $primary-color; height:44px; line-height: 44px; padding:0; font-size:18px !important;
+            width:270px; margin-bottom:10px; margin-top:25px; color: $text-color; border-radius: 2px;
+            @include breakpoint(mac) { font-size:16px;}
+            @include breakpoint(laptop) { margin-top:40px; font-size:14px;}
+            @include breakpoint(tablet) { margin-top:30px; width: 250px; }
+            @include breakpoint(mobile) { width: 100%;}
+            &:hover{ background: #cfb400 !important; }
+        }
+        .signin_btn{ margin-bottom: 30px; margin-top:10px;width: 200px; 
+            background-color: $primary-color; height:44px; line-height: 44px; padding:0; font-size:18px !important;
+           color: $text-color;border-radius: 2px;
+           @include breakpoint(mac) { font-size:16px;}
+           @include breakpoint(laptop) { font-size:14px;}
+           @include breakpoint(mobile) { width: 100%;}
+           &:hover{ background: #cfb400 !important; }
+        }
+        .msg{ font-size:12px; color:$grey-text-color;
+            .link{ color:$text-color; text-decoration:underline; display: none;
+              &:hover{ color:$text-color; opacity: 1;}
+            }
+        }
+    } 
+    .stream__pin__validate{ display: block;
+      .success_inner{ padding:50px; display: block; overflow: hidden; width:550px; max-width: none !important;
+        margin:120px auto 30px auto; background:  $signin-bg; text-align: center;
+            @include breakpoint(laptop) { margin-top:60px;}
+            @include breakpoint(tablet) { width:500px; margin:120px auto 20px auto; padding:30px;}
+            @include breakpoint(mobile) { width: 100%; background: none; padding:0px 20px 20px; margin:60px auto 0 auto;}
+                  h3{ font-size:26px; text-align: center; padding: 10px 0 20px 0; margin: 0 auto;
+                      @include breakpoint(mac) {font-size:24px;}
+                      @include breakpoint(laptop) {font-size:22px;}
+                      @include breakpoint(tablet) {font-size:20px; max-width: 450px;}
+                      @include breakpoint(mobile) {font-size:18px; max-width: 350px;}                     
+                  }
+                  .bottom_buttons{ text-align: center; display: block; overflow: hidden; margin-top: 40px; margin-bottom: 20px;
+                    @include breakpoint(mobile) { margin-top: 20px;}  
+                      button{ padding:8px 0px; border:none; background: $primary-color; width:160px; text-align: center;
+                      color:$text-color; border-radius: 2px; -moz-border-radius: 2px; -webkit-border-radius: 2px;
+                      &:hover{ background: #cfb400 !important; }
+                  }
+                }
+                  
+              }
+          }
+
+}
+.text_danger1{ color:$danger; left:0; font-size:14px; }
+.pin-input:focus,
+.pin-input:active {
+  outline: none !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.toastMessage {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: $popup-bg-gradient;
+  color: #cfb400;
+  border: 1px solid #cfb400;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  animation: fadeInOut 3s ease forwards;
+  z-index: 9999;
+
+  // Default (Mac & Laptop) – bottom-right
+  @include breakpoint(mac) {
+    right: 20px;
+    left: auto;
+    transform: none;
+    font-size: 14px;
+  }
+
+  @include breakpoint(laptop) {
+    right: 15px;
+    left: auto;
+    transform: none;
+    font-size: 13px;
+  }
+
+  // Tablet – center bottom
+  @include breakpoint(tablet) {
+    bottom: 15px;
+    left: 20%;
+    right:20%;
+    transform: translateX(-50%);
+    font-size: 13px;
+    padding: 10px 14px;
+  }
+
+  // Mobile – center bottom
+  @include breakpoint(mobile) {
+    bottom: 15px;
+    transform: translateX(-50%);
+    font-size: 12px;
+    padding: 8px 12px;
+    left: 5%;
+    right: 5%;
+  }
+}
+
+
+
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  10% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  90% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}

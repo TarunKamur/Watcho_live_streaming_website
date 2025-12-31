@@ -1,0 +1,52 @@
+@import "variables.scss";
+ 
+.content_partner_section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+
+  .partner_banner {
+    position: relative;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    margin-top: 65px;
+    @include breakpoint(tablet){ margin-top: 0px; margin-bottom: 8px; }
+  
+    img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+  
+    .backnav_section {
+      width: 100%;
+      position: absolute;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 10px 20px;
+      border-radius: 8px;
+      
+      img {
+        cursor: pointer;
+        width: 40px;
+        height: 40px;
+        position: absolute;
+        left: 50px;
+        @include breakpoint(tablet){ left: 20px; position: absolute; bottom: 60px; }
+      }
+    }
+  
+    h3 {
+      position: absolute;
+      color: white;
+      font-size: 24px;
+      font-weight: bold;
+      text-align: center;
+    }
+  }
+}

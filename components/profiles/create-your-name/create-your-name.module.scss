@@ -1,0 +1,152 @@
+@import "variables.scss";
+.tablet_logo{  position: fixed; cursor: pointer; max-width: 180px; max-height: 80px;  margin: 40px; display: none;
+  @include breakpoint(mac){ margin: 30px;}
+  @include breakpoint(laptop){ max-width: 90px; max-height: 70px;
+      margin: 30px; }
+  @include breakpoint(tablet){  position: relative;  max-width: 130px;  max-height: 60px;
+      margin: 30px 0px 20px; }
+  @include breakpoint(mobile){ max-width: 100px;  max-height: 55px; 
+      margin: 20px;}
+}
+.profile_page {
+  padding: 54px 58px;
+  background: $signin-pg-image;
+  background-size: cover !important;   
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  width:100%; min-height:100vh; margin:0 auto; height:100%; overflow: auto;
+@include breakpoint(tablet){padding: 20px;}
+.backnav { width: 33px; position: absolute; top: 22px; left: 20px; 
+  @include breakpoint (tablet-portrait) { width: 27px;
+      // visibility: hidden; 
+  }
+}
+
+  .create_profile_page {
+    text-align: center;
+    display: block;
+    overflow: hidden;
+    // background: $profile-popup-bg;
+    background:$popup-bg-gradient;
+    padding: 62px;
+    width: 600px;
+    margin: 0 auto;
+    height: fit-content;
+    // min-height: 80vh;
+    // max-height: 550px;
+    box-shadow: 0 0 4px #00000026;
+    border-radius: 16px;
+
+    position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    @include breakpoint(mac) {
+      width: 450px;
+      padding: 40px;
+    }
+    @include breakpoint(tablet){width: 400px; max-width: 100%; padding: 30px;}
+    @include breakpoint(mobile){ padding: 20px 20px 40px;
+        min-height: 70vh; background: none; transform: none; position: static;
+    }
+    .chaupal_logo { width: 110px; cursor: pointer; }
+    h1 {
+      font-size: 28px;
+      font-weight: 400;
+      margin-bottom: 10px;
+      margin-top:15px;
+      @include breakpoint(mac){font-size: 22px;}
+      @include breakpoint(laptop){font-size: 20px;}
+    
+    }
+    .sub_text {
+      font-size: 17px;
+      font-weight: 100;
+      opacity: 0.45;
+      @include breakpoint(mac){font-size: 14px;}
+    }
+    form {
+      margin-top: 30px;
+      text-align: left;
+      input{ color:$grey-text-color; padding: 14.5px 14px; -webkit-text-fill-color: #ffffff !important;}           
+      label{font-size: 14px; position: absolute; user-select: none;}
+      .valid_error {
+        font-size: 12px; color: red;position: absolute;
+      }
+    }
+    .footer_actions {
+      // margin-top: 120px;
+      @include breakpoint(mobile){margin-top: 80px;}
+      .btn {
+        font-size: 16px;
+        padding: 10px 2px;
+        margin-right: 16px;
+        width: 100%;
+        height: 54px;
+        // color: $text-color;
+        color: $primary-button-text-color;
+        border-radius: 2px;
+        background: $primary-color;
+        opacity: 1;
+        transition: background-color 0.4s ease;
+        &:hover {
+            background-color:#cfb400;
+        }
+        @include breakpoint(laptop){padding: 8px 2px; height: 44px;}
+      }
+    }
+    
+    .edit_body {
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    @media (max-width: 991px) {border: none;padding:0px 0}
+    @include breakpoint(mobile){padding: 0;}
+      .profile_icon_left {
+        width: 160px;
+        float: left;
+        position: relative;
+        height: 160px;
+        display: block;
+        background: #7a7a80;
+        border-radius: 6px;
+        overflow: hidden;
+        @media (max-width: 991px) {float: inherit;margin: 20px auto 40px; height:120px; width:120px}
+        @include breakpoint(mobile){    width: 100px;
+        height: 100px; border-radius: 100%;
+        margin-bottom: 0!important;}
+        @include breakpoint(mobile-common){    width: 92px;
+          height: 92px;}
+        .profile_icon {
+          width: 100%;
+          transition: transform 0.3s ease;
+          &:hover {
+            transform: scale(1.1);
+          }
+        }
+        .edit_icon {
+          position: absolute;
+          right: 10px;
+          bottom: 10px;
+          width: 34px;
+          height: 34px;
+          cursor: pointer;
+          z-index: 1;
+          @media (max-width: 991px) {width: 24px;height:24px;bottom:4px;right:4px;}
+          @include breakpoint(mobile-common){    width: 16px;
+            height: 16px;}
+        }
+      }
+      .change_profile{
+        text-decoration: underline; display: flex; margin-block: 10px; align-items: flex-end; font-size: 18px; gap: 10px;cursor: pointer;
+        @include breakpoint (mobile-common) { font-size: 12px; margin-block: 5px; gap: 0px;}
+        img {width: 24px; height: 24px;
+          @include breakpoint (mobile-common) {
+          width: 15px; height: 15px; margin-inline: 10px;}
+        }
+      }
+    }
+  }
+}

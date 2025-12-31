@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "tv.chaupal.android",
+      "sha256_cert_fingerprints": [
+        "1E:FF:60:88:4D:8E:A3:37:6C:1C:05:29:C1:F7:98:CC:5B:89:FA:D5:3C:9F:BC:4B:E9:6D:03:BF:0F:52:BA:55"
+      ]
+    }
+  }
+]

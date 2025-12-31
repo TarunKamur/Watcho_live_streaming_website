@@ -1,0 +1,200 @@
+@import "variables.scss";
+.forgot_password_container{
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: $popup-bg;
+  position: fixed;
+  height: 100%;
+  overflow: auto;
+  background: $signin-pg-image;
+  background-size: cover;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  @include breakpoint(tablet) {
+    position: relative;
+    text-align: center;
+  }
+  @include breakpoint(mobile) {
+    // background: $sigin-mobile-bg;
+  }
+
+  .passwordResetSuccessContainer {
+    .otp_backnav { width: 33px; position: absolute; top: 22px; left: 20px; 
+      @include breakpoint (tablet-portrait) { width: 27px;
+          // visibility: hidden; 
+      }
+    }
+    .logoContainer {
+      text-align: center;
+      margin-bottom: 20px;
+      display: block;
+    .tablet_logo {
+      width: 140px;
+      // position: fixed;
+      cursor: pointer;
+      max-width: 180px;
+      max-height: 80px;
+      z-index: 1;
+      @include breakpoint(laptop) {
+        max-width: 140px;
+        max-height: 66px;
+        //   margin: 30px;
+      }
+      @include breakpoint (tablet-portrait){display: none;}
+      @include breakpoint(tablet) {
+        //   position: relative;
+        max-width: 130px;
+        max-height: 60px;
+        //   margin: 30px 0px 20px;
+      }
+      @include breakpoint(mobile) {
+        max-width: 110px;
+        max-height: 45px;
+        //   margin: 20px;
+      }
+    }
+    }
+    .helpText{ color: $white-color; font-size: 15px; position: absolute; top: 22px; right: 55px; background: #FFFFFF33 0% 0% no-repeat padding-box;border-radius: 5px;  padding: 7px 15px; 
+      &:hover {background-color: $primary-color; color: $black-color; }
+      @include breakpoint (tablet-portrait) {display: none;}
+    //   @include breakpoint(tablet){ display: block; right: 25px; font-size: 12px; background: none; z-index: 999;}
+  }
+    .logo{
+        img{
+            display: none;
+            max-width: 180px;
+            max-height: 80px;
+            z-index: 1;
+            text-align: center;
+            margin: auto;
+            margin-top: 40px;
+            @include breakpoint (tablet-portrait) {display: block;}
+            @include breakpoint(tablet) { max-width: 130px; max-height: 60px; }
+            @include breakpoint(mobile) {  max-width: 110px;  max-height: 45px;}
+        }
+   }
+    .passwordResetSuccessBody {
+      text-align: center;
+      // margin: 40px auto 40px;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgb(65,65,65);
+      background: $popup-bg-gradient;
+      width: 500px;
+      // height: 400px;
+      // min-height: calc(100vh - 150px);
+      // height: 100%;
+      border-radius: 16px;
+      padding: 40px 50px 20px;
+      .passwordResetSuccessBody{ margin-top: 25px; }
+      // @include breakpoint(laptop) {
+      //   width: 350px;
+      //   margin: 40px auto 30px;
+      // }
+      @include breakpoint(laptop) { padding: 25px 50px 20px; }
+      @include breakpoint (tablet-portrait) {padding: 10px 50px 35px;}
+      @include breakpoint(tablet) {
+        // width: 350px;
+        // margin: 0 auto 30px;
+        padding: 20px 50px 40px !important;
+        border: none;
+      }
+      @include breakpoint(mobile) {
+        // background: none;
+        // padding: 100px 20px;
+        width: 100%;
+        max-width: 450px;
+        border: none;
+      }
+      @include breakpoint (mobile-small) { width: 100%;max-width: 350px; margin: auto; padding: 0px 25px 25px !important;}
+      @include breakpoint (mobile-common) {max-width: 320px; padding: 2px 30px 20px !important;}
+      .success_img{
+        width: 55px;
+        @include breakpoint (mobile) {width: 45px;}
+        @include breakpoint (laptop) {width: 50px;}
+        
+      }
+      h4 {
+        font-weight: 500;
+        margin-top: 20px;
+        margin-bottom: 5px;
+        font-size: 20px;
+        padding-inline: 62px;
+        @include breakpoint (mobile-common-land) {padding-inline: 45px; margin-top: 14px; font-size: 15px;}
+        @include breakpoint (laptop) {margin-top: 10px; margin-bottom: 5px;}
+      }
+
+     .subscription_details{
+        display: flex;
+        flex-direction: column;
+        padding-bottom: 20px;
+        font-size: 15px;
+        @include breakpoint (mobile-common-land) {font-size: 14px;}
+        .subscription_about{
+            display: flex;
+            justify-content: space-between;
+           align-items: center;
+             margin: 5px 0px;
+             p{color: #999999;}
+        }
+     }
+     .subscription_receipt{    text-align: start;     border-block: 2px dashed #343434; padding-block: 20px; font-size: 15px;
+        @include breakpoint (mobile-common-land) {font-size: 14px;}
+        p{ color: #CCCCCC; }
+        .subscription_info{
+           display: flex;
+           justify-content: space-between;
+           align-items: center;
+           margin: 10px 0px;
+         p{ color: #999999;}
+         span {color: #CCCCCC;}
+         .payment_type::first-letter { text-transform: uppercase; }
+        }
+     }
+      button {
+        background-color: $primary-color;
+        color: $signin-linkor-bg;
+        width: 100%;
+        height: 50px;
+        padding: 12px 2px;
+        margin: 36px 0px 20px;
+        font-size: 16px;
+        font-weight: bold;
+        transition: background-color 0.4s ease;
+        &:hover{
+             background-color:#cfb400;
+          // color: $signin-linkor-bg;
+        }
+        @include breakpoint (tablet-portrait) {display: none;}
+        @include breakpoint(laptop) { height: 44px;  margin: 20px 0px 10px;}
+        //  @include breakpoint (mobile){position: fixed;
+        //     left: 10px;
+        //     margin-top: 20px;
+        //     margin-inline: auto;
+        // }
+      }
+    }
+    .btn{
+        display: none;
+        height: 44px;
+        background-color: $primary-color;
+        color: $signin-linkor-bg;
+        width: 100%;
+        padding: 12px 2px;
+        font-size: 16px;
+        font-weight: bold;
+        transition: background-color 0.4s ease;
+        &:hover{
+             background-color:#cfb400;
+          // color: $signin-linkor-bg;
+        }
+        @include breakpoint (tablet-portrait) {display: block; position: absolute;
+        bottom: 10px;margin:  auto !important;width: 300px;     left: 50%; transform: translateX(-50%);
+        }
+    }
+  }
+}

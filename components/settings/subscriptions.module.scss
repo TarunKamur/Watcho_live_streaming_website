@@ -1,0 +1,143 @@
+@import "variables.scss";
+
+.subscriptions_list {
+  .details_hd {
+    display: flex;
+    // color: $text-color;
+    font-size: 16px;
+    opacity: 0.8;
+    padding: 20px 25px 30px;
+    justify-content: space-between;
+    @include breakpoint(mobile) {
+      padding: 15px 15px 30px;
+    }
+    @include breakpoint(mobile-common) {
+      font-size: 14px;
+    }
+    .plan_btn {
+      padding: 4px 10px;
+      border-radius: 2px;
+      border: solid 1px $primary-hover-color;
+      background-color: $signin-bg;
+      color: $primary-color;
+    }
+  }
+  .packageInfo {
+    padding: 25px; 
+    @include breakpoint(mobile) {
+      padding: 30px 25px;
+    }
+    .pack_block {
+      border-bottom: solid 1px $profile-menu-bg;
+      margin-bottom: 20px;
+      padding-bottom: 25px;
+      position: relative;
+      // margin-left: 45px;
+      padding-bottom: 25px;
+      @include breakpoint(tablet) {
+        margin-bottom: 10px;
+      }
+      .info {
+        font-size: 14px;
+        color: #888A8A;
+        width: 100%;
+        // opacity: 0.6;
+        @include breakpoint(mobile) {
+          font-size: 12px;
+          // opacity: 0.6;
+          width: calc(100% - 70px);
+        }
+        .planDates_text {
+          padding-right: 10px;
+        }
+      }
+      .no_of_pack {
+        border: solid 1px $profile-icon-bg;
+        background: $profile-icon-bg;
+        width: 30px;
+        height: 30px;
+        line-height: 30px;
+        text-align: center;
+        border-radius: 50%;
+        font-size: 15px;
+        display: inline-block;
+        position: absolute;
+        left: -45px;
+        top: 0;
+        @include breakpoint(tablet) {
+          top: -4px;
+        }
+        // @include breakpoint(mobile) { left: -30px; top: 6px; }
+      }
+      &:last-child {
+        border: none;
+        padding-bottom: 0;
+        padding-bottom: 25px;
+      }
+      .mobile_link {
+        background: none;
+        // color: #f6901e;
+        color: #ff3d3d;
+        float: right;
+        // position: absolute;
+        font-size: 14px;
+        // right: 18px;
+        cursor: pointer;
+        @include breakpoint(mobile) {
+          bottom: 0;
+          right: 0;
+          text-align: left;
+          left: 0;
+          float :none;
+          position: absolute;
+          right: 18px;
+        }
+      }
+    }
+    .pl_name {
+      font-size: 18px;
+      color: #323232;
+      width: 100%;
+      display: block;
+      margin-bottom: 7px;
+      .plan_status {
+        font-size: 12px;
+        color: #323232;
+        opacity: 0.6;
+        font-style: italic;
+      }
+      .active {
+        font-size: 12px;
+        padding: 1px 4px;
+        color: $text-color;
+        border: 1px solid transparent;
+        border-radius: 4px;
+        background-color:#228B22;
+        margin-left: 10px;
+      }
+      @include breakpoint(mac) {
+        font-size: 16px;
+      }
+    }
+  }
+  .trans_history {
+    padding: 15px 20px;
+    display: block;
+    overflow: hidden;
+    // border-top: 1px solid #CCCCCC;
+    .trans_text {
+      float: right;
+      background: $primary-color;
+      font-size: 14px;
+      color:#212121;
+      border-radius: 3px;
+      padding: 7px 12px;
+      cursor: pointer;
+      &:hover {
+            background-color:#cfb400;
+        }
+    }
+  }
+  .packs_list {
+  }
+}

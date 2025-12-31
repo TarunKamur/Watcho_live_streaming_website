@@ -1,0 +1,9 @@
+User-agent: *
+
+User-agent: Googlebot-news
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+Sitemap: https://www.firstshows.com/sitemap-index.xml

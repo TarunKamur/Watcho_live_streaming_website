@@ -1,0 +1,672 @@
+@import "variables.scss";
+
+
+
+.signin_cont_page{ width:100%; min-height:100vh; margin:0 auto; background: $body-color; position: fixed; height:100%; overflow: auto;   
+    background: $signin-pg-image; 
+    background-size: cover;   
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    caret-color: #323232;
+    @include breakpoint(tablet){  position: relative;text-align: center; }   
+    // @include breakpoint(mobile){  background: none; }
+    .tablet_logo{ width: 80px; position: fixed; cursor: pointer; max-width: 180px; max-height: 80px;  margin: 40px; z-index: 3;
+        @include breakpoint(mac){ margin: 30px;}
+        @include breakpoint(laptop){ max-width: 140px; max-height: 70px;
+            margin: 30px; }
+        @include breakpoint(tablet){  position: relative;  max-width: 130px;  max-height: 60px;
+            margin: 30px 0px 20px; }
+        @include breakpoint(mobile){ max-width: 120px;  max-height: 55px; 
+            margin: 20px;}
+    }
+    .signinlogo { text-align: center; } 
+    .signin_logo { width: 110px; cursor: pointer; }
+  //   .signin_options { text-align: center; margin: 10px 0px;
+  //       .btns_group{ border: 1.5px solid#FFFFFF29; border-radius: 3px !important; width: 100%;
+  //           button{
+  //              font-family: "RobotoMedium" !important;
+  //              color: $signin-tabs-text-color;
+  //              background-color: $signin-tabs-bg;
+  //              text-transform: capitalize;
+  //              border-right: none;
+  //              border-radius: 2px !important;
+  //              padding: 8px 20px;
+  //              width: 50%;
+              //  @include breakpoint (mobile){padding: 5px 20px;}
+  //           }
+  //           .signin_tab_active {
+  //              color: $signin-tabs-activetext-color;
+  //              background-color: $primary-color !important;
+  //          }
+  //  }
+       
+  //   }
+  .signin_options { text-align: center; margin: 10px 0px 5px 0px;
+    .btns_group{ border: 1.5px solid#FFFFFF29; border-radius: 3px !important; position: relative; width: 100%;
+        &::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 50%;
+            height: 100%;
+            background-color: $primary-color;
+            border-radius: 2px;
+            transition: transform 0.3s ease-in-out ;
+            z-index: 1;
+          }
+          &:has(.signin_tab_active:last-child)::before {
+             transform: translateX(100%);
+          }
+             button{
+                font-family: "RobotoMedium" !important;
+                color: $signin-tabs-text-color;
+                // background-color: $signin-tabs-bg;
+                background-color: transparent;
+                text-transform: capitalize;
+                border-right: none;
+                position: relative;
+                z-index: 2;
+                border-radius: 2px !important;
+                padding: 8px 20px;
+                width: 50%;
+                transition: color 0.3s ease-in-out;
+                @include breakpoint (mobile){padding: 5px 20px;}
+             }
+             .signin_tab_active {
+                color: $signin-tabs-activetext-color;
+                background-color: $primary-color !important;
+            }
+    }
+   
+}
+
+    .otp_backnav { width: 33px; position: absolute; top: 22px; left: 20px; 
+        @include breakpoint (tablet-portrait) { width: 27px;
+            // visibility: hidden; 
+        }
+    }
+    
+    .signin_skip h4{ color: $white-color; font-size: 15px; position: absolute; top: 22px; right: 15px; display: none; 
+        @include breakpoint(tablet){ display: block; }
+    }
+    .signin_help h4{ color: $white-color; font-size: 15px; position: absolute; top: 22px; right: 55px; 
+        @include breakpoint(tablet){ display: block; }
+    }
+    .signin_help_link{ color: $white-color; font-size: 15px; transition: background-color 0.8s ease; position: absolute; top: 22px; right: 55px; background: #FFFFFF33 0% 0% no-repeat padding-box;border-radius: 5px; padding: 7px 15px; 
+      &:hover {background-color: $primary-color; color: $black-color;  }
+        @include breakpoint(tablet){ display: block; right: 25px; font-size: 12px; background: none;}
+    }
+    .signin_cont{padding: 50px 40px 70px;
+        display: block; height: initial;
+        width: 480px;
+        // margin: 80px auto 30px;
+        // background: $signin-bg;
+        background: rgb(65,65,65);
+        background: $popup-bg-gradient;
+        position: relative;
+        border-radius: 16px;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    //    @include breakpoint(mac){ width:450px;}
+        @include breakpoint(laptop){ width:440px;
+          // margin: 60px auto 30px;
+           padding: 35px 30px 50px;}
+        @include breakpoint(tablet){width:450px;
+          //  margin:0 auto 30px;
+           padding: 30px;}
+        @include breakpoint(mobile){ margin-top: 70px; background: none; border:none; padding:0px 20px; width:100%; max-width: 450px;
+        transform: none;
+        position: static;
+        }
+        .mobile_logo{ display: none;
+            @include breakpoint(tablet){ display: block; margin:10px auto 20px auto; width:65px;}
+        }
+        h1{ font-family: "RobotoMedium"; color: $signin-title; font-size:20px; text-align: center; font-weight: 400; margin-top: 25px;
+            @include breakpoint(mac){font-size: 18px; }
+            @include breakpoint(laptop){font-size: 18px;}
+            @include breakpoint(tablet){font-size: 18px;}
+            @include breakpoint(mobile){font-size: 16px;}
+            @include breakpoint(mobile-common-land ){font-size: 16px;}
+        }
+        .signInWith{ color: $signin-title; font-size:20px; text-align: center; margin-top: 18px; display: block; font-weight: lighter; margin-bottom: 15px;
+            @include breakpoint(mac){font-size: 18px; }
+            @include breakpoint(laptop){font-size: 18px;}
+            @include breakpoint(tablet){font-size: 18px;}
+            @include breakpoint(mobile){font-size: 16px;}
+            @include breakpoint(mobile-common-land ){font-size: 16px;}
+        }
+        form{ 
+            input{color: #323232 !important;  padding: 14.5px 14px; font-family: "RobotoMedium";}           
+            label{color: #323232 !important; font-size: 14px; position: absolute; user-select: none;}
+            // fieldset{ border-color: $white-color !important; }
+        }
+        .show{  color: $grey-text-color; font-size: 14px; position: absolute; top:32px; right:10px; display: block;
+            cursor: pointer; user-select: none;
+            &:hover{ color:$text-color; transform: all 0.5s;}
+        }
+        .forgot{ position: relative; height: 92px; text-align: left;            
+            .valid_error{ bottom: 5px; color: $danger; position: absolute;
+                font-size: 12px;
+                // &.error{
+                // -webkit-animation: shake .82s cubic-bezier(.36,.07,.19,.97) both;
+                // animation: shake .82s cubic-bezier(.36,.07,.19,.97) both;
+                // transform: translateZ(0);
+                // -webkit-backface-visibility: hidden;
+                // backface-visibility: hidden;
+                // perspective: 1000px;
+                // }
+            }
+            &.inline{display: flex; justify-content: space-between;}
+            .mobileNumber{width: calc(100% - 14px);
+                &.has_country_code{ padding-left:110px;
+                    @include breakpoint(mobile){ padding-left:100px;}
+                }
+            }
+        }
+        .forgetpassword{
+            color: $grey-text-color;
+            display: flex;
+            justify-content: flex-end;            
+             a{  color: $grey-text-color; font-size: 12px; 
+                    &:hover{ color:$text-color; transform: all 0.5s;}
+                    @include breakpoint(mobile){color: $grey-text-color;}
+                }
+        }  
+        .button{ background-color: $signin-btn-bg; color: $text-color; height:44px; line-height: 44px; margin-top: 10px; text-transform: none; width: 100%; font-size: 18px; 
+            border-radius: 3px; position: relative; transition: background-color 0.8s ease; font-weight: 600;
+            &:hover{
+                background-color: $primary-color !important;
+                color: $signin-linkor-bg;
+            }
+            @include breakpoint(mac){font-size: 16px;}
+            @include breakpoint(laptop){font-size: 14px; margin-top: 20px;}
+            @include breakpoint (tablet-portrait) { background-color: $primary-color !important; color: $signin-linkor-bg;}
+            &.signInWithEmail{background-color: $signin-bg; color: $white-color; border: 1px solid $white-color; font-size: 14px; margin-top:0 !important; height: 40px; line-height: 40px; opacity: 1; &:hover{border: none;}}
+            .loader{    position: absolute; 
+                left: 0;
+                right: 0;
+                top: 8px;}
+            &.guest{background: none; border: 1px solid $signin-btn-border; color: $text-color; margin-top: 20px;}
+
+        }
+        .text_danger1{ position: relative; color:$danger; font-size:14px;left:0; right:0; margin:auto;
+            text-align: center;top:7px;
+            span{ text-align: center; margin:0 auto;word-break: break-word; position: absolute;
+                left: 0;
+                right: 0; bottom: -9px;}
+        }
+        .links_or{height: 20px;
+            position: relative;
+            // border-bottom: 1px solid $signin-btn-border;
+            background-image: url("https://d3pzsvccentnu6.cloudfront.net/images/or_left.svg"), 
+            url("https://d3pzsvccentnu6.cloudfront.net/images/or_right.svg");
+            background-repeat: no-repeat;
+            background-position: left center, right center;
+            background-size: 135px 70px, 135px 70px;
+            width: 100%; 
+            margin: 20px 0px;
+            @include breakpoint (mac) {background-size: 126px 70px, 126px 70px;}
+            @include breakpoint(mobile) {margin-top: 12px;}
+            @include breakpoint (mobile-common) {background-size: 100px 70px, 100px 70px;}
+            span{  font-family: "RobotoMedium"; color: #FFFFFFB3; font-size: 14px;
+                &::after{
+                    content: "Or Continue With";
+                    position: absolute;
+                    // padding: 0 8px;
+                    // background: $signin-linkor-bg;
+                    top: 3px;
+                    left: 36%;
+                    color: #FFFFFFB3;
+                    // background-color: $sigin-mobile-bg; 
+                    @include breakpoint(mobile){
+                        background: $sigin-mobile-bg; padding: 0px 5px; top: 1px;}
+                    @include breakpoint (mobile-common) {left:33%;padding: 0px 5px;}
+                }
+            }
+        }
+        .create_accbtn{
+           width: 100%;
+           border: 2px solid #999999;
+           border-radius: 4px;
+           background-color: transparent;
+           color: #CCCCCC;
+           height:44px; font-size: 15px;
+           &:hover{
+            background-color: $text-color !important;
+            color: $black-color;
+            border: 2px solid $text-color;
+            font-weight: bold;
+        } 
+        }
+        .sm_label{ font-size: 12px; color: #FFFFFF80; text-align: center; white-space: nowrap;
+            a{ color: $text-color; margin:0 5px; text-decoration: none;
+                &:hover{opacity: 1;}   
+            } 
+        }
+        .md_label{ color:$grey-text-color; display: block; text-align: center; margin-top: 18px; font-weight: 600;     font-size: 14px;
+            @include breakpoint(mac){margin-top: 40px;}
+            a{ color:$primary-color; margin-left:5px; font-weight: 500; text-decoration: underline;}
+        }
+
+        .signin_footer{ display: flex; flex-direction: column; 
+            @include breakpoint(mobile){flex-direction: column-reverse; align-items: center}
+            .sm_label{ position: relative; top: 30px; line-height: 20px;
+                @include breakpoint(mobile){position: fixed; top: inherit; bottom: 25px; font-size: 11px; }
+                .checkboxWrapper {
+                  position: relative;
+                  display: inline-flex;
+                  align-items: center;
+                  cursor: pointer;
+                    input[type="checkbox"] {
+                      opacity: 0;
+                      position: absolute;
+                      cursor: pointer;
+                      height: 0;
+                      width: 0;
+                      &:checked ~ .customBox {
+                        background-color: $primary-color;
+                        border: 2px solid $primary-color;
+                      }
+                    }
+                    .customBox {
+                      position: relative;
+                      height: 15px;
+                      width: 15px;
+                      border: 2px solid #ccc;
+                      border-radius: 2px;
+                      top: 4px;
+                      right: 5px;
+                      background-color: white;
+                      transition: all 0.2s ease;
+                      &::after {
+                      content: '';
+                      position: absolute;
+                      // display: none;
+                      left: 3px;
+                      top: -1px;
+                      width: 4px;
+                      height: 8px;
+                      border: 2px solid black;  
+                      border-width: 0 2px 2px 0;
+                      transform: rotate(45deg);
+                    }
+                    }
+                }
+              }
+        }
+        .otp_sent_to_text
+        {
+          font-size: 12px;
+          display: none;
+          @include breakpoint(mobile){
+            font-size: 10px;
+            display: block;
+          }
+          text-align: center;
+          color:#FFFFFF;
+          opacity: 0.65;
+        }
+    }
+
+  }
+  .otp_backnav {
+    width: 20px;
+    position: absolute;
+    top: 22px;
+    left: 20px;
+  }
+  .signin_skip h4 {
+    color: $white-color;
+    font-size: 15px;
+    position: absolute;
+    top: 22px;
+    right: 15px;
+    display: none;
+    @include breakpoint(tablet) {
+      display: block;
+    }
+  }
+  .signin_cont {
+    padding: 50px 40px 70px;
+    display: block;
+    height: fit-content;
+    width: 480px;
+    margin: 0px auto 30px;
+    // background: $signin-bg;
+    background: none;
+    position: relative;
+    border-radius: 20px;
+    // border: 1px solid #ffffff4d;
+    //    @include breakpoint(mac){ width:450px;}
+    @include breakpoint(laptop) {
+      width: 440px;
+      margin: 0px auto 30px;
+      padding: 40px 30px 60px;
+    }
+    @include breakpoint(tablet) {
+      width: 450px;
+      margin: 0 auto 30px;
+      padding: 30px;
+    }
+    @include breakpoint(mobile) {
+      background: $sigin-mobile-bg;
+      border: none;
+      padding: 0px 20px;
+      width: 100%;
+      max-width: 450px;
+    }
+    .mobile_logo {
+      display: none;
+      @include breakpoint(tablet) {
+        display: block;
+        margin: 10px auto 20px auto;
+        width: 65px;
+      }
+    }
+    h1 {
+      font-family: $font-family-bold;
+      font-size: 28px;
+      margin-bottom: 28px;
+      text-align: center;
+      font-weight: 400;
+      @include breakpoint(mac) {
+        font-size: 26px;
+        margin-bottom: 50px;
+      }
+      @include breakpoint(laptop) {
+        font-size: 24px;
+        margin-bottom: 28px;
+      }
+      @include breakpoint(tablet) {
+        font-size: 22px;
+        margin-bottom: 25px;
+      }
+      @include breakpoint(mobile) {
+        font-size: 20px;
+      }
+      @include breakpoint(mobile-common-land) {
+        font-size: 18px;
+      }
+    }
+    form {
+      input {
+        color: #323232 !important;
+        padding: 14.5px 14px;
+        background-color: #ccc;
+        border-radius: 4px;
+      }
+      label {
+        color: #323232 !important;
+        font-size: 14px;
+        position: absolute;
+        user-select: none;
+        font-weight: bold !important;
+      }
+      // fieldset {
+      //   // border-color: $white-color !important;
+      // }
+    }
+    .show {
+      color: $grey-text-color;
+      font-size: 14px;
+      position: absolute;
+      top: 32px;
+      right: 10px;
+      display: block;
+      cursor: pointer;
+      user-select: none;
+      &:hover {
+        color: $text-color;
+        transform: all 0.5s;
+      }
+    }
+    .forgot {
+      position: relative;
+      height: 92px;
+      text-align: left;
+      .valid_error {
+        bottom: 5px;
+        color: $danger;
+        position: absolute;
+        font-size: 12px;
+        // &.error{
+        // -webkit-animation: shake .82s cubic-bezier(.36,.07,.19,.97) both;
+        // animation: shake .82s cubic-bezier(.36,.07,.19,.97) both;
+        // transform: translateZ(0);
+        // -webkit-backface-visibility: hidden;
+        // backface-visibility: hidden;
+        // perspective: 1000px;
+        // }
+      }
+      &.inline {
+        display: flex;
+        justify-content: space-between;
+      }
+      .mobileNumber {
+        width: calc(100% - 14px);
+        &.has_country_code {
+          padding-left: 110px;
+          @include breakpoint(mobile) {
+            padding-left: 100px;
+          }
+        }
+      }
+    }
+    .forgetpassword {
+      color: $grey-text-color;
+      display: flex;
+      justify-content: flex-end;
+      a {
+        color: $grey-text-color;
+        font-size: 12px;
+        &:hover {
+          color: $text-color;
+          transform: all 0.5s;
+        }
+        @include breakpoint(mobile) {
+          color: $grey-text-color;
+        }
+      }
+    }
+    .button {
+      height: 44px;
+      line-height: 44px;
+      margin-top: 36px;
+      text-transform: none;
+      width: 100%;
+      font-size: 18px;
+      border-radius: 3px;
+      position: relative;
+      margin-top: 20px !important;
+      &:hover {
+        background-color: $primary-color !important;
+      }
+      &.active{
+        background-color: $primary-color !important;
+        color: $signin-linkor-bg;
+        transition: background-color 0.4s ease;
+         &:hover {
+            background-color:#cfb400 !important;
+         }
+      }
+      @include breakpoint(mac) {
+        font-size: 16px;
+      }
+      @include breakpoint(laptop) {
+        font-size: 14px;
+        margin-top: 20px;
+      }
+      // @include breakpoint (mobile){margin-top: 10px !important;}
+      &.signInWithEmail {
+        background-color: $signin-bg;
+        color: $white-color;
+        border: 1px solid $white-color;
+        font-size: 14px;
+        margin-top: 0 !important;
+        height: 40px;
+        line-height: 40px;
+        opacity: 1;
+        &:hover {
+          border: none;
+        }
+      }
+      .loader {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 8px;
+      }
+      &.guest {
+        background: none;
+        border: 1px solid $signin-btn-border;
+        color: $text-color;
+        margin-top: 20px;
+      }
+    }
+    .text_danger1 {
+      position: relative;
+      color: $danger;
+      font-size: 14px;
+      left: 0;
+      right: 0;
+      margin: auto;
+      text-align: center;
+      top: 7px;
+      span {
+        text-align: center;
+        margin: 0 auto;
+        word-break: break-word;
+        position: absolute;
+        left: 0;
+        right: 0;
+      }
+    }
+    .links_or {
+      height: 20px;
+      position: relative;
+      // border-bottom: 1px solid $signin-btn-border;
+      width: 100%;
+      margin: 20px 0px 20px;
+      span {
+        color: $grey-text-color;
+        font-size: 14px;
+        &::after {
+          content: "OR";
+          position: absolute;
+          // padding: 0 8px;
+          // background: $signin-bg;
+          top: 8px;
+          left: 45%;
+          @include breakpoint(mobile) {
+            background: $sigin-mobile-bg;
+          }
+        }
+      }
+    }
+    .sm_label {
+      font-size: 12px;
+      color: #898b93;
+      margin: 0px auto 5px auto;
+      text-align: center;
+      white-space: nowrap;
+      a {
+        color: #ffffffbf;
+        margin: 0 5px;
+        text-decoration: underline;
+        opacity: 0.75;
+        &:hover {
+          opacity: 1;
+        }
+      }
+    }
+    .md_label {
+      color: $grey-text-color;
+      display: block;
+      text-align: center;
+      margin-top: 18px;
+      font-weight: 600;
+      font-size: 14px;
+      @include breakpoint(mac) {
+        margin-top: 40px;
+      }
+      a {
+        color: $primary-color;
+        margin-left: 5px;
+        font-weight: 500;
+        text-decoration: underline;
+      }
+    }
+
+    .signin_footer {
+      display: flex;
+      flex-direction: column;
+      @include breakpoint(mobile) {
+        flex-direction: column-reverse;
+        align-items: center;
+      }
+      .sm_label {
+        position: relative;
+        top: 35px;
+        @include breakpoint(mobile) {
+          position: fixed;
+          top: inherit;
+          bottom: 25px;
+          font-size: 11px;
+        }
+        .linkTerms{
+          color: $white-color;
+        }
+      }
+    }
+    .otp_sent_to_text {
+      font-size: 12px;
+      display: none;
+      @include breakpoint(mobile) {
+        font-size: 10px;
+        display: block;
+      }
+      text-align: center;
+      color: #ffffff;
+      opacity: 0.65;
+    }
+  }
+
+// @-webkit-keyframes shake {
+//     10%,90% {
+//         transform: translate3d(-1px,0,0)
+//     }
+
+//     20%,80% {
+//         transform: translate3d(2px,0,0)
+//     }
+
+//     30%,50%,70% {
+//         transform: translate3d(-4px,0,0)
+//     }
+
+//     40%,60% {
+//         transform: translate3d(4px,0,0)
+//     }
+// }
+
+// @keyframes shake {
+//     10%,90% {
+//         transform: translate3d(-1px,0,0)
+//     }
+
+//     20%,80% {
+//         transform: translate3d(2px,0,0)
+//     }
+
+//     30%,50%,70% {
+//         transform: translate3d(-4px,0,0)
+//     }
+
+//     40%,60% {
+//         transform: translate3d(4px,0,0)
+//     }
+// }
